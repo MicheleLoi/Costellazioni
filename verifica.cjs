@@ -9,6 +9,51 @@ const document={getElementById:get,querySelectorAll:()=>[],querySelector:get,cre
 const context=vm.createContext({document,window:{addEventListener(){},scrollTo(){}},location:{_h:'',get hash(){return this._h},set hash(v){this._h=v.startsWith('#')?v:'#'+v}},assert,event:{preventDefault(){}}});
 vm.runInContext(js,context);
 vm.runInContext(`
+{
+ const go=hash=>{location.hash=hash;route();return $('page').innerHTML}
+ assert(young&&saved.has('treno')&&!prefs)
+ assert($('profileStrip').innerHTML.includes('Mia'))
+ const art=portrait(myAvatar),shelf=lists.find(l=>l.mine)
+ assert(!go('profile').includes('#pubblico/'))
+ assert(!go('scheda/treno').includes('#persona/'))
+ assert(!go('scaffale/acqua').includes('#margine/'))
+ for(const path of ['persona/ira','margine/acqua/treno','tavolo','pubblico/avatar','anteprima','incroci/treno'])assert(go(path).includes('Un profilo che cresce'))
+ const choose=(day='Entrambi')=>{
+  go('criteri')
+  $('signals').querySelectorAll=()=>[{value:'treno'},{value:interests[0].key},{value:'bogus'}]
+  $('whenPair').value=day
+  $('allowPair').checked=false;$('pairForm').onsubmit(event)
+  assert($('pairError').textContent)
+  $('allowPair').checked=true;$('pairForm').onsubmit(event);route()
+ }
+ choose()
+ assert.equal(matches().length,2)
+ assert.equal(matches()[0].name,'Marea')
+ assert.equal(prefs.keys.length,2)
+ $('pass1').onclick();assert.equal(matches().length,1)
+ for(let i=0;i<4;i++)$('yes0').onclick()
+ assert($('page').innerHTML.includes('slot0'))
+ $('slot0').value='16.00';$('yes0').onclick()
+ assert($('page').innerHTML.includes('Sabato alle 16.00'))
+ $('yes0').onclick();$('yes0').onclick()
+ assert.equal(meetings.get(0),1);assert(!plans.has(0))
+ choose('Domenica');assert.equal(matches().length,1);assert(!meetings.size)
+ $('stopPair').onclick();assert(!prefs&&!matches().length)
+ choose();saveToggle('treno');shelf.ids=shelf.ids.filter(id=>id!=='treno');go('famiglie');assert(!prefs)
+ include(shelf,'treno')
+ go('crescita');$('phasejunior').onclick();route()
+ assert(!young&&portrait(myAvatar)===art&&lists.includes(shelf)&&about.name==='Mia')
+ assert(go('incroci/treno').includes('#persona/ira'))
+ assert(!audience.size)
+ changePhase('teen');assert(go('famiglie').includes('Un profilo che cresce'))
+ audience.set('avatar','community');changePhase('child');assert(!audience.size)
+ assert(lists.includes(shelf)&&interests.length===3)
+ changePhase('junior');clearPersonal();clearLibrary();route()
+}
+`,context)
+console.log('OK · tre fasi, archivio continuo, selezione, filtri, assensi, programma, secondo incontro e revoca')
+
+vm.runInContext(`
 assert.equal(catalog.length,12);
 assert.equal($('catCount').textContent,'12 idee');
 for(const w of worlds){

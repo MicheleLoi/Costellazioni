@@ -2,6 +2,22 @@
 
 [Profili](https://costellazioni-officina-9834.loimichele.chatgpt.site/#persone) · [Editor dell’avatar](https://costellazioni-officina-9834.loimichele.chatgpt.site/#avatar) · [Incroci di Journey](https://costellazioni-officina-9834.loimichele.chatgpt.site/#incroci/journey) · [Profilo di Ira](https://costellazioni-officina-9834.loimichele.chatgpt.site/#persona/ira) · [Il mio profilo](https://costellazioni-officina-9834.loimichele.chatgpt.site/#profile)
 
+## Un profilo che cresce
+
+[La libreria di Mia](https://costellazioni-officina-9834.loimichele.chatgpt.site/) contiene una raccolta sul mare. Opere e interessi hanno valore anche senza condivisione. Aprendo una scheda, gli accostamenti nelle raccolte suggeriscono altri titoli. Non ci sono premi di presenza, pubblicità o tracciamento.
+
+Nella fascia 8–12 il profilo resta privato. [Famiglie](https://costellazioni-officina-9834.loimichele.chatgpt.site/#famiglie) permette di simulare un incontro fra coetanei. Si possono scegliere *La città incantata* e *Nuoto*, lasciare disponibili entrambi i giorni e confrontare le proposte. La famiglia Marea ha in comune entrambe le voci e la famiglia Ponti solo il film. Limitandosi al sabato resta Ponti.
+
+[Cambia fascia](https://costellazioni-officina-9834.loimichele.chatgpt.site/#crescita) apre le tre fasi. I collegamenti alle funzioni social di seguito richiedono prima di simulare il passaggio a 13–14 o 15+ nella stessa pagina. A 13–14 rimane anche lo spazio Famiglie. L’archivio rimane disponibile durante i passaggi in questa sessione. Ricaricando si riparte dai dati di esempio.
+
+## Come funziona il confronto
+
+L’adulto seleziona insieme al ragazzo interessi dichiarati e opere di catalogo salvate o incluse nel profilo. L’autorizzazione è separata dai permessi di visibilità. Le cinque famiglie fittizie rappresentano coetanei della stessa fascia disponibili per incontri a due accompagnati. Zona e disponibilità sono filtri espliciti. Non vengono lette coordinate. Per ogni famiglia si contano le voci selezionate corrispondenti a titolo o interesse, ignorando maiuscole e accenti. Si escludono le proposte senza corrispondenze. A parità si mantiene l’ordine iniziale. È un confronto di preferenze, senza stime sulla personalità o sulle probabilità di amicizia.
+
+Si possono simulare separatamente il consenso di ciascuna famiglia e l’assenso di ciascun ragazzo. Il programma comprende un luogo pubblico, un giorno e un orario di prova. Dopo l’incontro si può scegliere di rivedersi, ripetendo gli assensi. Interrompere elimina l’accordo. Disattivare cancella i criteri e le proposte. Nessuna scheda personale di altri minori viene mostrata nella fase privata.
+
+Le risposte vengono inserite dalla stessa persona. Non esiste una separazione autenticata dei ruoli. Prima di coinvolgere famiglie reali occorrono una valutazione giuridica del servizio e della profilazione, una valutazione d’impatto sulla protezione dei dati e un piano per la sicurezza degli incontri. L’assenza di ricavi non risolve questi aspetti. L’esito da studiare è se i ragazzi desiderano rivedersi liberamente.
+
 ## La città incantata
 
 In [Incroci](https://costellazioni-officina-9834.loimichele.chatgpt.site/#incroci/treno) compaiono quattro ritratti. Eli si chiede dove vadano le persone che scendono dal treno in mezzo all’acqua. Dani guarda le case illuminate. Nella raccolta dedicata all’acqua, Teo si domanda che cosa ci sia sotto i binari e Ira parla della profondità che non riesce a vedere.
@@ -63,7 +79,7 @@ Cambiare il testo di una voce, sostituire un allegato o cambiare i titoli di una
 
 Nell’anteprima del profilo, il titolo di un’opera apre la vista delle raccolte che la contengono per quella persona. La stessa anteprima è accessibile da **Incroci**. Se manca il permesso per il soprannome, il collegamento è indicato semplicemente come «Profilo». Una raccolta ritirata sparisce da entrambi i percorsi.
 
-## Scenari per 13–15 anni
+## Scenari social dai 13 anni
 
 I due [scenari della demo](https://costellazioni-officina-9834.loimichele.chatgpt.site/#scenari) prendono come riferimento la proposta europea EU KIDS Act. Per i 13 e 14 anni si simula il mini account con contatti approvati da un tutore e limite fino a 60 minuti. A 15 anni si prova la gestione autonoma. In entrambi i casi gli elementi del profilo nascono privati.
 

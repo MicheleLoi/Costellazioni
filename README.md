@@ -2,9 +2,17 @@
 
 [Demo online](https://costellazioni-officina-9834.loimichele.chatgpt.site) · [Personalizza avatar](https://costellazioni-officina-9834.loimichele.chatgpt.site/#avatar) · [Profili](https://costellazioni-officina-9834.loimichele.chatgpt.site/#persone) · [Progetto degli incontri](INCONTRI.md) · [Principi etici](CARTA-ETICA.md) · [Scelte di design](SCELTE-DI-DESIGN.md)
 
-Costellazioni è un progetto a codice aperto dedicato all’amicizia e all’accesso alla cultura. La pagina iniziale affianca la cerchia dei profili alla libreria comune. Il progetto è pensato per i 13–15 anni. Un fumetto può portare a una raccolta sul mare, e da lì a un film o a una stampa di Hokusai. La semplice consultazione è già una forma di partecipazione.
+Costellazioni è un progetto a codice aperto dedicato all’amicizia e all’accesso alla cultura. Il profilo accompagna la persona dagli 8 anni. La demo parte da Mia, dalla sua libreria e dalle sue passioni. Un fumetto può portare a una raccolta sul mare, e da lì a un film o a una stampa di Hokusai. La semplice consultazione è già una forma di partecipazione.
 
 Questa è una **demo per adulti**. Le opere sono reali, le raccolte iniziali sono esempi e le persone e le loro conversazioni sono inventate. Non ci sono iscrizioni, scambi in rete tra visitatori, moderazione o assistenza in tempo reale. Per le prove si usano dati di fantasia.
+
+## Un profilo che cresce
+
+[La libreria di Mia](https://costellazioni-officina-9834.loimichele.chatgpt.site/) contiene una raccolta sul mare. Opere e interessi hanno valore anche senza condivisione. Aprendo una scheda, gli accostamenti nelle raccolte suggeriscono altri titoli. Non ci sono premi di presenza, pubblicità o tracciamento.
+
+Nella fascia 8–12 il profilo resta privato. [Famiglie](https://costellazioni-officina-9834.loimichele.chatgpt.site/#famiglie) permette di simulare un incontro fra coetanei. Si possono scegliere *La città incantata* e *Nuoto*, lasciare disponibili entrambi i giorni e confrontare le proposte. La famiglia Marea ha in comune entrambe le voci e la famiglia Ponti solo il film. Limitandosi al sabato resta Ponti.
+
+[Cambia fascia](https://costellazioni-officina-9834.loimichele.chatgpt.site/#crescita) apre le tre fasi. I collegamenti alle funzioni social di seguito richiedono prima di simulare il passaggio a 13–14 o 15+ nella stessa pagina. A 13–14 rimane anche lo spazio Famiglie. L’archivio rimane disponibile durante i passaggi in questa sessione. Ricaricando si riparte dai dati di esempio.
 
 ## Profili e avatar
 
@@ -50,6 +58,6 @@ Ricaricare la pagina cancella i dati della sessione. Gli elenchi già scaricati 
 
 ## Verifica e licenza
 
-Dalla radice del repository, con Node.js 22 o successivo, il comando `node verifica.cjs` esegue i test con un DOM simulato. Copre catalogo, ricerca, segnalibri, raccolte, importazione ed esportazione, incroci, conversazioni, profili, editor degli avatar, blocco, limiti di tempo, pubblico per singola voce, allegati, tavoli, consensi, cancellazione e archivio. Restano da verificare in un browser reale la resa mobile, il focus da tastiera e la lettura assistita.
+Dalla radice del repository, con Node.js 22 o successivo, il comando `node verifica.cjs` esegue i test con un DOM simulato. Copre passaggi di fascia, proposte fra famiglie, accordi, ritiri, catalogo, ricerca, segnalibri, raccolte, importazione ed esportazione, incroci, conversazioni, profili, editor degli avatar, blocco, limiti di tempo, pubblico per singola voce, allegati, tavoli, consensi, cancellazione e archivio. Restano da verificare in un browser reale la resa mobile, il focus da tastiera e la lettura assistita.
 
 Costellazioni adatta componenti di Skillagram di Michele Loi e mantiene una propria cronologia. Il codice è rilasciato sotto [AGPL-3.0](LICENSE.txt). I caratteri incorporati sono distribuiti con le rispettive licenze OFL di [DM Sans](dm-sans-OFL.txt), [Nunito](nunito-OFL.txt) e [Fraunces](fraunces-OFL.txt).

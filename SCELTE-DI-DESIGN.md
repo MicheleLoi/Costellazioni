@@ -2,7 +2,7 @@
 
 I riferimenti P1–P12 rimandano alla [Carta etica](CARTA-ETICA.md). Una scelta può essere sostituita se troviamo un modo migliore per rispettare gli stessi principi. Per esempio, il diritto a dissentire è un principio. Il limite di tre posti è una decisione prudenziale da verificare.
 
-La demo locale è pensata per progettare un ambiente dedicato ai 13–15 anni. Usa personaggi inventati e conserva le prove nella memoria della pagina. La proposta europea EU KIDS Act orienta la progettazione. Nella simulazione a 13 e 14 anni sono il tutore e i suoi controlli a delimitare i contatti e il tempo. A 15 anni si prova la gestione autonoma. In entrambi i casi il profilo resta privato per impostazione iniziale. Le scelte relative a persone reali richiedono un ambiente separato, responsabilità assegnate e verifiche prima di invitare minori.
+La demo segue un solo profilo dagli 8 anni. Fino a 13 anni la libreria è privata e le famiglie possono cercare occasioni di incontro con un confronto facoltativo di titoli e interessi espliciti. Usa personaggi inventati e conserva le prove nella memoria della pagina. La proposta europea EU KIDS Act orienta la progettazione. Nella simulazione a 13 e 14 anni sono il tutore e i suoi controlli a delimitare i contatti e il tempo. A 15 anni si prova la gestione autonoma. In entrambi i casi il profilo resta privato per impostazione iniziale. Le scelte relative a persone reali richiedono un ambiente separato, responsabilità assegnate e verifiche prima di invitare minori.
 
 ## 1. Come presentarsi senza creare un’élite
 
