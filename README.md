@@ -1,36 +1,35 @@
 # Costellazioni
 
-**Porta una domanda. Vediamo dove ci porta.**
+[Demo online](https://costellazioni-officina-9834.loimichele.chatgpt.site) · [Principi etici](CARTA-ETICA.md) · [Scelte di design](SCELTE-DI-DESIGN.md)
 
-Costellazioni è un progetto a codice aperto dedicato all’amicizia, alla curiosità e alla partecipazione tra gli 8 e i 12 anni. Questo repository contiene una demo per adulti con personaggi inventati. Non ci sono iscrizioni, chat o gruppi reali.
+Costellazioni è un progetto a codice aperto dedicato all’amicizia e all’accesso alla cultura. Si entra dalla libreria comune. Un fumetto può portare a una raccolta sul mare, e da lì a un film o a una stampa di Hokusai. La semplice consultazione è già una forma di partecipazione.
 
-## Da dove iniziare
+Questa è una **demo per adulti**. Le opere sono reali, le raccolte iniziali sono esempi e le persone ai tavoli sono simulate. Non ci sono iscrizioni, chat, moderazione o assistenza in tempo reale. Per le prove si usano dati di fantasia.
 
-1. [Principi etici](CARTA-ETICA.md) raccoglie i dodici principi del progetto e un criterio per affrontare i conflitti tra valori.
-2. [Dai principi alle scelte di design](SCELTE-DI-DESIGN.md) spiega come applichiamo i principi e quali ipotesi restano da verificare.
-3. Per provare il prototipo scarica il repository, estrai i file e apri [index.html](index.html) nel browser. Funziona anche senza connessione e senza installare nulla.
+## Libreria e raccolte
 
-## Una prova di cinque minuti
+La libreria comprende libri, fumetti, film, musica, videogiochi e arte. La ricerca considera il titolo, l’autore e le raccolte. Il filtro **Opere integrali online** distingue le opere consultabili per intero sui siti esterni dalle semplici schede.
 
-1. In Esplora scegli Parole e apri “Una lingua tutta nostra”. Dai un significato a una parola inventata. Scrivi un appunto e cercalo nel tuo spazio.
-2. Scegli “Crea una variante” e trasforma la consegna in una lingua per esseri che comunicano con i colori. La scheda originale rimane intatta.
-3. Dall’Officina seleziona la pesca, chiamala “Il cambio di prospettiva” e inserisci tre righe con “come lo vede un gatto”, “come lo vede un albero” e “come lo vede la Luna”. Fai una prova e aggiungi lo strumento. Riaprilo dalla piazza e rimuovilo.
-4. Per inventare qualcosa fuori dai due modelli, apri “Posso scegliere altre funzioni?” e scrivi una proposta. Rimane una bozza privata.
-5. In Tavoli scegli una delle tre attività. Conserva una parola o passa. Prova prima in due. Mostra una parola con la sola lettura e prova a ritirarla. Valuta il terzo posto. La simulazione permette di provare sia il consenso unanime sia un rifiuto.
-6. Concludi il tavolo. Le tre domande sono facoltative e non generano una valutazione individuale. In Il mio spazio puoi cancellare tutte le prove. Anche ricaricare la pagina le elimina.
+Per aggiungere un’opera basta il titolo. Le raccolte possono mescolare linguaggi diversi e uno stesso titolo può comparire in più elenchi. I segnalibri restano personali.
 
-I contenuti sono fittizi. Nessun altro partecipante riceve le prove. Non c’è una persona che legga richieste d’aiuto. Usare dati inventati. La demo non implementa una comunità operativa per minori.
+Lo scambio fra persone avviene tramite file JSON. In una raccolta, **Scarica elenco** mostra i dati prima del download. Da **Raccolte → Da file** si può esaminare un elenco ricevuto e importarlo. **Importa** dentro una raccolta esistente permette di unire gli elenchi senza ripetere i titoli già presenti.
 
-## Come funziona
+Il file contiene solo il nome della raccolta e, per ogni voce, titolo, tipo di opera e autore. Il profilo, gli appunti, i segnalibri e gli allegati restano fuori. Lo scambio del file è manuale. Chi riceve l’elenco può conservarne una copia.
 
-Il catalogo presenta dodici attività in sette universi. Puoi filtrarle per tipo di contributo o modalità di partecipazione. Ogni tavolo nasce con un posto occupato e può crescere fino a tre, solo con l’accordo di tutti. La demo simula questi passaggi e permette di provare il ritiro di un contributo.
+## Spazio personale e tavoli
 
-L’Officina permette di creare e rimuovere strumenti personali a partire da due modelli. Una variante copia la configurazione senza gli appunti o i contenuti precedenti. Nessuna funzione esegue codice inviato dai partecipanti.
+La presentazione, le passioni e i lavori personali sono facoltativi. Nei tavoli simulati si può partire da un’opera o lasciare libero l’argomento. Anche la sola lettura consente di partecipare. Il passaggio da una a due e poi a tre persone richiede il consenso di tutti. Al cambio dei partecipanti i contributi tornano privati.
 
-I dati di esempio, gli stili e la logica sono inclusi nella pagina. Le prove restano in memoria fino al ricaricamento. La demo non richiede un server, chiavi o servizi di intelligenza artificiale.
+La sezione **Per gli adulti** conserva l’archivio delle attività guidate delle versioni precedenti.
+
+## Uso locale e dati
+
+Dopo aver scaricato ed estratto il repository, basta aprire [index.html](index.html) in un browser. La pagina contiene il catalogo iniziale, la logica, gli stili, i caratteri e le illustrazioni. Funziona offline. I collegamenti alle opere e alle fonti richiedono una connessione.
+
+Ricaricare la pagina cancella i dati della sessione. Gli elenchi già scaricati rimangono sul dispositivo. La demo non pubblica le aggiunte e non le sincronizza con altri browser.
 
 ## Verifica e licenza
 
-Eseguire `node verifica.cjs` con Node 22 o successivo nella cartella della demo. Il test esegue la logica in un DOM simulato. Copre i dati, i filtri, le bozze, gli appunti, i due strumenti, la rimozione, il ripristino, i consensi progressivi, il cambio di pseudonimo, i permessi e i riferimenti tra i due documenti. Restano da verificare in un browser reale la resa mobile, il focus da tastiera e la lettura assistita. La verifica del codice non sostituisce le prove con moderatori o la valutazione preventiva di tutela dei minori e protezione dei dati.
+Dalla radice del repository, con Node.js 22 o successivo, il comando `node verifica.cjs` esegue i test con un DOM simulato. Copre catalogo, ricerca, segnalibri, raccolte, importazione ed esportazione, allegati, tavoli, consensi, cancellazione e archivio. Restano da verificare in un browser reale la resa mobile, il focus da tastiera e la lettura assistita.
 
-Il catalogo adatta componenti di Skillagram di Michele Loi. Costellazioni è un progetto autonomo con una propria cronologia. Codice rilasciato sotto [AGPL-3.0](LICENSE.txt).
+Costellazioni adatta componenti di Skillagram di Michele Loi e mantiene una propria cronologia. Il codice è rilasciato sotto [AGPL-3.0](LICENSE.txt). I caratteri incorporati sono distribuiti con le rispettive licenze OFL di [DM Sans](dm-sans-OFL.txt), [Nunito](nunito-OFL.txt) e [Fraunces](fraunces-OFL.txt).

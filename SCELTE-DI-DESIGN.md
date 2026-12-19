@@ -6,21 +6,21 @@ La demo locale usa personaggi inventati e conserva le prove nella memoria della 
 
 ## 1. Come presentarsi senza creare un’élite
 
-**P1 · Appartenenza, P2 · Pari dignità, P3 · Libertà di essere bambini.** Se il messaggio promette appartenenza a chi dimostra una qualità, trasforma il bisogno di amicizia in una prova da superare. Anche un complimento può far temere di perdere il proprio posto quando si sbaglia. Per questo la comunicazione parte da una domanda concreta.
+**P1 · Appartenenza, P2 · Pari dignità, P3 · Libertà di essere bambini.** Se il messaggio promette appartenenza a chi dimostra una qualità, trasforma il bisogno di amicizia in una prova da superare. Anche un complimento può far temere di perdere il proprio posto quando si sbaglia. La pagina iniziale dà accesso diretto alle opere.
 
-**Invito pubblico.** «Porta una domanda. Vediamo dove ci porta.» Una seconda riga può dire «Inventa una lingua, disegna due lune o resta ad ascoltare. Scegli tu da dove cominciare».
+**Pagina iniziale.** La libreria comune contiene opere segnalate da chi frequenta lo spazio. Si può consultare tutto senza presentarsi, pubblicare o rispondere a una domanda. Le persone decidono come accostare i titoli nelle raccolte.
 
-**Per le famiglie.** «Quando una domanda continua anche dopo la fine della lezione, qui c’è tempo per seguirla insieme.» Eviterei promesse di eccellenza, espressioni come «alla tua altezza» e paragoni fra bambini.
+**Per le famiglie.** La curiosità può nascere da un fumetto, una canzone, un gioco o un interesse condiviso. Ogni partecipante può consultare la libreria senza lasciare un contributo.
 
 **Presentazione istituzionale.** «Costellazioni nasce per rispondere ai bisogni di relazione e approfondimento che possono accompagnare la plusdotazione nell’infanzia. Le attività accolgono chi condivide un interesse, senza richiedere un punteggio o una certificazione.» Questa spiegazione resta accessibile agli adulti. Nessun bambino riceve un’etichetta nel profilo.
 
-**Come verificarlo.** Mostrare l’invito anche a famiglie che non hanno mai richiesto una valutazione. Chiedere chi pensano possa partecipare e che cosa accada a chi vuole solo giocare. Se immaginano un esame di ingresso, riscrivere il messaggio e controllare il processo di accesso.
+**Come verificarlo.** Verificare che si possa passare da un libro a una raccolta, trovare un film e andare via senza mai compilare un modulo.
 
 ## 2. Chi si incontra e che cosa si può fare insieme
 
 **P2 · Accesso, P3 · Sviluppo, P4 · Inclusione.** Un interesse molto avanzato può convivere con un bisogno di protezione tipico dell’età. Perciò usiamo la fascia d’età per delimitare gli incontri e l’interesse scelto per proporre un’attività. Una competenza elevata non apre una stanza con adulti o ragazzi più grandi.
 
-**Nella demo.** Gli universi raggruppano le attività per interesse. Un secondo filtro permette di scegliere come partecipare. Una domanda, un progetto, un gioco o uno strumento possono essere un punto di partenza. Come mi sento e Ricreazione danno cittadinanza al gioco e alle emozioni, anche senza un prodotto finale.
+**Nella demo.** Le opere hanno una scheda con riferimenti esterni selezionati. Le raccolte possono mescolare linguaggi. Un file JSON permette di unire elenchi con anteprima e riconoscimento dei doppioni. Solo nome della raccolta, titoli, tipi di opera e autori fanno parte del file. Una volta scaricato, il file è separato dalla demo. Non ci sono voti o classifiche.
 
 **Da realizzare.** Offrire testo, disegno e modalità asincrone, senza webcam obbligatoria. Consentire richieste di accessibilità senza una diagnosi. Alternare interessi scelti e proposte inattese controllabili. In caso di posti limitati, usare turni trasparenti e sostegno economico.
 
@@ -38,7 +38,7 @@ La demo locale usa personaggi inventati e conserva le prove nella memoria della 
 
 **Passo 4 · Fermarsi o uscire.** Si conservano i propri contributi. Nessuna espulsione a maggioranza, nessuna penalità e nessuna spiegazione obbligatoria. Se due vogliono trasformare il lavoro di un terzo che rifiuta, possono ripartire da materiale proprio. Il moderatore può intervenire per tutela e deve motivare la decisione attraverso un canale riservato.
 
-**Nella demo.** I tre progetti di prova sono Una lingua tutta nostra, E se avessimo due lune? e Il museo delle cose inutili. L’adulto che esplora simula sia l’accordo sia un consenso mancante. Il limite di tre e il ripristino della riservatezza sono attivi nella logica locale.
+**Nella demo.** Un tavolo può partire da un titolo o rimanere senza un tema. La sola lettura è sufficiente. Le decisioni degli altri sono simulate. Ogni ampliamento richiede il consenso di tutti e fa scadere la visibilità dei contributi. Il limite è di tre posti.
 
 **Per gruppi reali.** Il server deve verificare in un’unica operazione il limite, la composizione e l’assenso individuale. Nessuno può confermare per gli altri. Verificare due richieste simultanee per il terzo posto, uscita durante un invito e tentativo di riaprire un contenuto con un vecchio collegamento. Se cambia la composizione, scadono gli assensi precedenti. Il presidio di tutela resta esterno al tavolo e dichiarato.
 
@@ -46,7 +46,7 @@ La demo locale usa personaggi inventati e conserva le prove nella memoria della 
 
 **P6 · Libertà di rifiutare, P7 · Tutela, P8 · Vita privata.** Un nome persistente aiuta a ritrovarsi. Un identificatore pubblico permanente collega esperienze che un bambino potrebbe voler tenere separate. La scelta è uno pseudonimo stabile per la durata del progetto, senza una rubrica pubblica trasversale.
 
-**Nella demo.** Cometa è il nome nello spazio personale. Il tavolo assegna uno pseudonimo locale da un elenco a rotazione. La firma si può nascondere. Una frase, il tempo di risposta o l’assenza di un contributo possono comunque rivelare chi ha scritto o rifiutato. La demo non raccoglie identità di bambini o tutori.
+**Nella demo.** Puoi scegliere un soprannome nel tuo spazio personale. La tua presentazione, le passioni e gli allegati restano privati. Il tavolo assegna uno pseudonimo locale da un elenco a rotazione. La firma si può nascondere. Una frase, il tempo di risposta o l’assenza di un contributo possono comunque rivelare chi ha scritto o rifiutato. La demo non raccoglie identità di bambini o tutori.
 
 **Nel servizio reale.** I compagni vedrebbero alias e contributi autorizzati. Il moderatore vedrebbe il foglio e le segnalazioni di competenza, senza accesso ordinario agli appunti privati. Il contatto del tutore resterebbe separato. Solo personale incaricato della tutela potrebbe ricongiungerlo a un caso secondo criteri espliciti, con motivo, registrazione e revisione. Informare prima il bambino su che cosa è visibile agli adulti.
 
@@ -97,3 +97,4 @@ La demo locale usa personaggi inventati e conserva le prove nella memoria della 
 **Finanziamento e governo.** Valutare quote sostenibili, borse e convenzioni con enti educativi. Escludere pubblicità e incentivi legati al tempo trascorso. Adottare attività finite e pause senza perdita di accesso. Istituire un consiglio a rotazione anche con bambini, un organo di garanzia indipendente e un registro delle decisioni con motivazioni prive di dati identificativi.
 
 **Criterio per continuare.** Verificare se si sono create occasioni di amicizia, se il dissenso era davvero possibile e se una proposta dei bambini ha cambiato qualcosa. Raccogliere anche le ragioni di chi ha smesso, solo su base volontaria. Se la risposta è negativa, correggere l’ambiente prima di estenderlo.
+
