@@ -20,7 +20,7 @@ La demo locale usa personaggi inventati e conserva le prove nella memoria della 
 
 **P2 · Accesso, P3 · Sviluppo, P4 · Inclusione.** Un interesse molto avanzato può convivere con un bisogno di protezione tipico dell’età. Perciò usiamo la fascia d’età per delimitare gli incontri e l’interesse scelto per proporre un’attività. Una competenza elevata non apre una stanza con adulti o ragazzi più grandi.
 
-**Nella demo.** Le opere hanno una scheda con riferimenti esterni selezionati. Le raccolte possono mescolare linguaggi. Un file JSON permette di unire elenchi con anteprima e riconoscimento dei doppioni. Solo nome della raccolta, titoli, tipi di opera e autori fanno parte del file. Una volta scaricato, il file è separato dalla demo. Non ci sono voti o classifiche.
+**Nella demo.** Le opere hanno una scheda con riferimenti esterni selezionati. Le raccolte possono mescolare linguaggi. In Incroci uno stesso titolo appare accanto ai brani delle conversazioni che lo riguardano. Ogni conversazione appartiene a una sola coppia di opera e raccolta. Una nota può limitarsi a indicare un altro titolo. Le risposte degli esempi sono scritte in anticipo. Un file JSON permette di unire elenchi con anteprima e riconoscimento dei doppioni. Solo nome della raccolta, titoli, tipi di opera e autori fanno parte del file. Una volta scaricato, il file è separato dalla demo. Non ci sono voti o classifiche.
 
 **Da realizzare.** Offrire testo, disegno e modalità asincrone, senza webcam obbligatoria. Consentire richieste di accessibilità senza una diagnosi. Alternare interessi scelti e proposte inattese controllabili. In caso di posti limitati, usare turni trasparenti e sostegno economico.
 
@@ -44,13 +44,13 @@ La demo locale usa personaggi inventati e conserva le prove nella memoria della 
 
 ## 4. Anonimato, firme e responsabilità
 
-**P6 · Libertà di rifiutare, P7 · Tutela, P8 · Vita privata.** Un nome persistente aiuta a ritrovarsi. Un identificatore pubblico permanente collega esperienze che un bambino potrebbe voler tenere separate. La scelta è uno pseudonimo stabile per la durata del progetto, senza una rubrica pubblica trasversale.
+**P6 · Libertà di rifiutare, P7 · Tutela, P8 · Vita privata.** Un nome persistente aiuta a ritrovarsi. Un identificatore pubblico permanente collega esperienze che un bambino potrebbe voler tenere separate. Il profilo riunisce le scelte della persona. Una firma può portare al profilo, restare nella raccolta o mancare. Gli pseudonimi dei tavoli restano separati. Letture e conversazioni non compongono un registro pubblico.
 
-**Nella demo.** Puoi scegliere un soprannome nel tuo spazio personale. La tua presentazione, le passioni e gli allegati restano privati. Il tavolo assegna uno pseudonimo locale da un elenco a rotazione. La firma si può nascondere. Una frase, il tempo di risposta o l’assenza di un contributo possono comunque rivelare chi ha scritto o rifiutato. La demo non raccoglie identità di bambini o tutori.
+**Nella demo.** Ogni elemento ha un pubblico proprio. Soprannome, presentazione, ciascun interesse, raccolta e lavoro partono da “Solo io”. Si possono scegliere singole persone o tutta la comunità simulata. L’anteprima mostra il risultato per ciascun destinatario. Cambiare il contenuto riporta la voce a “Solo io”. Mostrare una raccolta non apre gli appunti o i lavori collegati. Un lavoro comprende il suo eventuale allegato. Il tavolo assegna uno pseudonimo locale da un elenco a rotazione. La firma si può nascondere. Una frase, il tempo di risposta o l’assenza di un contributo possono comunque rivelare chi ha scritto o rifiutato. La demo non raccoglie identità di bambini o tutori.
 
 **Nel servizio reale.** I compagni vedrebbero alias e contributi autorizzati. Il moderatore vedrebbe il foglio e le segnalazioni di competenza, senza accesso ordinario agli appunti privati. Il contatto del tutore resterebbe separato. Solo personale incaricato della tutela potrebbe ricongiungerlo a un caso secondo criteri espliciti, con motivo, registrazione e revisione. Informare prima il bambino su che cosa è visibile agli adulti.
 
-**Prova.** Verificare che un compagno non possa collegare due pseudonimi mediante un profilo, una ricerca o metadati comuni. Un adulto incaricato deve poter gestire una segnalazione senza esporre l’identità di chi segnala al tavolo.
+**Prova.** Verificare che Ira e Max vedano soltanto gli elementi autorizzati per ciascuno, anche dopo un ritiro. Un compagno non deve poter ricavare dal profilo i nomi usati nei tavoli. Un adulto incaricato deve poter gestire una segnalazione senza esporre l’identità di chi segnala al tavolo.
 
 ## 5. Dalla reputazione a un indice di inclusività
 

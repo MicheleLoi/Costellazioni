@@ -431,16 +431,148 @@ footer span{flex-basis:40%}
 #page .wide .shelfTitle .row{flex-shrink:0;max-width:100%}
 @media(min-width:901px) and (max-width:1170px){#formats button{padding-inline:10px}#formats{gap:6px}}
 @media(max-width:900px){#formats #fullList{margin-left:7px;padding-right:10px}}
+/* Incroci fra raccolte */
+.links,.utility,.brand,.navrow .personal{flex-wrap:nowrap;white-space:nowrap}
+#page :is(.quiet,.marginLink,.contextLine a,.sectionHead a,.ownedShelf){color:var(--accent);font-weight:600;display:inline-flex;align-items:center;gap:7px;line-height:1.35;text-decoration:none}
+#page :is(.quiet,.marginLink,.contextLine a,.sectionHead a,.ownedShelf,.by[href],.branchName):hover{text-decoration:underline;text-underline-offset:3px}
+#page .marginLink{margin-top:11px;font-size:.94rem;min-height:28px}
+#page .contextLine,#page .sectionHead,.profileTop,.topicLine,.noteWho,.branchFoot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#page .contextLine{margin:0 0 16px}
+#page .contextLine h2,#page .topicLine h2,#page .sectionHead h2{margin:0;line-height:1.22;letter-spacing:-.03em}
+#page #commonWork{max-width:min(100%,340px);font-size:1rem}
+.junction{display:grid;grid-template-columns:minmax(0,26%) minmax(0,1fr);align-items:center;gap:clamp(54px,8vw,116px);padding:4px 0}
+.focusWork,.otherCross a,.workRef,.branchName,.by{color:var(--ink);text-decoration:none;min-width:0}
+.focusWork{display:block;width:100%;position:relative}
+.focusWork:after{content:'';position:absolute;top:50%;left:100%;width:clamp(27px,4vw,58px);height:2px;background:#d6c9f1}
+#page .focusWork h2{font:400 2.05rem/1.2 var(--display);letter-spacing:-.045em;margin:19px 0 3px}
+.focusWork span{color:var(--muted)}
+.focusWork .paper span{color:inherit}
+.branches,.contexts{display:grid;gap:14px;min-width:0;grid-template-columns:minmax(0,1fr)}
+.branches{position:relative}
+.branches:before{content:'';position:absolute;left:calc(-1 * clamp(27px,4vw,58px));top:0;bottom:0;width:2px;background:#d6c9f1}
+.branch{border:1px solid var(--line);border-radius:18px;background:white;display:flex;gap:20px;align-items:center;justify-content:space-between;position:relative;padding:20px 24px;min-width:0}
+.branchInfo{min-width:0}
+.branches .branch:before,.branches .branch:after{content:'';position:absolute;left:calc(-1 * clamp(27px,4vw,58px) - 1px);width:clamp(27px,4vw,58px);top:50%;height:2px;background:#d6c9f1}
+.branches .branch:first-child:before{top:-1px;height:50%;border-bottom:2px solid #d6c9f1;background:var(--paper);box-shadow:-4px 0 0 var(--paper)}
+.branches .branch:last-child:before{height:50%;background:var(--paper);border-top:2px solid #d6c9f1;box-shadow:-4px 0 0 var(--paper)}
+.branches .branch:after{width:12px;height:12px;transform:translate(-5px,-5px);border:3px solid #7550c8;border-radius:50%;background:white;box-sizing:border-box}
+.branchName{font:400 clamp(1.3rem,2.4vw,1.66rem)/1.17 var(--display);letter-spacing:-.034em}
+#page .branch p{margin:8px 0 11px;line-height:1.45;max-width:48ch;color:#494359}
+.branchFoot{justify-content:flex-start;gap:12px 24px;font-size:.94rem}
+.pair{display:flex;align-items:center;justify-content:center;flex:0 0 clamp(98px,11vw,139px);padding-right:7px}
+.pair :is(.poster,.paper){width:54%;border-radius:5px;flex:none;box-shadow:0 2px 8px #2c213028}
+.pair .paper{padding:5%}
+.pair > :first-child:not(:only-child){transform:rotate(-9deg)}
+.pair :is(.poster,.paper)+:is(.poster,.paper){margin-left:-17%;transform:rotate(8deg)}
+.by{display:inline-flex;align-items:center;gap:9px;font-weight:650}
+.monogram{border-radius:50%;width:30px;height:30px;display:inline-grid;place-items:center;font-size:.88rem;color:#5a3691;background:#efe6ff}
+.shade1{background:#ffead3;color:#8f4522}.shade2{background:#d7efea;color:#21604e}
+.simulation{font-size:.87rem;font-weight:500;line-height:1.35;color:#645a77;display:inline-flex;align-items:center;gap:8px}
+.simulation:before{content:'';width:7px;height:7px;border-radius:50%;background:#c48a43;flex-shrink:0}
+.demoLine{margin:16px 0 36px}
+.otherCross{display:grid;gap:25px 20px;grid-template-columns:repeat(auto-fill,minmax(min(140px,100%),1fr))}
+.otherCross b{display:block;font-size:.99rem;line-height:1.25;margin-top:12px}
+.otherCross a:hover,.focusWork:hover h2,.workRef:hover{color:var(--accent)}
+/* Conversazioni, appunti e segnalazioni */
+.conversation{display:grid;grid-template-columns:minmax(0,26%) minmax(0,1fr);gap:clamp(20px,5vw,70px);align-items:start}
+.conversation aside{display:grid;align-content:start;grid-template-columns:minmax(0,1fr)}
+#page .conversation aside h2{font-size:1.08rem;margin:27px 0 8px;padding:20px 0 5px;border-top:1px solid var(--line)}
+.workRef{display:grid;grid-template-columns:49px minmax(0,1fr);gap:14px;align-items:center;line-height:1.3;padding:8px 0}
+.workRef small,.workRef b{display:block}
+.workRef small{font-size:.9rem;line-height:1.3;margin-top:5px}
+.workRef :is(.poster,.paper){border-radius:5px}
+.workRef .paper,.pair .paper{padding:4px}
+.workRef .paper svg,.pair .paper svg{font-size:.72rem}
+.conversation aside>.workRef:first-child{grid-template-columns:min(38%,100px) minmax(0,1fr);font-size:1.18rem}
+.letters{border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,34px);background:white}
+#page .topicLine h2{font:400 2rem/1.2 var(--display);letter-spacing:-.04em}
+.topicLine{padding-bottom:18px}
+.marginNote,.oneVoice{padding:20px 0;border-top:1px solid var(--line)}
+.noteWho{justify-content:flex-start;gap:12px;font-size:.96rem}
+.place{font-size:.88rem;color:var(--muted);margin-left:auto}
+#page .marginNote p,#page .oneVoice p{margin:9px 0;line-height:1.55;font-size:1.06rem}
+.quoting,.scopeNotice{margin:12px 0;padding:8px 12px;color:#62577a;border-left:3px solid #c8b7ed;background:#faf8ff;font-size:.92rem;line-height:1.45}
+.noteControls,#writeRow{display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap}
+.noteControls button{border:0;background:transparent;font-size:.92rem;color:var(--accent);font-weight:600;padding:6px 0}
+.noteControls .danger{color:#ae204b}
+.noteControls button:hover{text-decoration:underline}
+.privateNote .by{color:var(--muted)}
+#writeRow,.noteForm{padding-top:18px;border-top:1px solid var(--line)}
+#writeRow{gap:10px}
+.life{display:block;line-height:1.45;margin-top:16px}
+.threadGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:10px 28px}
+.items+h2,.mineOnly{margin-top:36px!important}
+#page .mineOnly h2{margin-bottom:5px}
+/* Profilo e pubblico */
+.fieldLine,.previewBar{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 0;border-top:1px solid var(--line);line-height:1.4}
+.fieldLine>div{min-width:0;flex:1}
+#page .fieldLine p{margin:0}
+.profileLinks{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.interestHeading{font-size:1.04rem;letter-spacing:-.02em;color:var(--muted);margin:18px 0 8px}
+.profileName{font:400 1.8rem/1.2 var(--display);letter-spacing:-.04em}
+#page .sectionHead{margin:28px 0 10px}
+#page .sectionHead h2{font-size:1.38rem}
+#page .sectionHead a{font-size:.96rem;min-height:36px}
+.audienceChoice{display:inline-flex;align-items:center;gap:6px;font-size:.9rem;line-height:1.27;padding:8px 11px;color:#575164;background:#f8f6fb;border:1px solid var(--line);border-radius:22px;text-decoration:none;max-width:45%;min-height:36px}
+.audienceChoice.granted{color:#5138ab;background:#f2effe;border-color:#e3daf8}
+.audienceChoice:hover{border-color:var(--accent)}
+#recipients{border:0;padding:3px 0;margin-top:14px}
+#recipients legend{font-size:.95rem;color:var(--muted)}
+.previewBar{margin:18px 0 22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.previewBar label{margin:0}
+#page .previewBar select{width:auto}
+.topicTags{display:flex;gap:8px;list-style:none;padding:0;flex-wrap:wrap}
+.topicTags li{padding:7px 14px;border:1px solid #e3daf8;border-radius:22px;background:#f7f4ff;color:#4e358c}
+#page .panel .listGrid{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:28px}
+#page .panel .listCard h2{font:650 1.12rem/1.2 var(--sans)}
+#page .panel .aboutText{line-height:1.55;font-size:1.09rem}
+@media(min-width:801px) and (max-width:1060px){
+ .navrow{gap:19px}.links,.utility{gap:15px}
+ .utility .nav span{display:none}.brand{font-size:1.32rem}
+ .navrow a.nav,.navrow .personal{font-size:.94rem}
+}
+@media(max-width:800px){
+ .links{gap:clamp(12px,4.7vw,25px)}
+ .junction{grid-template-columns:minmax(0,1fr);gap:26px}
+ .focusWork{display:grid;grid-template-columns:min(26%,120px) minmax(0,1fr);align-items:end;gap:0 20px}
+ .focusWork>:is(.paper,.poster){grid-row:span 2}.focusWork>span{align-self:start}
+ .focusWork:after{display:none}
+ .branches{margin-left:22px}
+ .branches:before,.branches .branch:after,.branches .branch:before{left:-20px}
+ .branches .branch:before{width:20px}
+ .conversation{grid-template-columns:minmax(0,1fr);gap:20px}
+ .conversation aside{order:2;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px}
+ .conversation aside h2,.conversation aside .marginLink,.conversation aside .workRef:first-child{grid-column:1/-1}
+ .branch{padding:16px}
+}
+@media(max-width:540px){
+ .pair{display:none}
+ .branchFoot{gap:10px 14px}
+ .links{justify-content:space-between;gap:7px}
+ .navrow .links a.nav{font-size:clamp(.84rem,3.8vw,.94rem)}
+ #page .sectionHead{gap:4px 8px}
+ .conversation aside{grid-template-columns:minmax(0,1fr)}
+ .letters{padding:18px}
+ #page .panel .listGrid{gap:20px 12px}
+ #page .panel .listCard h2{font-size:1rem}
+ .otherCross{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 12px}
+ .otherCross b{font-size:.9rem}
+ .audienceChoice{font-size:.84rem;padding:8px}
+ .fieldLine{gap:8px}
+ #page .sectionHead h2{font-size:1.2rem}
+ .place{margin-left:0}
+}
+
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav class="navrow" aria-label="Principale">
 <a href="#app" class="brand"><svg viewBox="0 0 42 42" width="38" height="38" aria-hidden="true"><path fill="#6736d9" d="M17 1Q19 17 34 19Q19 21 17 38Q14 21 0 19Q15 16 17 1"/><path fill="#e78036" d="M33 0Q34 7 41 8Q34 9 33 16Q32 9 25 8Q32 7 33 0"/><circle fill="#9d83eb" cx="32" cy="33" r="4"/></svg>Costellazioni</a>
-<div class="links"><a class="nav" href="#app">Libreria</a><a class="nav" href="#raccolte">Raccolte</a><a class="nav" href="#tavolo">Tavoli</a></div>
+<div class="links"><a class="nav" href="#app">Libreria</a><a class="nav" href="#raccolte">Raccolte</a><a class="nav" href="#incroci">Incroci</a><a class="nav" href="#tavolo">Tavoli</a></div>
 <div class="utility">
 <a class="nav" href="#salvati" aria-label="Salvati"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12q1 0 1 1v18l-7-4.5L5 22V4q0-1 1-1Z"/></svg><span>Salvati</span></a>
-<a class="personal" href="#profile"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2M16 6a4 4 0 1 1-8 0 4 4 0 0 1 8 0"/></svg>Il mio spazio</a>
+<a class="personal" href="#profile"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2M16 6a4 4 0 1 1-8 0 4 4 0 0 1 8 0"/></svg>Il mio profilo</a>
 </div></nav>
 <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
 <defs>
@@ -610,7 +742,7 @@ function idea(r){
  page(r.title,'<div class="bg-cardhead"><span class="bg-badge '+typeClass(r.artifact_type)+'">'+names[r.artifact_type]+'</span>'+r.community+' · '+r.author+pic(r.icon)+'</div><p>'+esc(r.description)+'</p><h2>Da dove partire</h2><p>'+esc(r.content)+'</p>'+
  (mine?'':'<blockquote><strong>'+r.author+' · esempio inventato</strong><br>'+esc(r.reply)+'</blockquote>')+
  (mine?provenance(r):'')+'<div id="sample"></div><label for="note">La mia idea</label><textarea maxlength="900" id="note" placeholder="Puoi anche lasciare la domanda aperta."></textarea>'+tip+
- '<div class="row"><button id="saveNote" class="btn primary">Tieni nel mio spazio</button>'+link('condividi/'+r.id,'Crea una variante')+(mine?'<button class="btn danger" id="deleteDraft">Elimina bozza</button>':'')+'</div><p id="status" role="status"></p>',mine?'Il mio spazio':'Esplora',mine?'profile':'idee');
+ '<div class="row"><button id="saveNote" class="btn primary">Tieni nel mio spazio</button>'+link('condividi/'+r.id,'Crea una variante')+(mine?'<button class="btn danger" id="deleteDraft">Elimina bozza</button>':'')+'</div><p id="status" role="status"></p>',mine?'Il mio profilo':'Esplora',mine?'profile':'idee');
  if(r.tool){
  if(!samples.has(r.id))samples.set(r.id,{source:r.title,kind:r.tool,entries:[],items:r.id==='2'?['Usa soltanto gesti','Descrivi il contrario','Puoi usare solo tre parole','Fai un suono']:['Un faro sotto il mare','Una soffitta sulla Luna','Una città dentro un seme']});
  run(samples.get(r.id),'sample',r.id);
@@ -630,7 +762,7 @@ function provenance(x){
 }
 function shelf(){return tools.map(t=>link('tool/'+t.id,t.title)).join('')}
 function profile(){
- page('Il mio spazio',myIntro()+'<hr><details><summary>Appunti, bozze, strumenti e attività</summary>'+(table?link('tavolo','Riprendi il tavolo'):'')+'<hr><h2>Contributi conservati</h2>'+(scraps.length?scraps.map(p=>'<blockquote><strong>'+esc(p.origin)+' · '+esc(p.alias)+'</strong><br>'+esc(p.value)+'<br><small>La tua copia privata</small></blockquote>').join(''):'<p>Nessun testo conservato.</p>')+'<h2>I miei strumenti</h2><div class="row">'+shelf()+link('officina','Officina')+'</div><hr><h2>Le mie bozze</h2>'+link('condividi','+ Aggiungi un’idea')+'<div class="bg-grid">'+drafts.map(cardHtml).join('')+'</div><hr><h2>Appunti</h2>'+(notes.size?[...notes].map(([id,v])=>'<p>'+link('skill/'+id,byId([...catalog,...drafts],id).title)+'</p><blockquote>'+esc(v)+'</blockquote>').join(''):'<p>Nessun appunto.</p>')+'</details><details><summary>Cancella tutte le prove</summary><p>Anche i segnalibri, i titoli aggiunti e le raccolte locali scompariranno. Il tavolo si chiuderà. I file già scaricati resteranno sul dispositivo.</p><button id="reset" class="btn danger">Sì, ricomincia</button></details>','Esplora');
+ page('Il mio profilo',myIntro()+detachedNotes()+'<hr><details><summary>Appunti, bozze, strumenti e attività</summary>'+(table?link('tavolo','Riprendi il tavolo'):'')+'<hr><h2>Contributi conservati</h2>'+(scraps.length?scraps.map(p=>'<blockquote><strong>'+esc(p.origin)+' · '+esc(p.alias)+'</strong><br>'+esc(p.value)+'<br><small>La tua copia privata</small></blockquote>').join(''):'<p>Nessun testo conservato.</p>')+'<h2>I miei strumenti</h2><div class="row">'+shelf()+link('officina','Officina')+'</div><hr><h2>Le mie bozze</h2>'+link('condividi','+ Aggiungi un’idea')+'<div class="bg-grid">'+drafts.map(cardHtml).join('')+'</div><hr><h2>Appunti</h2>'+(notes.size?[...notes].map(([id,v])=>'<p>'+link('skill/'+id,byId([...catalog,...drafts],id).title)+'</p><blockquote>'+esc(v)+'</blockquote>').join(''):'<p>Nessun appunto.</p>')+'</details><details><summary>Cancella tutte le prove</summary><p>Il profilo, le scelte di visibilità, i segnalibri, le note, i lavori e le raccolte personali scompariranno. Il tavolo si chiuderà. I file già scaricati resteranno sul dispositivo.</p><button id="reset" class="btn danger">Sì, ricomincia</button></details>','Esplora');
  connectWorks();$('reset').onclick=()=>{clearPersonal();clearLibrary();notes.clear();samples.clear();scraps=[];aliasCount=0;leaveTable();drafts=[];tools=[];switchCommunity('Tutti');location.hash='app'};
 }
 function run(t,target,source){
@@ -672,10 +804,12 @@ function route(){
  const [p,id,from]=location.hash.slice(1).split('/')
  const origin=(collection(from)||from==='salvati')?from:'app'
  const routes={
+  incroci:()=>crossings(id),margine:()=>discussion(id,from),voce:()=>voicePage(id,from),
+  persona:()=>personPage(id,from),pubblico:()=>audienceEditor(id),
   raccolte:browseLists,scaffale:()=>browseList(id),scheda:()=>titlePage(id,origin),salvati:bookmarks,
   titolo:()=>editTitle(id),modifica:()=>editTitle(id,true),nuova:newList,riempi:()=>chooseTitles(id),
   organizza:()=>organize(id,origin),importa:()=>importList(id),esporta:()=>exportList(id),
-  presentazione:introduce,lavoro:()=>editWork(id),anteprima:myPreview,incontro:profile,tavolo:tablePage,riservatezza:privacy,ascolto:listen,carta:()=>page('Principi etici',link('design','Leggi le scelte di design')+carta+link('design','Come applichiamo i principi'),'Esplora'),design:()=>page('Dai principi alle scelte di design',link('carta','Leggi i principi etici')+scelte+link('carta','Torna ai principi etici'),'Esplora'),proposta:()=>{
+  presentazione:introduce,lavoro:()=>editWork(id),anteprima:()=>myPreview(id),incontro:profile,tavolo:tablePage,riservatezza:privacy,ascolto:listen,carta:()=>page('Principi etici',link('design','Leggi le scelte di design')+carta+link('design','Come applichiamo i principi'),'Esplora'),design:()=>page('Dai principi alle scelte di design',link('carta','Leggi i principi etici')+scelte+link('carta','Torna ai principi etici'),'Esplora'),proposta:()=>{
  contribute();
  $('page').querySelector('h1').textContent='Proponi una funzione';
  document.title='Proponi una funzione · Costellazioni';
@@ -685,14 +819,15 @@ function route(){
  },skill:()=>idea(byId([...catalog,...drafts],id)),profile,condividi:()=>contribute(byId([...catalog,...drafts],id)),officina:()=>workshop(byId(tools,id)||samples.get(id)),tool:()=>tool(byId(tools,id)),
  regole:()=>page('Il nostro patto','<h2>Puoi cambiare idea</h2><p>Puoi fare una domanda, provare qualcosa o semplicemente leggere. Puoi fermarti quando vuoi.</p><h2>Ci prendiamo cura gli uni degli altri</h2><p>Critichiamo le idee con gentilezza. Chiediamo prima di cambiare il lavoro di qualcun altro. Nessuno deve dimostrare quanto è bravo.</p><h2>Le cose private restano private</h2><p>Evita nomi veri, indirizzi, scuola, numeri e foto. Se qualcosa ti mette a disagio, fermati e parlane con un adulto di cui ti fidi.</p>'+link('carta','Leggi la carta completa')+link('aiuto','Ho bisogno di aiuto'),'Esplora'),
  aiuto:()=>page('Hai bisogno di aiuto?','<p>Puoi chiudere la pagina in qualsiasi momento. Se qualcosa ti fa stare male, parlane con un adulto di cui ti fidi. Se non ti ascolta, prova con un altro.</p><blockquote>«Ho visto una cosa che mi ha fatto sentire a disagio. Possiamo parlarne insieme?»</blockquote><p>Questa è una prova. Qui non ci sono altre persone e nessuno riceve messaggi o richieste di aiuto.</p>'+link('profile','Gestisci o cancella le prove'),'Esplora'),
- info:()=>page('Per gli adulti','<div class="row">'+link('carta','Principi etici')+link('design','Scelte di design')+link('regole','Il nostro patto')+'</div><p>Costellazioni nasce dai bisogni di relazione e approfondimento che possono accompagnare la plusdotazione tra gli 8 e i 12 anni. Le attività sono aperte per interesse, senza test di ingresso. Questa demo è destinata agli adulti. Le voci dei compagni sono esempi scritti in anticipo.</p><h2>La libreria comune</h2><p>Le opere sono reali. Le raccolte di partenza sono esempi. Un titolo può far parte di più raccolte e un elenco scaricato può unirsi a quello di un’altra persona tramite file. La demo non mette in contatto i visitatori.</p><p>Le copertine sono interpretazioni grafiche originali. Le schede rimandano alle opere o ai siti di autori, editori, musei e distributori.</p><h2>Indice di inclusività</h2><p>Le tre domande finali riguardano il modo di partecipare, il diritto di rifiutare e la possibilità di incidere. Qui le risposte non sono raccolte. In futuro studieremmo solo insiemi sufficientemente ampi di attività, senza valutare persone o singoli tavoli.</p><h2>Autori e permessi</h2><p>La firma è facoltativa. Il permesso di lettura non implica il permesso di trasformare o diffondere. Le scelte simulate non costituiscono licenze.</p><h2>Limiti della prova</h2><p>Le attività si svolgono nella memoria della pagina. Nessun testo viene inviato dalla demo. Non ci sono iscrizione, verifica dell’età, moderazione, segnalazioni o pubblicazione online dei contributi. Non usare dati di minori.</p><p>La presentazione personale e gli allegati sono facoltativi e privati. Testi personali, segnalibri e file dei lavori non fanno parte degli elenchi scaricabili.</p><p><a href="#idee">Archivio delle prime attività</a></p><p>Adattamento italiano di Skillagram di Michele Loi, versione del 19 dicembre 2026. Codice AGPL-3.0.</p><a href="LICENSE.txt">Licenza</a> · <a href="index.html" download="Costellazioni.html">Scarica il codice della demo</a> · <a href="dm-sans-OFL.txt">DM Sans</a> · <a href="nunito-OFL.txt">Nunito</a> · <a href="fraunces-OFL.txt">Fraunces</a>','Esplora')};
+ info:()=>page('Per gli adulti','<div class="row">'+link('carta','Principi etici')+link('design','Scelte di design')+link('regole','Il nostro patto')+'</div><p>Costellazioni nasce dai bisogni di relazione e approfondimento che possono accompagnare la plusdotazione tra gli 8 e i 12 anni. Le attività sono aperte per interesse, senza test di ingresso. Questa demo è destinata agli adulti. Le voci dei compagni sono esempi scritti in anticipo.</p><h2>La libreria comune</h2><p>Le opere sono reali. Le raccolte di partenza sono esempi. Un titolo può far parte di più raccolte e un elenco scaricato può unirsi a quello di un’altra persona tramite file. La demo non mette in contatto i visitatori.</p><p>Le copertine sono interpretazioni grafiche originali. Le schede rimandano alle opere o ai siti di autori, editori, musei e distributori.</p><h2>Indice di inclusività</h2><p>Le tre domande finali riguardano il modo di partecipare, il diritto di rifiutare e la possibilità di incidere. Qui le risposte non sono raccolte. In futuro studieremmo solo insiemi sufficientemente ampi di attività, senza valutare persone o singoli tavoli.</p><h2>Autori e permessi</h2><p>La firma è facoltativa. Il permesso di lettura non implica il permesso di trasformare o diffondere. Le scelte simulate non costituiscono licenze.</p><h2>Limiti della prova</h2><p>Le attività si svolgono nella memoria della pagina. Nessun testo viene inviato dalla demo. Non ci sono iscrizione, verifica dell’età, moderazione, segnalazioni o pubblicazione online dei contributi. Non usare dati di minori.</p><p>In Incroci una stessa opera porta a conversazioni distinte. Alcune firme aprono profili di esempio, altre rimangono nella raccolta. Nel profilo si può simulare la scelta del pubblico per ciascun elemento e verificare ciò che vedrebbe una singola persona. Testi personali, segnalibri e file dei lavori non fanno parte degli elenchi scaricabili.</p><p><a href="#idee">Archivio delle prime attività</a></p><p>Adattamento italiano di Skillagram di Michele Loi, versione del 19 dicembre 2026. Codice AGPL-3.0.</p><a href="LICENSE.txt">Licenza</a> · <a href="index.html" download="Costellazioni.html">Scarica il codice della demo</a> · <a href="dm-sans-OFL.txt">DM Sans</a> · <a href="nunito-OFL.txt">Nunito</a> · <a href="fraunces-OFL.txt">Fraunces</a>','Esplora')};
  const sub=Object.hasOwn(routes,p),archived=p==='idee'
  $('app').hidden=sub||archived
  $('page').hidden=!sub
  $('archive').hidden=!archived
  $('ideas').hidden=!archived
- const nav=['raccolte','scaffale','riempi','importa','esporta','nuova'].includes(p)?'raccolte':
-  ['profile','presentazione','lavoro','anteprima','officina','tool'].includes(p)?'profile':
+ const nav=['incroci','margine','voce','persona'].includes(p)?'incroci':
+  ['raccolte','scaffale','riempi','importa','esporta','nuova'].includes(p)?'raccolte':
+  ['profile','pubblico','presentazione','lavoro','anteprima','officina','tool'].includes(p)?'profile':
   ['salvati','tavolo'].includes(p)?p:(sub&&!['scheda','titolo','modifica','organizza'].includes(p))||archived?'':'app'
  document.querySelectorAll('.navrow a:not(.brand)').forEach(a=>{
   a.removeAttribute('aria-current')
@@ -710,7 +845,7 @@ function route(){
  window.scrollTo(0,0)
 }
 const carta="<h2>Perché esistiamo</h2><p>Un bambino può avere amici e sentirsi solo quando vuole esplorare una domanda che lo appassiona. Può anche desiderare, il giorno dopo, soltanto di giocare. Entrambe le esperienze meritano spazio.</p><p>Costellazioni nasce per favorire l’amicizia, l’appartenenza e la libertà di esplorare. Assume come punto di partenza alcuni bisogni che possono accompagnare la plusdotazione. Riconoscere un bisogno dà una ragione per offrire un’opportunità. Non attribuisce un maggior valore a chi la riceve.</p><h2>P1. Appartenenza senza condizioni di merito</h2><p><strong>Ogni bambino ha diritto a trovare qualcuno con cui condividere la propria meraviglia senza dover dimostrare quanto vale.</strong></p><p>L’appartenenza ha valore in sé. Non si guadagna con l’intelligenza, la produttività, la popolarità o la disponibilità ad aiutare. Anche chi non offre nulla al gruppo conserva lo stesso diritto di farne parte.</p><h2>P2. Pari dignità e giustizia nell’accesso</h2><p><strong>L’attenzione a un bisogno specifico è giusta quando rimuove un ostacolo alla partecipazione.</strong></p><p>Un’abilità non conferisce autorità sugli altri. Una difficoltà non diminuisce il diritto di parola. L’accesso alle occasioni di incontro non dovrebbe dipendere dalle risorse economiche e culturali della famiglia o dalla possibilità di ottenere un riconoscimento formale.</p><h2>P3. Libertà di essere bambini</h2><p><strong>Ogni bambino ha diritto alla complessità intellettuale e alle tutele della propria età, contemporaneamente.</strong></p><p>Lo sviluppo può procedere a ritmi diseguali. Saper affrontare un problema astratto non implica saper affrontare da soli un conflitto o una pressione sociale. Giocare, annoiarsi, sbagliare e lasciare qualcosa incompiuto fanno parte di una vita buona. Nessun talento crea un dovere di prestazione.</p><h2>P4. Inclusione e pluralità dei modi di partecipare</h2><p><strong>La responsabilità di rendere possibile la partecipazione ricade anche su chi costruisce l’ambiente.</strong></p><p>Parlare, scrivere, disegnare, osservare e prendersi tempo sono modi legittimi di esserci. Chi incontra barriere cognitive, sensoriali, linguistiche o relazionali ha diritto a trovare percorsi accessibili. Un bambino può avere insieme capacità avanzate e necessità di sostegno. Non deve giustificarsi per ottenere spazio.</p><h2>P5. Agenzialità individuale e collettiva</h2><p><strong>Ogni bambino ha diritto di comprendere, immaginare, modificare e contribuire a costruire l’ambiente digitale che abita.</strong></p><p>Questo diritto comprende inventare funzioni che gli adulti non avevano immaginato, discutere le regole e incidere sulle decisioni. Comprende anche rifiutare una modifica proposta da altri. Il limite è la pari libertà, dignità e sicurezza di ciascuno. Gli adulti devono spiegare e rendere contestabili i limiti che impongono.</p><h2>P6. Libertà nelle relazioni e tutela dal potere del gruppo</h2><p><strong>Ogni bambino può scegliere con chi collaborare, dissentire e uscire senza subire ritorsioni.</strong></p><p>L’amicizia non si può imporre. Il desiderio di essere accettati può rendere difficile dire di no. La maggioranza non può disporre della voce, del lavoro o della riservatezza di una persona. Chi sceglie di restare in disparte deve poter tornare a partecipare.</p><h2>P7. Sicurezza e responsabilità degli adulti</h2><p><strong>Prevenire il danno e intervenire quando accade è responsabilità degli adulti che organizzano la comunità.</strong></p><p>Un bambino ha diritto a essere ascoltato, protetto e informato su ciò che avverrà dopo una richiesta di aiuto. Non gli si può chiedere di difendersi da solo o di dimostrare la propria innocenza per ricevere sostegno. Anche chi esercita funzioni di tutela deve rispondere delle proprie decisioni.</p><h2>P8. Riservatezza e autonomia crescente</h2><p><strong>Il bambino ha una vita privata anche nei confronti di chi lo protegge.</strong></p><p>Ha diritto di sapere chi può conoscere che cosa di lui, per quale ragione e per quanto tempo. Ogni interferenza richiede una ragione concreta e deve essere proporzionata. La capacità di scegliere va sostenuta mentre cresce. Ciò che una persona ha detto o fatto da bambina non deve definirla per sempre.</p><h2>P9. Libertà dell’attenzione</h2><p><strong>Il tempo del bambino appartiene al bambino.</strong></p><p>La possibilità di fermarsi senza perdere amicizie, opportunità o riconoscimento è parte della libertà di partecipare. Sfruttare il bisogno di appartenenza, la paura di essere esclusi o la curiosità per prolungare l’uso viola questa libertà. Una relazione che prosegue fuori dalla piattaforma può essere un esito pienamente riuscito.</p><h2>P10. Primato delle relazioni umane</h2><p><strong>La tecnologia deve ampliare la capacità di capire, creare e incontrare altre persone.</strong></p><p>L’intelligenza artificiale può sostenere la curiosità e l’autonomia. Non deve coltivare dipendenza affettiva, simulare un’amicizia esclusiva o arrogarsi l’autorità di stabilire chi sia il bambino, quanto valga o che cosa provi. Le responsabilità educative e di tutela restano umane.</p><h2>P11. Paternità delle opere e libertà creativa</h2><p><strong>Chi crea ha diritto al riconoscimento del proprio contributo e a una scelta effettiva sugli usi che ne fanno gli altri.</strong></p><p>Condividere un lavoro non significa rinunciare al controllo su di esso. Il desiderio di collaborare merita lo stesso rispetto del desiderio di tenere per sé una creazione. Il contributo di ciascuno conserva valore nel lavoro comune. La partecipazione dei bambini non deve diventare lavoro gratuito a vantaggio della piattaforma.</p><h2>P12. Indipendenza economica e responsabilità della comunità</h2><p><strong>Il benessere dei bambini viene prima degli interessi economici e della crescita della piattaforma.</strong></p><p>Chi finanzia, governa e progetta la comunità deve rispondere delle conseguenze delle proprie scelte. L’esperienza dei bambini, soprattutto di chi si sente escluso o decide di andarsene, ha valore nel giudicare il progetto. I bambini devono poter chiedere ragioni, ottenere una revisione e sapere che cosa è cambiato grazie alla loro voce.</p><h2>Quando due principi entrano in tensione</h2><p>Chi intende limitare una libertà deve indicare quale danno concreto vuole prevenire, chi potrebbe subirlo e perché una misura meno restrittiva sarebbe insufficiente. La persona interessata ha diritto di essere ascoltata. La limitazione deve poter essere riesaminata e cessare quando viene meno la ragione che la giustifica.</p><p>La domanda decisiva è se un bambino possa sentirsi accolto, stringere relazioni liberamente e contribuire a cambiare il proprio ambiente senza dover rinunciare alla propria sicurezza, alla propria riservatezza o alla possibilità di dire di no.</p>";
-const scelte="<p>I riferimenti P1–P12 rimandano alla Carta etica. Una scelta può essere sostituita se troviamo un modo migliore per rispettare gli stessi principi. Per esempio, il diritto a dissentire è un principio. Il limite di tre posti è una decisione prudenziale da verificare.</p><p>La demo locale usa personaggi inventati e conserva le prove nella memoria della pagina. Le scelte relative a persone reali richiedono un ambiente separato, responsabilità assegnate e verifiche prima di invitare minori.</p><h2>1. Come presentarsi senza creare un’élite</h2><p><strong>P1 · Appartenenza, P2 · Pari dignità, P3 · Libertà di essere bambini.</strong> Se il messaggio promette appartenenza a chi dimostra una qualità, trasforma il bisogno di amicizia in una prova da superare. Anche un complimento può far temere di perdere il proprio posto quando si sbaglia. La pagina iniziale dà accesso diretto alle opere.</p><p><strong>Pagina iniziale.</strong> La libreria comune contiene opere segnalate da chi frequenta lo spazio. Si può consultare tutto senza presentarsi, pubblicare o rispondere a una domanda. Le persone decidono come accostare i titoli nelle raccolte.</p><p><strong>Per le famiglie.</strong> La curiosità può nascere da un fumetto, una canzone, un gioco o un interesse condiviso. Ogni partecipante può consultare la libreria senza lasciare un contributo.</p><p><strong>Presentazione istituzionale.</strong> «Costellazioni nasce per rispondere ai bisogni di relazione e approfondimento che possono accompagnare la plusdotazione nell’infanzia. Le attività accolgono chi condivide un interesse, senza richiedere un punteggio o una certificazione.» Questa spiegazione resta accessibile agli adulti. Nessun bambino riceve un’etichetta nel profilo.</p><p><strong>Come verificarlo.</strong> Verificare che si possa passare da un libro a una raccolta, trovare un film e andare via senza mai compilare un modulo.</p><h2>2. Chi si incontra e che cosa si può fare insieme</h2><p><strong>P2 · Accesso, P3 · Sviluppo, P4 · Inclusione.</strong> Un interesse molto avanzato può convivere con un bisogno di protezione tipico dell’età. Perciò usiamo la fascia d’età per delimitare gli incontri e l’interesse scelto per proporre un’attività. Una competenza elevata non apre una stanza con adulti o ragazzi più grandi.</p><p><strong>Nella demo.</strong> Le opere hanno una scheda con riferimenti esterni selezionati. Le raccolte possono mescolare linguaggi. Un file JSON permette di unire elenchi con anteprima e riconoscimento dei doppioni. Solo nome della raccolta, titoli, tipi di opera e autori fanno parte del file. Una volta scaricato, il file è separato dalla demo. Non ci sono voti o classifiche.</p><p><strong>Da realizzare.</strong> Offrire testo, disegno e modalità asincrone, senza webcam obbligatoria. Consentire richieste di accessibilità senza una diagnosi. Alternare interessi scelti e proposte inattese controllabili. In caso di posti limitati, usare turni trasparenti e sostegno economico.</p><p><strong>Prova.</strong> Un bambino che vuole solo osservare e uno che ha bisogno di più tempo devono poter tornare alla stessa attività senza perdere il turno o giustificarsi.</p><h2>3. Perché iniziare da soli e fermarsi a tre</h2><p><strong>P5 · Agenzialità, P6 · Libertà relazionale, P7 · Tutela, P8 · Riservatezza.</strong> Collaborare aumenta sia le possibilità creative sia la pressione sociale. Allargare un tavolo cambia chi può vedere un lavoro e il potere reciproco. Perciò ogni passaggio è facoltativo e richiede una nuova decisione.</p><p><strong>Passo 1 · Da soli.</strong> Si sceglie un oggetto comune e si può scrivere una parte privata o passare. Il lavoro individuale è già un’attività completa. Il bambino non deve produrre qualcosa per accedere all’incontro.</p><p><strong>Passo 2 · In due.</strong> Il sistema propone una collaborazione sul progetto. Serve il sì di entrambi. La coppia lavora su un foglio delimitato, senza messaggistica privata. Anche una coppia può esercitare pressione. Nel servizio reale il foglio deve essere soggetto a moderazione dichiarata.</p><p><strong>Passo 3 · Eventualmente in tre.</strong> Una volta provata la coppia, il terzo posto si apre soltanto con tre assensi separati, compreso quello di chi arriva. Un rifiuto o una mancata risposta lascia il tavolo invariato. Si comunica solo l’esito. I contributi precedenti tornano privati e l’autore può ricondividerli. I tre posti includono chi avvia il gruppo.</p><p><strong>Passo 4 · Fermarsi o uscire.</strong> Si conservano i propri contributi. Nessuna espulsione a maggioranza, nessuna penalità e nessuna spiegazione obbligatoria. Se due vogliono trasformare il lavoro di un terzo che rifiuta, possono ripartire da materiale proprio. Il moderatore può intervenire per tutela e deve motivare la decisione attraverso un canale riservato.</p><p><strong>Nella demo.</strong> Un tavolo può partire da un titolo o rimanere senza un tema. La sola lettura è sufficiente. Le decisioni degli altri sono simulate. Ogni ampliamento richiede il consenso di tutti e fa scadere la visibilità dei contributi. Il limite è di tre posti.</p><p><strong>Per gruppi reali.</strong> Il server deve verificare in un’unica operazione il limite, la composizione e l’assenso individuale. Nessuno può confermare per gli altri. Verificare due richieste simultanee per il terzo posto, uscita durante un invito e tentativo di riaprire un contenuto con un vecchio collegamento. Se cambia la composizione, scadono gli assensi precedenti. Il presidio di tutela resta esterno al tavolo e dichiarato.</p><h2>4. Anonimato, firme e responsabilità</h2><p><strong>P6 · Libertà di rifiutare, P7 · Tutela, P8 · Vita privata.</strong> Un nome persistente aiuta a ritrovarsi. Un identificatore pubblico permanente collega esperienze che un bambino potrebbe voler tenere separate. La scelta è uno pseudonimo stabile per la durata del progetto, senza una rubrica pubblica trasversale.</p><p><strong>Nella demo.</strong> Puoi scegliere un soprannome nel tuo spazio personale. La tua presentazione, le passioni e gli allegati restano privati. Il tavolo assegna uno pseudonimo locale da un elenco a rotazione. La firma si può nascondere. Una frase, il tempo di risposta o l’assenza di un contributo possono comunque rivelare chi ha scritto o rifiutato. La demo non raccoglie identità di bambini o tutori.</p><p><strong>Nel servizio reale.</strong> I compagni vedrebbero alias e contributi autorizzati. Il moderatore vedrebbe il foglio e le segnalazioni di competenza, senza accesso ordinario agli appunti privati. Il contatto del tutore resterebbe separato. Solo personale incaricato della tutela potrebbe ricongiungerlo a un caso secondo criteri espliciti, con motivo, registrazione e revisione. Informare prima il bambino su che cosa è visibile agli adulti.</p><p><strong>Prova.</strong> Verificare che un compagno non possa collegare due pseudonimi mediante un profilo, una ricerca o metadati comuni. Un adulto incaricato deve poter gestire una segnalazione senza esporre l’identità di chi segnala al tavolo.</p><h2>5. Dalla reputazione a un indice di inclusività</h2><p><strong>P1 · Appartenenza, P4 · Inclusione, P6 · Dissenso, P12 · Responsabilità.</strong> Premiare chi appare accogliente incentiva la ricerca di approvazione. Può penalizzare proprio chi parla poco, rifiuta una richiesta o pone un limite. La domanda da misurare è se l’attività ha lasciato spazio a chi vi ha preso parte.</p><p><strong>Nella demo.</strong> Alla chiusura del tavolo si può riflettere su tre domande. «Ho potuto partecipare a modo mio?» «Ho potuto dire di no o passare senza pressioni?» «Ho potuto influire su una scelta, se lo volevo?» Si può saltare tutto. La pagina propone spunti locali e scarta le risposte all’uscita. Nessun voto al bambino o al tavolo.</p><p><strong>Ipotesi di misurazione.</strong> In un futuro studio volontario, per ciascuna domanda calcolare 100 × (risposte sì + 0,5 × risposte in parte) / risposte valide. Un no vale zero. Omissioni e preferisco non rispondere restano fuori dal denominatore. Riportare separatamente la partecipazione all’indagine, senza interpretare il silenzio come soddisfazione. Sono pesi da verificare con bambini ed educatori.</p><p><strong>Come leggerlo.</strong> Conservare tre dimensioni. Se serve un indice sintetico interno, prendere il minimo dei tre valori. Con 85 per accessibilità, 55 per libertà di rifiuto e 90 per voce nelle scelte, l’indice è 55. La priorità è rendere il rifiuto più facile. Un buon dato medio non deve coprire la pressione del gruppo. Questo è un esempio inventato, non una scala validata.</p><p><strong>Limiti.</strong> Solo aggregati per tipo di attività e finestra temporale prestabilita, mai per singolo tavolo. Come prima ipotesi, sospendere il calcolo sotto 30 rispondenti distinti per dimensione provenienti da almeno 10 tavoli. Una soglia da sola non garantisce anonimato. Evitare incroci e confronti fra finestre che rivelino un partecipante. Se non è possibile farlo con dati minimi e senza tracciare i bambini, rinunciare all’indice. Nessun uso per suggerire amici, distribuire visibilità o sanzionare.</p><p><strong>Prova.</strong> Un rifiuto non modifica accesso o reputazione. Un tavolo di tre non riceve mai conteggi o risultati. Una richiesta di aiuto segue sempre un canale separato e immediato, anche se il campione statistico è insufficiente.</p><h2>6. Proprietà intellettuale e lavoro comune</h2><p><strong>P5 · Agenzialità, P8 · Riservatezza, P11 · Paternità.</strong> Se mostrare un’invenzione equivalesse a regalarne il controllo, il prezzo della collaborazione sarebbe troppo alto. Separiamo chi ha contribuito, chi vede la firma e quali usi sono autorizzati.</p><p><strong>Nella demo.</strong> Il contributo nasce privato. Si può scegliere fra sola lettura e possibilità di creare varianti nel tavolo corrente, anche con firma nascosta. Il ritiro interrompe la visibilità simulata. Una variante di una bozza o di uno strumento conserva il titolo della fonte. Queste preferenze dimostrano l’interfaccia. Non stipulano un contratto né certificano la titolarità.</p><p><strong>Per il servizio reale.</strong> Registrare per ogni versione origine, contributori, attribuzione scelta, destinatari, usi consentiti, durata e ritiro. Per un’opera comune la regola prudenziale della piattaforma è l’assenso di tutti i contributori per un nuovo uso comune, con le autorizzazioni richieste ai rappresentanti. Un rifiuto lascia disponibili le creazioni indipendenti. Prevedere contestazione e revisione umana. Vietare vendita e addestramento sui lavori dei bambini. La licenza del software non si estende automaticamente ai contenuti.</p><p><strong>Esempio.</strong> Una bambina inventa una parola. Un compagno ne disegna il simbolo. Entrambi possono mostrare la pagina al tavolo. Se uno dei due non autorizza il riuso della pagina, nessuno la esporta come opera comune. Prima di ogni permesso si chiarisce quali usi futuri si possono bloccare e quali copie già autorizzate potrebbero rimanere.</p><p><strong>Verifica necessaria.</strong> Distinguere il riconoscimento etico di ogni apporto dalla protezione giuridica di una specifica opera. Per la fascia 8–12 anni non trattare un clic del bambino come licenza sufficiente. Prima dell’apertura verificare titolarità, rappresentanza, autorizzazioni e regole per le opere realizzate insieme alla luce della legge italiana sul diritto d’autore, in particolare articoli 1, 6, 10, 20, 107–110.</p><h2>7. Officina, intelligenza artificiale e diritto di cambiare il progetto</h2><p><strong>P5 · Agenzialità, P7 · Tutela, P10 · Primato delle relazioni umane, P11 · Creatività.</strong> La libertà di costruire richiede poteri reali sul proprio spazio e limiti quando una modifica ha effetti su altre persone.</p><p><strong>Nella demo.</strong> Si può costruire una raccolta di parole o un estrattore di idee, provare una configurazione, aggiungerla alla piazza, rimuoverla o proporre una funzione ulteriore. Le prove sono locali e non eseguono codice dei partecipanti. Non è attivo alcun assistente artificiale.</p><p><strong>Passo successivo.</strong> Per una nuova funzione proposta dai bambini prevedere prototipo privato, revisione tecnica ed etica con motivazione, possibilità di correggere o ricorrere, prova volontaria e possibilità di tornare indietro. Una proposta disegnata ha lo stesso diritto di esame di una già programmata. Se in futuro un assistente aiuta a costruire, dichiara il suo ruolo e spiega i passaggi. Escludere amicizia simulata, inferenze emotive e stime cognitive.</p><p><strong>Prova.</strong> Un bambino propone di aggiungere un colore a ogni parola. Un altro può scegliere un simbolo o continuare con il testo. Nessuno perde il dizionario per aver rifiutato la modifica.</p><h2>8. Condizioni per aprire la comunità</h2><p><strong>P7 · Tutela, P8 · Riservatezza, P9 · Attenzione, P12 · Responsabilità.</strong> Le tutele hanno un costo. Se le risorse non coprono il presidio umano, si riducono le sessioni disponibili. Il numero di utenti non giustifica un presidio insufficiente.</p><p><strong>Prima di coinvolgere minori.</strong> Separare i dati dei partecipanti dai contatti dei tutori e limitare le autorizzazioni per ruolo. Valutare impatto, età e autorizzazioni, spiegare il funzionamento ai bambini e ottenere il loro assenso. Attivare moderazione formata, blocco, segnalazione riservata, tempi di risposta, gestione dei casi urgenti e revisione indipendente per reclami contro un moderatore. Verificare con simulazioni che la procedura funzioni, anche fuori orario. Gli orientamenti europei sulla tutela dei minori online sono un riferimento, non una certificazione.</p><p><strong>Finanziamento e governo.</strong> Valutare quote sostenibili, borse e convenzioni con enti educativi. Escludere pubblicità e incentivi legati al tempo trascorso. Adottare attività finite e pause senza perdita di accesso. Istituire un consiglio a rotazione anche con bambini, un organo di garanzia indipendente e un registro delle decisioni con motivazioni prive di dati identificativi.</p><p><strong>Criterio per continuare.</strong> Verificare se si sono create occasioni di amicizia, se il dissenso era davvero possibile e se una proposta dei bambini ha cambiato qualcosa. Raccogliere anche le ragioni di chi ha smesso, solo su base volontaria. Se la risposta è negativa, correggere l’ambiente prima di estenderlo.</p>";
+const scelte="<p>I riferimenti P1–P12 rimandano alla Carta etica. Una scelta può essere sostituita se troviamo un modo migliore per rispettare gli stessi principi. Per esempio, il diritto a dissentire è un principio. Il limite di tre posti è una decisione prudenziale da verificare.</p><p>La demo locale usa personaggi inventati e conserva le prove nella memoria della pagina. Le scelte relative a persone reali richiedono un ambiente separato, responsabilità assegnate e verifiche prima di invitare minori.</p><h2>1. Come presentarsi senza creare un’élite</h2><p><strong>P1 · Appartenenza, P2 · Pari dignità, P3 · Libertà di essere bambini.</strong> Se il messaggio promette appartenenza a chi dimostra una qualità, trasforma il bisogno di amicizia in una prova da superare. Anche un complimento può far temere di perdere il proprio posto quando si sbaglia. La pagina iniziale dà accesso diretto alle opere.</p><p><strong>Pagina iniziale.</strong> La libreria comune contiene opere segnalate da chi frequenta lo spazio. Si può consultare tutto senza presentarsi, pubblicare o rispondere a una domanda. Le persone decidono come accostare i titoli nelle raccolte.</p><p><strong>Per le famiglie.</strong> La curiosità può nascere da un fumetto, una canzone, un gioco o un interesse condiviso. Ogni partecipante può consultare la libreria senza lasciare un contributo.</p><p><strong>Presentazione istituzionale.</strong> «Costellazioni nasce per rispondere ai bisogni di relazione e approfondimento che possono accompagnare la plusdotazione nell’infanzia. Le attività accolgono chi condivide un interesse, senza richiedere un punteggio o una certificazione.» Questa spiegazione resta accessibile agli adulti. Nessun bambino riceve un’etichetta nel profilo.</p><p><strong>Come verificarlo.</strong> Verificare che si possa passare da un libro a una raccolta, trovare un film e andare via senza mai compilare un modulo.</p><h2>2. Chi si incontra e che cosa si può fare insieme</h2><p><strong>P2 · Accesso, P3 · Sviluppo, P4 · Inclusione.</strong> Un interesse molto avanzato può convivere con un bisogno di protezione tipico dell’età. Perciò usiamo la fascia d’età per delimitare gli incontri e l’interesse scelto per proporre un’attività. Una competenza elevata non apre una stanza con adulti o ragazzi più grandi.</p><p><strong>Nella demo.</strong> Le opere hanno una scheda con riferimenti esterni selezionati. Le raccolte possono mescolare linguaggi. In Incroci uno stesso titolo appare accanto ai brani delle conversazioni che lo riguardano. Ogni conversazione appartiene a una sola coppia di opera e raccolta. Una nota può limitarsi a indicare un altro titolo. Le risposte degli esempi sono scritte in anticipo. Un file JSON permette di unire elenchi con anteprima e riconoscimento dei doppioni. Solo nome della raccolta, titoli, tipi di opera e autori fanno parte del file. Una volta scaricato, il file è separato dalla demo. Non ci sono voti o classifiche.</p><p><strong>Da realizzare.</strong> Offrire testo, disegno e modalità asincrone, senza webcam obbligatoria. Consentire richieste di accessibilità senza una diagnosi. Alternare interessi scelti e proposte inattese controllabili. In caso di posti limitati, usare turni trasparenti e sostegno economico.</p><p><strong>Prova.</strong> Un bambino che vuole solo osservare e uno che ha bisogno di più tempo devono poter tornare alla stessa attività senza perdere il turno o giustificarsi.</p><h2>3. Perché iniziare da soli e fermarsi a tre</h2><p><strong>P5 · Agenzialità, P6 · Libertà relazionale, P7 · Tutela, P8 · Riservatezza.</strong> Collaborare aumenta sia le possibilità creative sia la pressione sociale. Allargare un tavolo cambia chi può vedere un lavoro e il potere reciproco. Perciò ogni passaggio è facoltativo e richiede una nuova decisione.</p><p><strong>Passo 1 · Da soli.</strong> Si sceglie un oggetto comune e si può scrivere una parte privata o passare. Il lavoro individuale è già un’attività completa. Il bambino non deve produrre qualcosa per accedere all’incontro.</p><p><strong>Passo 2 · In due.</strong> Il sistema propone una collaborazione sul progetto. Serve il sì di entrambi. La coppia lavora su un foglio delimitato, senza messaggistica privata. Anche una coppia può esercitare pressione. Nel servizio reale il foglio deve essere soggetto a moderazione dichiarata.</p><p><strong>Passo 3 · Eventualmente in tre.</strong> Una volta provata la coppia, il terzo posto si apre soltanto con tre assensi separati, compreso quello di chi arriva. Un rifiuto o una mancata risposta lascia il tavolo invariato. Si comunica solo l’esito. I contributi precedenti tornano privati e l’autore può ricondividerli. I tre posti includono chi avvia il gruppo.</p><p><strong>Passo 4 · Fermarsi o uscire.</strong> Si conservano i propri contributi. Nessuna espulsione a maggioranza, nessuna penalità e nessuna spiegazione obbligatoria. Se due vogliono trasformare il lavoro di un terzo che rifiuta, possono ripartire da materiale proprio. Il moderatore può intervenire per tutela e deve motivare la decisione attraverso un canale riservato.</p><p><strong>Nella demo.</strong> Un tavolo può partire da un titolo o rimanere senza un tema. La sola lettura è sufficiente. Le decisioni degli altri sono simulate. Ogni ampliamento richiede il consenso di tutti e fa scadere la visibilità dei contributi. Il limite è di tre posti.</p><p><strong>Per gruppi reali.</strong> Il server deve verificare in un’unica operazione il limite, la composizione e l’assenso individuale. Nessuno può confermare per gli altri. Verificare due richieste simultanee per il terzo posto, uscita durante un invito e tentativo di riaprire un contenuto con un vecchio collegamento. Se cambia la composizione, scadono gli assensi precedenti. Il presidio di tutela resta esterno al tavolo e dichiarato.</p><h2>4. Anonimato, firme e responsabilità</h2><p><strong>P6 · Libertà di rifiutare, P7 · Tutela, P8 · Vita privata.</strong> Un nome persistente aiuta a ritrovarsi. Un identificatore pubblico permanente collega esperienze che un bambino potrebbe voler tenere separate. Il profilo riunisce le scelte della persona. Una firma può portare al profilo, restare nella raccolta o mancare. Gli pseudonimi dei tavoli restano separati. Letture e conversazioni non compongono un registro pubblico.</p><p><strong>Nella demo.</strong> Ogni elemento ha un pubblico proprio. Soprannome, presentazione, ciascun interesse, raccolta e lavoro partono da “Solo io”. Si possono scegliere singole persone o tutta la comunità simulata. L’anteprima mostra il risultato per ciascun destinatario. Cambiare il contenuto riporta la voce a “Solo io”. Mostrare una raccolta non apre gli appunti o i lavori collegati. Un lavoro comprende il suo eventuale allegato. Il tavolo assegna uno pseudonimo locale da un elenco a rotazione. La firma si può nascondere. Una frase, il tempo di risposta o l’assenza di un contributo possono comunque rivelare chi ha scritto o rifiutato. La demo non raccoglie identità di bambini o tutori.</p><p><strong>Nel servizio reale.</strong> I compagni vedrebbero alias e contributi autorizzati. Il moderatore vedrebbe il foglio e le segnalazioni di competenza, senza accesso ordinario agli appunti privati. Il contatto del tutore resterebbe separato. Solo personale incaricato della tutela potrebbe ricongiungerlo a un caso secondo criteri espliciti, con motivo, registrazione e revisione. Informare prima il bambino su che cosa è visibile agli adulti.</p><p><strong>Prova.</strong> Verificare che Ira e Max vedano soltanto gli elementi autorizzati per ciascuno, anche dopo un ritiro. Un compagno non deve poter ricavare dal profilo i nomi usati nei tavoli. Un adulto incaricato deve poter gestire una segnalazione senza esporre l’identità di chi segnala al tavolo.</p><h2>5. Dalla reputazione a un indice di inclusività</h2><p><strong>P1 · Appartenenza, P4 · Inclusione, P6 · Dissenso, P12 · Responsabilità.</strong> Premiare chi appare accogliente incentiva la ricerca di approvazione. Può penalizzare proprio chi parla poco, rifiuta una richiesta o pone un limite. La domanda da misurare è se l’attività ha lasciato spazio a chi vi ha preso parte.</p><p><strong>Nella demo.</strong> Alla chiusura del tavolo si può riflettere su tre domande. «Ho potuto partecipare a modo mio?» «Ho potuto dire di no o passare senza pressioni?» «Ho potuto influire su una scelta, se lo volevo?» Si può saltare tutto. La pagina propone spunti locali e scarta le risposte all’uscita. Nessun voto al bambino o al tavolo.</p><p><strong>Ipotesi di misurazione.</strong> In un futuro studio volontario, per ciascuna domanda calcolare 100 × (risposte sì + 0,5 × risposte in parte) / risposte valide. Un no vale zero. Omissioni e preferisco non rispondere restano fuori dal denominatore. Riportare separatamente la partecipazione all’indagine, senza interpretare il silenzio come soddisfazione. Sono pesi da verificare con bambini ed educatori.</p><p><strong>Come leggerlo.</strong> Conservare tre dimensioni. Se serve un indice sintetico interno, prendere il minimo dei tre valori. Con 85 per accessibilità, 55 per libertà di rifiuto e 90 per voce nelle scelte, l’indice è 55. La priorità è rendere il rifiuto più facile. Un buon dato medio non deve coprire la pressione del gruppo. Questo è un esempio inventato, non una scala validata.</p><p><strong>Limiti.</strong> Solo aggregati per tipo di attività e finestra temporale prestabilita, mai per singolo tavolo. Come prima ipotesi, sospendere il calcolo sotto 30 rispondenti distinti per dimensione provenienti da almeno 10 tavoli. Una soglia da sola non garantisce anonimato. Evitare incroci e confronti fra finestre che rivelino un partecipante. Se non è possibile farlo con dati minimi e senza tracciare i bambini, rinunciare all’indice. Nessun uso per suggerire amici, distribuire visibilità o sanzionare.</p><p><strong>Prova.</strong> Un rifiuto non modifica accesso o reputazione. Un tavolo di tre non riceve mai conteggi o risultati. Una richiesta di aiuto segue sempre un canale separato e immediato, anche se il campione statistico è insufficiente.</p><h2>6. Proprietà intellettuale e lavoro comune</h2><p><strong>P5 · Agenzialità, P8 · Riservatezza, P11 · Paternità.</strong> Se mostrare un’invenzione equivalesse a regalarne il controllo, il prezzo della collaborazione sarebbe troppo alto. Separiamo chi ha contribuito, chi vede la firma e quali usi sono autorizzati.</p><p><strong>Nella demo.</strong> Il contributo nasce privato. Si può scegliere fra sola lettura e possibilità di creare varianti nel tavolo corrente, anche con firma nascosta. Il ritiro interrompe la visibilità simulata. Una variante di una bozza o di uno strumento conserva il titolo della fonte. Queste preferenze dimostrano l’interfaccia. Non stipulano un contratto né certificano la titolarità.</p><p><strong>Per il servizio reale.</strong> Registrare per ogni versione origine, contributori, attribuzione scelta, destinatari, usi consentiti, durata e ritiro. Per un’opera comune la regola prudenziale della piattaforma è l’assenso di tutti i contributori per un nuovo uso comune, con le autorizzazioni richieste ai rappresentanti. Un rifiuto lascia disponibili le creazioni indipendenti. Prevedere contestazione e revisione umana. Vietare vendita e addestramento sui lavori dei bambini. La licenza del software non si estende automaticamente ai contenuti.</p><p><strong>Esempio.</strong> Una bambina inventa una parola. Un compagno ne disegna il simbolo. Entrambi possono mostrare la pagina al tavolo. Se uno dei due non autorizza il riuso della pagina, nessuno la esporta come opera comune. Prima di ogni permesso si chiarisce quali usi futuri si possono bloccare e quali copie già autorizzate potrebbero rimanere.</p><p><strong>Verifica necessaria.</strong> Distinguere il riconoscimento etico di ogni apporto dalla protezione giuridica di una specifica opera. Per la fascia 8–12 anni non trattare un clic del bambino come licenza sufficiente. Prima dell’apertura verificare titolarità, rappresentanza, autorizzazioni e regole per le opere realizzate insieme alla luce della legge italiana sul diritto d’autore, in particolare articoli 1, 6, 10, 20, 107–110.</p><h2>7. Officina, intelligenza artificiale e diritto di cambiare il progetto</h2><p><strong>P5 · Agenzialità, P7 · Tutela, P10 · Primato delle relazioni umane, P11 · Creatività.</strong> La libertà di costruire richiede poteri reali sul proprio spazio e limiti quando una modifica ha effetti su altre persone.</p><p><strong>Nella demo.</strong> Si può costruire una raccolta di parole o un estrattore di idee, provare una configurazione, aggiungerla alla piazza, rimuoverla o proporre una funzione ulteriore. Le prove sono locali e non eseguono codice dei partecipanti. Non è attivo alcun assistente artificiale.</p><p><strong>Passo successivo.</strong> Per una nuova funzione proposta dai bambini prevedere prototipo privato, revisione tecnica ed etica con motivazione, possibilità di correggere o ricorrere, prova volontaria e possibilità di tornare indietro. Una proposta disegnata ha lo stesso diritto di esame di una già programmata. Se in futuro un assistente aiuta a costruire, dichiara il suo ruolo e spiega i passaggi. Escludere amicizia simulata, inferenze emotive e stime cognitive.</p><p><strong>Prova.</strong> Un bambino propone di aggiungere un colore a ogni parola. Un altro può scegliere un simbolo o continuare con il testo. Nessuno perde il dizionario per aver rifiutato la modifica.</p><h2>8. Condizioni per aprire la comunità</h2><p><strong>P7 · Tutela, P8 · Riservatezza, P9 · Attenzione, P12 · Responsabilità.</strong> Le tutele hanno un costo. Se le risorse non coprono il presidio umano, si riducono le sessioni disponibili. Il numero di utenti non giustifica un presidio insufficiente.</p><p><strong>Prima di coinvolgere minori.</strong> Separare i dati dei partecipanti dai contatti dei tutori e limitare le autorizzazioni per ruolo. Valutare impatto, età e autorizzazioni, spiegare il funzionamento ai bambini e ottenere il loro assenso. Attivare moderazione formata, blocco, segnalazione riservata, tempi di risposta, gestione dei casi urgenti e revisione indipendente per reclami contro un moderatore. Verificare con simulazioni che la procedura funzioni, anche fuori orario. Gli orientamenti europei sulla tutela dei minori online sono un riferimento, non una certificazione.</p><p><strong>Finanziamento e governo.</strong> Valutare quote sostenibili, borse e convenzioni con enti educativi. Escludere pubblicità e incentivi legati al tempo trascorso. Adottare attività finite e pause senza perdita di accesso. Istituire un consiglio a rotazione anche con bambini, un organo di garanzia indipendente e un registro delle decisioni con motivazioni prive di dati identificativi.</p><p><strong>Criterio per continuare.</strong> Verificare se si sono create occasioni di amicizia, se il dissenso era davvero possibile e se una proposta dei bambini ha cambiato qualcosa. Raccogliere anche le ragioni di chi ha smesso, solo su base volontaria. Se la risposta è negativa, correggere l’ambiente prima di estenderlo.</p>";
 // Un solo tavolo dimostrativo. Le scelte dei compagni sono scenari, mai utenti collegati.
 const labs=[
  {id:'fumetto',title:'Fumetti',people:['Ari','Leo']},
@@ -783,7 +918,7 @@ function tablePage(){
   if(g.stopped)body+='<p role="status">Il tavolo resta com’è. Non serve spiegare il motivo.</p>';
   else if(n<3)body+=g.turn?btn('expand',n===1?'Un secondo posto':'Un terzo posto'):'<p class="hint">Anche in sola lettura si può aprire un altro posto.</p>';
   else body+='<strong>Tre posti occupati. Il tavolo è completo.</strong>';
-  body+='<div class="row">'+btn('finish','Chiudi tavolo')+link('profile','Il mio spazio')+'</div>';
+  body+='<div class="row">'+btn('finish','Chiudi tavolo')+link('profile','Il mio profilo')+'</div>';
  }
  page(labTitle(g),body,'Esplora');
  action('exit',()=>{if(g.draft)privateCopy(g,g.draft);leaveTable();location.hash='profile'});
@@ -822,7 +957,7 @@ function showTable(){tablePage();const h=$('page').querySelector('h1');h.tabInde
 const questions=['Ho potuto partecipare a modo mio?','Ho potuto dire di no o passare senza pressioni?','Ho potuto influire su una scelta, se lo volevo?'];
 function listen(){
  const suggestions=['Anche restare in ascolto è una scelta.','Si può passare senza dover spiegare il motivo.','Le proposte possono rimanere entrambe aperte.'];
- page('Tavolo chiuso','<div class="row">'+link('app','Libreria')+link('profile','Il mio spazio')+'</div><hr><details><summary>Com’è andata? (facoltativo)</summary><p>Le risposte vengono eliminate quando lasci questa schermata. Non sono un modo per chiedere aiuto.</p>'+questions.map((q,i)=>'<label for="q'+i+'">'+q+'</label><select id="q'+i+'"><option value="">Preferisco non rispondere</option><option value="yes">Sì</option><option value="part">In parte</option><option value="no">No</option></select>').join('')+'<div class="row">'+btn('reflect','Rifletti sulle risposte','primary')+link('app','Libreria')+link('aiuto','Aiuto')+'</div><div role="status" id="result"></div></details>','Esplora');
+ page('Tavolo chiuso','<div class="row">'+link('app','Libreria')+link('profile','Il mio profilo')+'</div><hr><details><summary>Com’è andata? (facoltativo)</summary><p>Le risposte vengono eliminate quando lasci questa schermata. Non sono un modo per chiedere aiuto.</p>'+questions.map((q,i)=>'<label for="q'+i+'">'+q+'</label><select id="q'+i+'"><option value="">Preferisco non rispondere</option><option value="yes">Sì</option><option value="part">In parte</option><option value="no">No</option></select>').join('')+'<div class="row">'+btn('reflect','Rifletti sulle risposte','primary')+link('app','Libreria')+link('aiuto','Aiuto')+'</div><div role="status" id="result"></div></details>','Esplora');
  action('reflect',()=>{
   const reply=questions.map((_,i)=>$('q'+i).value);
   const changes=suggestions.filter((_,i)=>['part','no'].includes(reply[i]));
@@ -830,7 +965,7 @@ function listen(){
  });
 }
 function privacy(){
- page('Chi vede cosa?','<p>La libreria di partenza è uguale per tutti. Le tue aggiunte, le ricerche e i segnalibri non vengono pubblicati. I siti esterni si aprono soltanto dai collegamenti nelle schede.</p><p>Un elenco scaricato contiene il nome della raccolta, i titoli, i tipi di opera e gli autori. Il file rimane sul dispositivo anche dopo il ricaricamento. Chi lo riceve può leggerlo e copiarlo. Il nome della raccolta e i titoli possono rivelare interessi personali.</p><p>Puoi scegliere un soprannome per il tuo spazio privato. Testi e file restano in memoria fino al ricaricamento. Puoi prendere un brano da un lavoro e riscriverlo per un tavolo. La copia resta privata finché non decidi di mostrarla. Rimuovere l’originale non ritira quella copia. Ogni tavolo della prova ti assegna a turno un nome di fantasia. I compagni sono inventati. Chi guarda il tuo schermo può leggere le prove. Ricarica la pagina per cancellarle.</p><h2>Come immaginiamo i tavoli reali</h2><p>Avresti un nome di fantasia stabile durante un progetto. Un altro tavolo avrebbe un altro nome per te. Nessun profilo pubblico collegherebbe i tuoi lavori.</p><p>I compagni vedrebbero solo quello che scegli di mostrare. Anche senza firma, qualcuno potrebbe riconoscere una frase o intuire chi ha detto di no.</p><p>Gli adulti incaricati della sicurezza potrebbero vedere il materiale del tavolo. Solo chi gestisce un caso di tutela, quando serve, potrebbe risalire al contatto del tutore. Ogni accesso andrebbe registrato.</p><p>Non mettere indirizzi, recapiti o nomi veri nei contributi.</p>'+link('tavolo','Vai ai tavoli'),'Esplora')
+ page('Chi vede cosa?','<p>La libreria di partenza è uguale per tutti. Le tue aggiunte, le ricerche e i segnalibri non vengono pubblicati. I siti esterni si aprono soltanto dai collegamenti nelle schede.</p><p>Un elenco scaricato contiene il nome della raccolta, i titoli, i tipi di opera e gli autori. Il file rimane sul dispositivo anche dopo il ricaricamento. Chi lo riceve può leggerlo e copiarlo. Il nome della raccolta e i titoli possono rivelare interessi personali.</p><p>Nel profilo ogni elemento ha un pubblico proprio. Soprannome, presentazione, singoli interessi, raccolte e lavori sono privati all’inizio. Puoi simulare la visibilità per alcune persone o per la comunità. La raccolta mostra nome e dati dei titoli. Appunti e collegamenti ai lavori restano privati. Il pubblico di un lavoro vede anche il suo eventuale allegato. Le modifiche al contenuto riportano quella voce a “Solo io”.</p><p>In una conversazione di esempio puoi scegliere fra appunto privato, pseudonimo della raccolta, nessuna firma e collegamento al profilo. Il ritiro lascia una copia privata. Nessuna attività viene aggiunta automaticamente al profilo. I personaggi sono inventati e nessuno riceve le tue prove.</p><p> Testi e file restano in memoria fino al ricaricamento. Puoi prendere un brano da un lavoro e riscriverlo per un tavolo. La copia resta privata finché non decidi di mostrarla. Rimuovere l’originale non ritira quella copia. Ogni tavolo della prova ti assegna a turno un nome di fantasia. I compagni sono inventati. Chi guarda il tuo schermo può leggere le prove. Ricarica la pagina per cancellarle.</p><h2>Come immaginiamo i tavoli reali</h2><p>Avresti un nome di fantasia stabile durante un progetto. Un altro tavolo avrebbe un altro nome per te. Gli pseudonimi dei tavoli resterebbero separati dal profilo.</p><p>I compagni vedrebbero solo quello che scegli di mostrare. Anche senza firma, qualcuno potrebbe riconoscere una frase o intuire chi ha detto di no.</p><p>Gli adulti incaricati della sicurezza potrebbero vedere il materiale del tavolo. Solo chi gestisce un caso di tutela, quando serve, potrebbe risalire al contatto del tutore. Ogni accesso andrebbe registrato.</p><p>Non mettere indirizzi, recapiti o nomi veri nei contributi.</p>'+link('tavolo','Vai ai tavoli'),'Esplora')
 }
 
 let about={name:'',bio:'',passion:''}, works=[]
@@ -838,16 +973,16 @@ const hasIntro=()=>Object.values(about).some(Boolean)
 const workBy=id=>byId(works,id)
 const area=(id,label,value,max,hint='')=>'<label for="'+id+'">'+label+'</label><textarea id="'+id+'" maxlength="'+max+'" placeholder="'+esc(hint)+'">'+esc(value)+'</textarea>'
 const inputLine=(id,label,value,max)=>'<label for="'+id+'">'+label+'</label><input id="'+id+'" maxlength="'+max+'" autocomplete="off" value="'+esc(value)+'">'
-const privateTip='<p class="hint">Spazio privato per dati di fantasia. Si svuota al ricaricamento.</p>'
+const privateTip='<p class="hint">Demo locale con dati di fantasia. Ogni voce nuova o modificata parte da “Solo io”. Puoi cambiarne il pubblico sul profilo.</p>'
 function introduce(){
  page('Presentazione','<p>Tutti i campi sono facoltativi.</p><form id="introForm">'+
  inputLine('nick','Soprannome',about.name,36)+
  area('bio','Qualcosa su di me',about.bio,1400,'')+
- area('passion','Interessi e passioni',about.passion,3000)+privateTip+
- '<div class="row"><button class="btn primary">Tieni nel mio spazio</button>'+link('profile','Annulla')+'</div></form>','Il mio spazio','profile')
+ area('passion','Interessi, uno per riga',about.passion,3000)+privateTip+
+ '<div class="row"><button class="btn primary">Salva</button>'+link('profile','Annulla')+'</div></form>','Il mio profilo','profile')
  $('introForm').onsubmit=e=>{
    e.preventDefault()
-   about={name:$('nick').value.trim(),bio:$('bio').value.trim(),passion:$('passion').value.trim()}
+   replaceIntro({name:$('nick').value.trim(),bio:$('bio').value.trim(),passion:$('passion').value.trim()})
    location.hash='profile'
  }
 }
@@ -860,7 +995,7 @@ function editWork(id){
  inputLine('title','Titolo (facoltativo)',w?.title,90)+
  area('workText','Il mio lavoro',w?.text,24000,'Testo o descrizione facoltativa')+
  '<label for="upload">File facoltativo</label><input type="file" id="upload" accept="'+supported.join(',')+'"><div class="row" id="attachment"></div><p class="hint">Immagine, PDF, audio o video fino a 25 MB. Evita volti e dati personali. Usa solo materiale che puoi mostrare.</p>'+privateTip+
- '<p id="fileError" role="alert"></p><div class="row"><button class="btn primary">Tieni nel mio spazio</button>'+link('profile','Annulla')+'</div></form>','Il mio spazio','profile')
+ '<p id="fileError" role="alert"></p><div class="row"><button class="btn primary">Salva</button>'+link('profile','Annulla')+'</div></form>','Il mio profilo','profile')
  function refreshFile(){
   $('attachment').innerHTML=file?'<span>'+esc(file.name)+'</span>'+btn('detach','Rimuovi file'):''
   if(file)action('detach',()=>{file=null;$('upload').value='';refreshFile()})
@@ -883,7 +1018,10 @@ function editWork(id){
   const title=$('title').value.trim()||'Senza titolo',text=$('workText').value.trim()
   if(!text&&!file){$('fileError').textContent='Aggiungi un testo o un file.';return}
   const item={id:w?.id||'w'+ ++seq,title,text,file,url:file?URL.createObjectURL(file):''}
-  if(w){releaseWork(w);works[works.indexOf(w)]=item}else works.unshift(item)
+  if(w){
+   if(w.title!==title||w.text!==text||w.file!==file)audience.delete(workKey(w))
+   releaseWork(w);works[works.indexOf(w)]=item
+  }else works.unshift(item)
   location.hash='profile'
  }
 }
@@ -894,34 +1032,159 @@ function attachment(w){
  if(type==='video'||type==='audio')return '<'+type+' class="pieceArt" controls src="'+w.url+'"></'+type+'>'
  return '<a class="btn" href="'+w.url+'" download="lavoro.pdf">Scarica il PDF</a>'
 }
-function workList(preview=false){
- return works.map(w=>'<article class="pieceCard"><h3>'+esc(w.title)+'</h3>'+attachment(w)+'<p>'+esc(w.text)+'</p>'+
- (preview?'':'<div class="row">'+link('lavoro/'+w.id,'Modifica')+btn('erase'+w.id,'Rimuovi','danger')+'</div>')+'</article>').join('')
+// I profili di esempio raccolgono scelte esplicite, indipendenti dalla cronologia.
+const people=[
+ {id:'ira',name:'Ira',bio:'Di solito gioco con mio fratello. A One Piece ci sono arrivata perché me ne parlava sempre lui.',
+  interests:['Pianoforte','One Piece','Nuoto','Videogiochi'],shelves:['acqua','silenzio'],
+  piece:{title:'Ultima vasca',text:'Sott’acqua sento solo le bolle.\nPoi giro la testa per respirare\ne in quel secondo sento tutta la piscina.'}},
+ {id:'max',name:'Max',bio:'A casa abbiamo un server di Minecraft. Lo tiene acceso mia sorella.',
+  interests:['Minecraft','Calcio','Cucinare'],shelves:['squadra']},
+ {id:'dani',name:'Dani',bio:'Ho una playlist che dura esattamente il tempo del viaggio in treno da mia nonna.',
+  interests:['Treni','Musica in cuffia','Fumetti'],shelves:['viaggio','tardi']}
+]
+const personFor=id=>people.find(p=>p.id===id)
+const bylines=new Map([['silenzio/0','ira'],['acqua/1','ira'],['squadra/0','max'],['viaggio/0','dani']])
+const profileFor=m=>bylines.get(m.group+'/'+m.voice)
+function personPage(id,source){
+ const p=personFor(id)
+ if(!p)return crossings('journey')
+ const m=excerpts.find(n=>n.id===source&&profileFor(n)===p.id)
+ const back=m?pathFor(m.group,m.item):'incroci/journey'
+ const shelves=p.shelves.map(k=>collections.find(c=>c.id===k))
+ const work=p.piece?'<h2>Lavori</h2><article class="pieceCard"><h3>'+esc(p.piece.title)+'</h3><p>'+esc(p.piece.text)+'</p></article>':''
+ page(p.name,seeDemo+'<p class="aboutText">'+esc(p.bio)+'</p><h2>Interessi</h2>'+interestTags(p.interests)+
+  '<h2>Raccolte</h2>'+listCards(shelves)+work,m?edition(m.item).title+' · '+collection(m.group).name:'Incroci',back)
 }
-function summary(){
- return (about.name?'<h2>'+esc(about.name)+'</h2>':'')+(about.bio?'<p>'+esc(about.bio)+'</p>':'')+
- (about.passion?'<h2>Le mie passioni</h2><p>'+esc(about.passion)+'</p>':'')
+function interestTags(texts){
+ return '<ul class="topicTags">'+texts.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>'
+}
+
+// Ogni elemento parte da Solo io. Gli identificatori sono interni alla sessione.
+const audience=new Map()
+let interests=[],interestId=0
+function replaceIntro(data){
+ if(about.name!==data.name)audience.delete('nick')
+ if(about.bio!==data.bio)audience.delete('bio')
+ const unique=[...new Set(data.passion.split(/\n/).map(x=>x.trim()).filter(Boolean))]
+ const previous=new Map(interests.map(i=>[i.text,i]))
+ interests=unique.map(text=>previous.get(text)||{key:'interest'+ ++interestId,text})
+ for(const old of previous.values())if(!interests.includes(old))audience.delete(old.key)
+ about={...data,passion:unique.join('\n')}
+}
+const listKey=l=>'list-'+l.id
+const onProfile=l=>l.mine||l.onProfile
+const workKey=w=>'work-'+w.id
+function profileFields(){
+ return [
+  ...(about.name?[{key:'nick',label:'Soprannome',value:about.name}]:[]),
+  ...(about.bio?[{key:'bio',label:'Presentazione',value:about.bio}]:[]),
+  ...interests.map(i=>({key:i.key,label:'Interesse',value:i.text})),
+  ...lists.filter(onProfile).map(l=>({key:listKey(l),label:'Raccolta',value:l.name,list:l})),
+  ...works.map(w=>({key:workKey(w),label:'Lavoro',value:w.title,work:w}))
+ ]
+}
+function visibleTo(key,viewer){
+ const a=audience.get(key)
+ return !!a && (a==='community'||(!!personFor(viewer)&&a.includes(viewer)))
+}
+function audienceLabel(key){
+ const a=audience.get(key)
+ if(a==='community')return 'Comunità'
+ return a?a.map(id=>personFor(id).name).join(', '):'Solo io'
+}
+function audienceControl(key,title){
+ return '<a class="audienceChoice'+(audience.has(key)?' granted':'')+'" href="#pubblico/'+key+'" aria-label="Pubblico per '+esc(title.slice(0,95))+' · '+esc(audienceLabel(key))+'">'+glyph(audience.has(key)?'user':'lock')+esc(audienceLabel(key))+'</a>'
+}
+function audienceEditor(key){
+ const field=profileFields().find(f=>f.key===key)
+ if(!field)return profile()
+ const current=audience.get(key),choice=current==='community'?'community':current?'chosen':'private'
+ const options=people.map(p=>pickerRow(p.name,p.id,choice==='chosen'&&current.includes(p.id))).join('')
+ const example=field.list?'<p class="hint">Il profilo mostrerà il nome e i titoli qui sotto. I lavori hanno un pubblico proprio. Gli appunti restano privati.</p>'+listPreview(packList(field.list)):
+  field.work?'<p class="hint">La scelta vale per tutto il lavoro, compreso l’eventuale allegato.</p>'+pieceBody(field.work):
+  '<p class="aboutText">'+esc(field.value)+'</p>'
+ page('Chi può vedere questo elemento?',seeDemo+'<h2>'+field.label+'</h2>'+example+
+  '<form id="audienceForm"><label for="audience">Pubblico</label><select id="audience"><option value="private">Solo io</option><option value="chosen">Persone scelte</option><option value="community">Tutta la comunità simulata</option></select>'+
+  '<fieldset id="recipients"><legend>Persone di esempio</legend>'+options+'</fieldset><p class="hint">La scelta vale solo per questo elemento. Se ne cambi il contenuto, torna a “Solo io”.</p>'+
+  '<p id="audienceError" role="alert"></p><div class="row"><button class="btn primary">Salva</button>'+link('profile','Annulla')+'</div></form>','Il mio profilo','profile')
+ $('audience').value=choice
+ $('audience').onchange=()=>{
+  $('recipients').hidden=$('audience').value!=='chosen'
+  $('audienceError').textContent=''
+ }
+ $('audience').onchange()
+ $('audienceForm').onsubmit=e=>{
+  e.preventDefault()
+  const scope=$('audience').value
+  if(scope==='chosen'){
+   const ids=[...$('recipients').querySelectorAll('input:checked')].map(i=>i.value).filter(personFor)
+   if(!ids.length){$('audienceError').textContent='Manca la scelta di almeno una persona.';return}
+   audience.set(key,[...new Set(ids)])
+  }else if(scope==='community')audience.set(key,'community')
+  else audience.delete(key)
+  location.hash='profile'
+ }
+}
+function pieceBody(w){
+ return '<h3>'+esc(w.title)+'</h3>'+attachment(w)+(w.text?'<p>'+esc(w.text)+'</p>':'')
 }
 function myIntro(){
- return privateTip+summary()+'<div class="row">'+link('presentazione',hasIntro()?'Modifica presentazione':'Presentazione')+
- (hasIntro()||works.length?link('anteprima','Anteprima'):'')+'</div><hr><h2>I miei lavori</h2>'+
- (works.length?workList():'')+
- '<div class="row">'+link('lavoro','Nuovo lavoro')+'</div>'
+ const line=(key,title,content)=>'<div class="fieldLine"><div>'+content+'</div>'+audienceControl(key,title)+'</div>'
+ const mine=lists.filter(onProfile)
+ return '<div class="profileTop">'+seeDemo+link('anteprima','Vedi come…')+'</div>'+
+  '<p class="hint">Ogni voce nasce privata. Il pubblico si sceglie dalla sua etichetta. Ricaricando la pagina si cancella tutto.</p>'+
+  '<div class="sectionHead"><h2>Su di me</h2><a href="#presentazione">'+(hasIntro()?'Modifica':'Presentazione e interessi')+'</a></div>'+
+  (about.name?line('nick','Soprannome','<strong class="profileName">'+esc(about.name)+'</strong>'):'')+
+  (about.bio?line('bio','Presentazione','<p class="aboutText">'+esc(about.bio)+'</p>'):'')+
+  (interests.length?'<h3 class="interestHeading">Interessi</h3>':'')+
+  interests.map(i=>line(i.key,i.text,esc(i.text))).join('')+
+  '<div class="sectionHead"><h2>Raccolte</h2><div class="profileLinks"><a href="#raccolte">Sfoglia</a><a href="#nuova">Nuova raccolta</a></div></div>'+
+  mine.map(l=>line(listKey(l),l.name,'<a class="ownedShelf" href="#scaffale/'+l.id+'">'+glyph('layers')+esc(l.name)+'</a>')).join('')+
+  '<div class="sectionHead"><h2>Lavori</h2><a href="#lavoro">Nuovo lavoro</a></div>'+
+  works.map(w=>'<article class="pieceCard">'+pieceBody(w)+'<div class="row">'+audienceControl(workKey(w),w.title)+link('lavoro/'+w.id,'Modifica')+btn('erase'+w.id,'Rimuovi','danger')+'</div></article>').join('')
 }
-function myPreview(){
- page('La mia presentazione',summary()+(works.length?'<hr><h2>I miei lavori</h2>'+workList(true):'')+'<hr><p class="hint">Anteprima privata. Visibile solo su questo schermo.</p>','Il mio spazio','profile')
+// Costruzione della vista solo a partire dal contenuto autorizzato per chi guarda.
+function publicProfile(viewer){
+ const allowed=k=>visibleTo(k,viewer)
+ const tags=interests.filter(i=>allowed(i.key)).map(i=>i.text)
+ const shelves=lists.filter(l=>onProfile(l)&&allowed(listKey(l)))
+ const pieces=works.filter(w=>allowed(workKey(w)))
+ return (about.name&&allowed('nick')?'<h2 class="profileName">'+esc(about.name)+'</h2>':'')+
+  (about.bio&&allowed('bio')?'<p class="aboutText">'+esc(about.bio)+'</p>':'')+
+  (tags.length?'<h2>Interessi</h2>'+interestTags(tags):'')+
+  (shelves.length?'<h2>Raccolte</h2>'+shelves.map(l=>listPreview(packList(l))).join(''):'')+
+  (pieces.length?'<h2>Lavori</h2>'+pieces.map(w=>'<article class="pieceCard">'+pieceBody(w)+'</article>').join(''):'')||
+  '<p class="blank">Nessun elemento visibile per questa persona.</p>'
+}
+function myPreview(viewer){
+ const first=personFor(viewer)?.id||'other'
+ const options='<option value="other">Un altro membro</option>'+people.map(p=>'<option value="'+p.id+'">'+esc(p.name)+'</option>').join('')
+ page('Anteprima del profilo',seeDemo+'<div class="previewBar"><label for="viewer">Come mi vede</label><select id="viewer">'+options+'</select></div>'+
+  '<section aria-live="polite" id="profileView">'+publicProfile(first)+'</section>','Il mio profilo','profile')
+ $('viewer').value=first
+ $('viewer').onchange=()=>{$('profileView').innerHTML=publicProfile($('viewer').value)}
 }
 function connectWorks(){
  for(const w of works)action('erase'+w.id,()=>{
    const b=$('erase'+w.id)
    b.textContent='Conferma rimozione'
-   b.onclick=()=>{releaseWork(w);works=works.filter(x=>x!==w);route()}
+   b.onclick=()=>{
+    releaseWork(w);audience.delete(workKey(w));works=works.filter(x=>x!==w)
+    for(const l of lists)if(l.pieces)l.pieces=l.pieces.filter(id=>id!==w.id)
+    route()
+   }
+ })
+ for(const m of margins.filter(n=>!threadExists(n.group,n.item)))action('eraseMargin-'+m.id,()=>{
+  margins=margins.filter(n=>n!==m);profile()
  })
 }
 function clearPersonal(){
  works.forEach(releaseWork);works=[]
  about={name:'',bio:'',passion:''}
+ interests=[];interestId=0;audience.clear()
 }
+
+
 // A un tavolo si può portare solo un testo riletto, senza soprannome, firma o file allegati.
 function chooseExcerpt(){
  const entries=[...(about.passion?[{title:'Le mie passioni',text:about.passion}]:[]),...works.filter(w=>w.text)]
@@ -1112,6 +1375,8 @@ const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase
 const sameTitle=(a,b)=>normalize(a.title)===normalize(b.title)&&(!a.author||!b.author||normalize(a.author)===normalize(b.author))&&(a.type==='other'||b.type==='other'||a.type===b.type)
 const localOnly='<p class="hint">Demo locale. Le modifiche restano in questa pagina fino al ricaricamento.</p>'
 function clearLibrary(){
+ clearMargins()
+ for(const l of lists)audience.delete(listKey(l))
  library=editions.slice()
  lists=freshLists()
  saved.clear()
@@ -1126,7 +1391,10 @@ function saveToggle(id){
  else saved.add(id)
 }
 function include(l,id){
- if(l&&edition(id)&&!l.ids.includes(id))l.ids.push(id)
+ if(l&&edition(id)&&!l.ids.includes(id)){
+  l.ids.push(id)
+  audience.delete(listKey(l))
+ }
 }
 function addList(name){
  const found=lists.find(l=>normalize(l.name)===normalize(name))
@@ -1148,7 +1416,11 @@ function removeTitle(id){
  if(!edition(id)||edition(id).original)return
  library=library.filter(e=>e.id!==id)
  saved.delete(id)
- for(const l of lists)l.ids=l.ids.filter(i=>i!==id)
+ for(const l of memberships(id)){
+  l.ids=l.ids.filter(i=>i!==id)
+  audience.delete(listKey(l))
+ }
+ pruneMargins()
 }
 function markButton(item){
  const yes=saved.has(item.id)
@@ -1156,7 +1428,7 @@ function markButton(item){
 }
 function tiles(items,origin='app'){
  return '<div class="items">'+items.map(e=>'<article class="entry"><a class="itemLink" href="#scheda/'+e.id+'/'+origin+'">'+artwork(e)+
-  '<h2>'+esc(e.title)+'</h2><p>'+esc(e.author||genres[e.type][1])+'</p></a>'+markButton(e)+'</article>').join('')+'</div>'
+  '<h2>'+esc(e.title)+'</h2><p>'+esc(e.author||genres[e.type][1])+'</p></a>'+markButton(e)+shelfEntry(e,origin)+'</article>').join('')+'</div>'
 }
 function bindMarks(root,refresh){
  root.querySelectorAll('[data-save]').forEach(control=>{
@@ -1240,19 +1512,25 @@ function browseList(id){
  const l=collection(id)
  if(!l)return browseLists()
  const items=l.ids.map(edition)
- wide(l.name,miniLink('riempi/'+id,'Titoli','plus')+link('importa/'+id,'Importa')+(items.length?link('esporta/'+id,'Scarica elenco'):''),
-   (items.length?tiles(items,id):'<div class="blank">La raccolta è vuota.</div>')+
-   '<div class="row toolsRow">'+(l.mine?btn('deleteList','Elimina raccolta','danger'):'<small>Raccolta di esempio con modifiche locali</small>')+'</div>',
+ wide(l.name,miniLink('riempi/'+id,l.mine?'Titoli e lavori':'Titoli','plus')+link('importa/'+id,'Importa')+(items.length?link('esporta/'+id,'Scarica elenco'):''),
+   (items.length?tiles(items,id):l.pieces?.length?'':'<div class="blank">La raccolta è vuota.</div>')+personalPieces(l)+
+   '<div class="row toolsRow">'+(l.mine?audienceControl(listKey(l),l.name)+btn('deleteList','Elimina raccolta','danger'):(l.onProfile?audienceControl(listKey(l),l.name):'')+btn('addToProfile',l.onProfile?'Rimuovi dal profilo':'Aggiungi al profilo')+'<small>Raccolta di esempio con modifiche locali</small>')+'</div>',
    backLink('raccolte','Raccolte'))
  bindMarks($('page'))
+ if(!l.mine)action('addToProfile',()=>{
+  l.onProfile=!l.onProfile
+  audience.delete(listKey(l))
+  browseList(id);$('addToProfile').focus()
+ })
  if(l.mine)action('deleteList',()=>{
   $('deleteList').textContent='Conferma eliminazione · i titoli restano in libreria'
-  $('deleteList').onclick=()=>{lists=lists.filter(x=>x!==l);location.hash='raccolte'}
+  $('deleteList').onclick=()=>{lists=lists.filter(x=>x!==l);audience.delete(listKey(l));pruneMargins();location.hash='raccolte'}
  })
 }
 function bookmarks(){
  const items=[...saved].map(edition)
- wide('Salvati','',localOnly+(items.length?tiles(items,'salvati'):'<div class="blank">'+glyph('bookmark')+'<p>Qui compaiono i titoli con il segnalibro.</p>'+link('app','Libreria comune')+'</div>'))
+ const threads=savedThreads()
+ wide('Salvati','',localOnly+(items.length?tiles(items,'salvati'):threads?'':'<div class="blank">'+glyph('bookmark')+'<p>Qui compaiono i titoli con il segnalibro.</p>'+link('app','Libreria comune')+'</div>')+threads)
  bindMarks($('page'),bookmarks)
 }
 function titlePage(id,origin){
@@ -1268,7 +1546,7 @@ function titlePage(id,origin){
  const edit=item.original?'':'<div class="row">'+link('modifica/'+id,'Modifica titolo')+btn('forget','Rimuovi dalla libreria','danger')+'</div>'
  $('page').innerHTML='<div class="wide">'+backLink(back,parent)+'<div class="bookPage"><div>'+artwork(item)+'</div><div><span class="type">'+glyph(item.type)+genres[item.type][1]+'</span><h1>'+esc(item.title)+'</h1><p class="author">'+esc(item.author)+'</p>'+actions+
   (resource?'<div class="resource">'+resource+'<small>'+(onlineWorks.has(id)?'Opera integrale':'Scheda')+' · sito esterno in una nuova finestra</small></div>':'')+edit+'</div></div>'+
-  (groups.length?'<h2>In queste raccolte</h2>'+listCards(groups):'')+'</div>'
+  inContext(item,groups)+'</div>'
  document.title=item.title+' · Costellazioni'
  action('keep',()=>{
   saveToggle(id)
@@ -1299,10 +1577,14 @@ function organize(id,origin){
   const pick=selectedIds()
   for(const l of lists){
    if(pick.includes(l.id))include(l,id)
-   else if(!l.base.includes(id))l.ids=l.ids.filter(k=>k!==id)
+   else if(l.ids.includes(id)&&!l.base.includes(id)){
+    l.ids=l.ids.filter(k=>k!==id)
+    audience.delete(listKey(l))
+   }
   }
   const name=$('listName').value.trim()
   if(name)include(addList(name),id)
+  pruneMargins()
   location.hash=back
  }
 }
@@ -1310,14 +1592,18 @@ function chooseTitles(id){
  const l=collection(id)
  if(!l)return browseLists()
  const back='scaffale/'+id
+ const own=l.mine&&works.length?'<h2>I miei lavori</h2><p class="hint">Il collegamento resta privato. Il pubblico dei lavori si sceglie sul profilo.</p><div id="personalSelection">'+works.map(w=>pickerRow(w.title,w.id,l.pieces?.includes(w.id))).join('')+'</div>':''
  page(l.name,'<div class="row">'+miniLink('titolo/'+id,'Titolo fuori catalogo','plus')+'</div><form id="titles"><p>In libreria</p><div id="which">'+
-   library.map(e=>pickerRow(e.title+(e.author?' · '+e.author:''),e.id,l.ids.includes(e.id),l.base.includes(e.id))).join('')+'</div>'+
+   library.map(e=>pickerRow(e.title+(e.author?' · '+e.author:''),e.id,l.ids.includes(e.id),l.base.includes(e.id))).join('')+'</div>'+own+
    localOnly+'<div class="row"><button class="btn primary">Salva</button>'+link(back,'Annulla')+'</div></form>','Raccolte','raccolte')
  $('titles').onsubmit=e=>{
   e.preventDefault()
   const ids=selectedIds()
+  if(own)l.pieces=[...$('personalSelection').querySelectorAll('input:checked')].map(e=>e.value).filter(workBy)
+  if(l.ids.some(k=>!l.base.includes(k)&&!ids.includes(k)))audience.delete(listKey(l))
   l.ids=l.ids.filter(k=>l.base.includes(k)||ids.includes(k))
   ids.forEach(k=>include(l,k))
+  pruneMargins()
   location.hash=back
  }
 }
@@ -1337,6 +1623,10 @@ function editTitle(id,editing=false){
   if(!data.title){$('titleError').textContent='Manca il titolo.';return}
   if(item){
    if(library.some(v=>v!==item&&sameTitle(v,data))){$('titleError').textContent='Questo titolo è già in libreria.';return}
+   if(item.title!==data.title||item.author!==data.author||item.type!==data.type){
+    for(const c of memberships(item.id))audience.delete(listKey(c))
+    for(const m of margins)if(m.related===item.id||m.item===item.id)m.mode='private'
+   }
    Object.assign(item,data)
    location.hash=back
    return
@@ -1416,6 +1706,254 @@ function importList(id){
  }
 }
 
+
+// Una conversazione è circoscritta a un’opera dentro una sola raccolta.
+// La firma può rimandare a un profilo per scelta di chi scrive. Gli esempi non rispondono a chi usa la demo.
+const circles={
+ viaggio:['Dani','Eli','Reno'],
+ verde:['Simo','Vi','Pippo'],
+ tardi:['Ludo','Mina','Nico'],
+ acqua:['Teo','Ira','Tata'],
+ squadra:['Max','Bea','Dodo'],
+ silenzio:['Ira','Leo','Vale']
+}
+const excerpts=[
+ ['viaggio','journey',0,'La discesa','Dal treno guardo le case finché spariscono. Qui faccio la stessa cosa con le rovine.'],
+ ['viaggio','journey',1,'','A me ha fatto pensare al treno di Chihiro.','treno'],
+ ['viaggio','treno',1,'La fermata in mezzo all’acqua','Mi sono sempre chiesta dove va la gente che scende lì.'],
+ ['viaggio','treno',0,'','Io guardavo le case illuminate, una su ogni isoletta.'],
+ ['viaggio','oceano',0,'','È la prima canzone che ho messo sul telefono. La ascolto ancora in pullman.'],
+ ['viaggio','siepe',1,'','Sul mio treno si vede il mare per tre secondi fra due gallerie.'],
+ ['squadra','journey',0,'La prima partita','Ho scoperto solo alla fine che giocavo con una persona vera.'],
+ ['squadra','journey',1,'','Io l’ho capito perché continuava a tornare indietro a prendermi.'],
+ ['squadra','sport',1,'','A pallavolo gioco da libero. Quando leggo guardo soprattutto chi sta dietro.'],
+ ['squadra','blocchi',0,'','Mia sorella costruisce le case. Io ci metto dentro le cose quando lei non c’è.'],
+ ['silenzio','journey',0,'Sulla neve','Ci siamo fermati dietro la stessa pietra. Nessuno dei due voleva ripartire per primo.'],
+ ['silenzio','journey',1,'','Usavate quel suono per chiamarvi?'],
+ ['silenzio','journey',0,'','Sì, ma a un certo punto lo facevamo a turno, come una canzone.'],
+ ['silenzio','spazio',0,'All’inizio','Mi piace quando mette via le cose che trova. C’è un posto per tutto tranne che per la forchetta a cucchiaio.'],
+ ['silenzio','spazio',1,'','E il rumore dei cingoli. Lo riconoscerei a occhi chiusi.'],
+ ['silenzio','spring',1,'','L’ho visto la seconda volta con le cuffie. Si sente la neve.','journey'],
+ ['silenzio','jazz',0,'So What','Sembra che il basso faccia una domanda e gli altri gli rispondano.'],
+ ['verde','alberi',0,'','Da piccola volevo sapere come faceva a dormire senza cadere.'],
+ ['verde','spring',1,'','Ho messo in pausa per vedere da vicino com’erano fatti i rami.'],
+ ['verde','blocchi',1,'','Una volta ho collegato tutti gli alberi con delle passerelle.','alberi'],
+ ['verde','alice',0,'Il gatto','Se resta soltanto il sorriso, dove sta seduto?'],
+ ['tardi','disco',0,'Veridis Quo','Questa la lascio sempre in ripetizione.'],
+ ['tardi','notte',1,'','Io pensavo che la cosa scura in primo piano fosse una fiamma.'],
+ ['tardi','jazz',1,'','L’ho sentito dalla camera di mio fratello. Ci ho messo un mese a chiedergli cos’era.'],
+ ['tardi','oceano',0,'','Nelle cuffie mi accorgo di quante voci ci sono sotto.'],
+ ['tardi','spazio',1,'','Spesso mi addormento prima che arrivi l’astronave.'],
+ ['acqua','mare',0,'','Ogni volta che cambiano isola mi disegno una mappa.'],
+ ['acqua','onda',1,'','Avevo visto il monte ma non le persone nelle barche.'],
+ ['acqua','treno',0,'','Io ci andrei in barca. Vorrei sapere cosa c’è sotto i binari.'],
+ ['acqua','treno',1,'','Mi fa un po’ paura che non si capisca quanto è profonda l’acqua.']
+].map(([group,item,voice,where,text,related],i)=>({id:'s'+i,group,item,voice,where,text,related,mode:'named'}))
+
+let margins=[],serial=0
+const pins=new Set()
+const pathFor=(group,id)=>'margine/'+group+'/'+id
+const threadExists=(g,t)=>!!(collection(g)?.ids.includes(t)&&edition(t))
+const voicesFor=g=>Object.hasOwn(circles,g)?circles[g]:null
+const aliases=(g,i)=>voicesFor(g)?.[i]||''
+const threadNotes=(g,t,shared=false)=>[...excerpts,...margins].filter(m=>
+ m.group===g&&m.item===t&&(!shared||m.mode!=='private'))
+const mixedItems=()=>library.filter(item=>memberships(item.id).length>1)
+const seeDemo='<span class="simulation">Demo locale · persone inventate</span>'
+const noteAuthor=m=>m.mode==='profile'?'Profilo collegato':m.mode==='private'?'Solo io':m.mode==='unsigned'?'Senza firma':aliases(m.group,m.voice)
+function authorTag(m,connected=true){
+ const name=noteAuthor(m),linkable=connected&&m.mode==='named'&&m.voice!==2
+ if(m.mode==='profile')return '<a class="by" href="#anteprima">'+glyph('user')+'Profilo collegato</a>'
+ const url=profileFor(m)?'persona/'+profileFor(m)+'/'+m.id:'voce/'+m.group+'/'+m.voice
+ const label='<span class="monogram shade'+m.voice+'" aria-hidden="true">'+(m.mode==='named'?esc(name[0]):m.mode==='unsigned'?'–':glyph('lock'))+'</span>'+esc(name)
+ return linkable?'<a class="by" href="#'+url+'">'+label+'</a>':'<span class="by">'+label+'</span>'
+}
+function smallWork(t,group='app'){
+ return '<a class="workRef" href="#scheda/'+t.id+'/'+group+'">'+artwork(t)+'<span><b>'+esc(t.title)+'</b><small>'+esc(t.author||genres[t.type][1])+'</small></span></a>'
+}
+function corner(l,id){
+ const first=threadNotes(l.id,id,true)[0]
+ const covers=l.ids.filter(i=>i!==id).slice(0,2).map(i=>artwork(edition(i))).join('')
+ return '<article class="branch"><div class="branchInfo"><a class="branchName" href="#scaffale/'+l.id+'">'+esc(l.name)+'</a>'+
+   (first?'<p>'+esc(first.text||'Segnalazione di un titolo')+'</p>':'<p class="muted">'+(l.mine?'Raccolta personale':'Raccolta di esempio')+'</p>')+
+   '<div class="branchFoot">'+(first?authorTag(first):'')+'<a class="quiet" href="#'+pathFor(l.id,id)+'">'+(first?'Conversazione':l.mine?'Appunti':'Note e segnalazioni')+'</a></div></div>'+
+   (covers?'<a class="pair" href="#scaffale/'+l.id+'" aria-label="Raccolta '+esc(l.name)+'">'+covers+'</a>':'')+'</article>'
+}
+function crossings(id){
+ const all=mixedItems()
+ const t=all.find(e=>e.id===id)||all.find(e=>e.id==='journey')||all[0]
+ if(!t)return browseLists()
+ const links=memberships(t.id)
+ const others=all.filter(e=>e!==t)
+ const choices='<label class="sr" for="commonWork">Opera in più raccolte</label><select id="commonWork">'+
+  all.map(e=>'<option value="'+e.id+'" '+(t===e?'selected':'')+'>'+esc(e.title)+'</option>').join('')+'</select>'
+ const subject='<a class="focusWork" href="#scheda/'+t.id+'">'+artwork(t)+'<h2>'+esc(t.title)+'</h2><span>'+esc(t.author||genres[t.type][1])+'</span></a>'
+ const body='<div class="junction">'+subject+'<div class="branches">'+links.map(l=>corner(l,t.id)).join('')+'</div></div>'+
+  '<div class="demoLine">'+seeDemo+'</div>'+
+  (others.length?'<h2>Altri incroci</h2><div class="otherCross">'+others.map(e=>'<a href="#incroci/'+e.id+'">'+artwork(e)+'<b>'+esc(e.title)+'</b></a>').join('')+'</div>':'')
+ wide('Incroci',choices,body)
+ $('commonWork').onchange=()=>{location.hash='incroci/'+$('commonWork').value}
+ document.title=t.title+' · Incroci · Costellazioni'
+}
+function shelfEntry(e,origin){
+ const l=collection(origin)
+ if(!l)return ''
+ return '<a class="marginLink" href="#'+pathFor(l.id,e.id)+'">'+glyph(l.mine?'lock':'comic')+(l.mine?'Appunti':'Conversazione')+'</a>'
+}
+function inContext(t,groups){
+ if(!groups.length)return ''
+ return '<div class="contextLine"><h2>Nelle raccolte</h2>'+(groups.length>1?'<a href="#incroci/'+t.id+'">'+glyph('layers')+'Incroci</a>':'')+'</div>'+
+ '<div class="contexts">'+groups.map(l=>corner(l,t.id)).join('')+'</div>'+(groups.some(l=>!l.mine)?'<div class="demoLine">'+seeDemo+'</div>':'')
+}
+function voicePage(g,code){
+ const l=collection(g),v=Number(code)
+ if(!l||!voicesFor(g)||!['0','1'].includes(code))return browseLists()
+ const posts=excerpts.filter(m=>m.group===g&&m.voice===v&&l.ids.includes(m.item))
+ const subjects=[...new Set(posts.map(m=>m.item))]
+ const entries=subjects.map(id=>'<article class="oneVoice">'+smallWork(edition(id),g)+
+   posts.filter(m=>m.item===id).map(m=>'<p>'+esc(m.text)+'</p>').join('')+
+   '<a class="quiet" href="#'+pathFor(g,id)+'">Conversazione</a></article>').join('')
+ page(aliases(g,v),'<p class="hint">Pseudonimo di esempio nella raccolta «'+esc(l.name)+'».</p>'+entries,l.name,'scaffale/'+g)
+}
+function keepNote(g,id,entry,prior){
+ if(!threadExists(g,id))return
+ const text=entry.text.trim().slice(0,900),where=entry.where.trim().slice(0,90)
+ const related=entry.related!==id&&edition(entry.related)?entry.related:''
+ if(!text&&!related)return
+ const mode=voicesFor(g)&&['named','unsigned','profile'].includes(entry.mode)?entry.mode:'private'
+ const reply=excerpts.find(m=>m.group===g&&m.item===id&&m.id===entry.reply)
+ const data={group:g,item:id,voice:2,text,where,related,mode,reply:reply?.id}
+ if(prior){
+  if(!margins.includes(prior)||prior.group!==g||prior.item!==id)return
+  return Object.assign(prior,data)
+ }
+ const message={...data,id:'note'+ ++serial}
+ margins.push(message)
+ return message
+}
+function panelNote(m,shared){
+ const mine=m.voice===2
+ const parent=m.reply&&excerpts.find(n=>n.group===m.group&&n.item===m.item&&m.reply===n.id)
+ const linked=edition(m.related)
+ let controls=''
+ if(!shared){
+  controls=mine?
+   '<button id="edit-'+m.id+'">Modifica</button>'+
+   (m.mode!=='private'?'<button id="pull-'+m.id+'">Ritira</button>':'')+
+   '<button id="drop-'+m.id+'" class="danger">Elimina</button>':
+   '<button id="reply-'+m.id+'">Rispondi</button>'
+ }
+ return '<article class="marginNote'+(m.mode==='private'?' privateNote':'')+'"><div class="noteWho">'+authorTag(m)+
+  (mine&&!shared&&m.mode!=='private'?'<small>Tu · visibile nella simulazione</small>':'')+
+  (m.where?'<span class="place">'+esc(m.where)+'</span>':'')+'</div>'+
+  (parent?'<div class="quoting">In risposta a '+esc(noteAuthor(parent))+'<br>'+esc(parent.text)+'</div>':'')+
+  (m.text?'<p>'+esc(m.text)+'</p>':'')+(linked?smallWork(linked):'')+
+  (controls?'<div class="noteControls">'+controls+'</div>':'')+'</article>'
+}
+function noteForm(l,t,prior,reply,withTitle=false){
+ const g=l.id,canShare=!!voicesFor(g)
+ const parent=reply||excerpts.find(m=>m.id===prior?.reply)
+ const picker='<label for="pairing">Titolo collegato</label><select id="pairing"><option value="">Nessuno</option>'+
+  library.filter(e=>e.id!==t.id).map(e=>'<option value="'+e.id+'" '+(prior?.related===e.id?'selected':'')+'>'+esc(e.title)+'</option>').join('')+'</select>'
+ const field=area('marginBody','Nota (facoltativa)',prior?.text,900)
+ const visibility=canShare?'<label for="reach">Visibilità</label><select id="reach"><option value="private">Solo io</option>'+
+  '<option value="named">Raccolta · con il nome '+aliases(g,2)+'</option><option value="unsigned">Raccolta · senza firma</option><option value="profile">Raccolta · con link al mio profilo</option></select>'+
+  '<p class="hint">Simulazione con '+aliases(g,0)+' e '+aliases(g,1)+' in «'+esc(l.name)+'». Il link mostra solo le voci autorizzate per chi guarda. Nessun invio reale. Il testo potrebbe farti riconoscere anche senza firma.</p>':
+  '<p class="hint">Appunto privato per questa raccolta. Non entra nel file JSON.</p>'
+ $('notepad').innerHTML='<form class="noteForm" id="marginForm"><h2>'+(prior?'Modifica':parent?'Risposta a '+esc(noteAuthor(parent)):withTitle?'Segnalazione':'Nuova nota')+'</h2>'+
+   (parent?'<div class="quoting">'+esc(parent.text)+'</div>':'')+
+   (withTitle?picker+field:field+picker)+inputLine('moment','Pagina, scena o momento (facoltativo)',prior?.where,90)+visibility+
+   '<p role="alert" id="noteAlert"></p><div class="row"><button id="saveMargin" class="btn primary">Salva per me</button>'+btn('cancelNote','Annulla')+'</div></form>'
+ if(canShare){
+  $('reach').value=prior?.mode||'private'
+  $('reach').onchange=()=>{$('saveMargin').textContent=$('reach').value==='private'?'Salva per me':'Simula condivisione'}
+  $('reach').onchange()
+ }
+ $('writeRow').hidden=true
+ $('cancelNote').onclick=()=>{discussion(g,t.id);$('newNote').focus()}
+ $('marginForm').onsubmit=e=>{
+  e.preventDefault()
+  const msg=keepNote(g,t.id,{text:$('marginBody').value,where:$('moment').value,related:$('pairing').value,
+    mode:canShare?$('reach').value:'private',reply:parent?.id},prior)
+  if(!msg){$('noteAlert').textContent='Basta una nota o un titolo.';return}
+  discussion(g,t.id)
+  $('edit-'+msg.id).focus()
+ }
+ $(withTitle?'pairing':'marginBody').focus()
+}
+function discussion(g,id,shared=false){
+ const l=collection(g),t=edition(id)
+ if(!threadExists(g,id))return browseLists()
+ const group=voicesFor(g)
+ shared=shared&&!!group
+ const key=pathFor(g,id),posts=threadNotes(g,id,shared)
+ const actions=shared?'':('<div id="writeRow">'+btn('newNote','Nota','smallAction')+btn('pairTitle',group?'Segnala un titolo':'Collega un titolo','smallAction')+'</div><div id="notepad"></div>')
+ const pinText=()=>glyph('bookmark',pins.has(key))+(pins.has(key)?'Nei salvati':group?'Salva conversazione':'Salva negli appunti')
+ const tools=(group?btn('scopeView',shared?'La mia vista':'Vista del gruppo',''):'')+(!shared?btn('pinThread',pinText()):'')
+ const more=l.ids.filter(x=>x!==id).map(i=>'<a class="workRef" href="#'+pathFor(g,i)+'">'+artwork(edition(i))+'<span>'+esc(edition(i).title)+'</span></a>').join('')
+ const body='<div class="conversation"><aside>'+smallWork(t,g)+
+   (memberships(id).length>1?'<a class="marginLink" href="#incroci/'+id+'">'+glyph('layers')+'Altre raccolte</a>':'')+
+   (more?'<h2>In questa raccolta</h2>'+more:'')+'</aside>'+
+   '<section class="letters"><div class="topicLine"><h2>'+esc(t.title)+'</h2>'+
+   (group?seeDemo:'<span class="simulation">Solo io</span>')+'</div>'+
+   (shared?'<p class="scopeNotice">Vista del gruppo · solo le note condivise in questa raccolta.</p>':'')+
+   (posts.length?posts.map(m=>panelNote(m,shared)).join(''):'<p class="hint">Nessuna nota in questa raccolta per ora.</p>')+actions+
+   '<small class="life">Le modifiche durano fino al ricaricamento. Nessun messaggio viene inviato.</small></section></div>'
+ wide(l.name,tools,body,backLink('scaffale/'+g,'Raccolta'))
+ document.title=t.title+' · '+l.name+' · Costellazioni'
+ if(group)action('scopeView',()=>{discussion(g,id,!shared);$('scopeView').focus()})
+ if(shared)return
+ action('pinThread',()=>{
+  if(pins.has(key))pins.delete(key);else pins.add(key)
+  $('pinThread').innerHTML=pinText()
+ })
+ action('newNote',()=>noteForm(l,t))
+ action('pairTitle',()=>noteForm(l,t,null,null,true))
+ for(const m of posts){
+  if(m.voice!==2){action('reply-'+m.id,()=>noteForm(l,t,null,m));continue}
+  action('edit-'+m.id,()=>noteForm(l,t,m))
+  if(m.mode!=='private')action('pull-'+m.id,()=>{m.mode='private';discussion(g,id);$('edit-'+m.id).focus()})
+  action('drop-'+m.id,()=>{
+   const b=$('drop-'+m.id)
+   b.textContent='Conferma eliminazione'
+   b.onclick=()=>{margins=margins.filter(x=>x!==m);discussion(g,id);$('newNote').focus()}
+  })
+ }
+}
+function savedThreads(){
+ const keys=new Set([...pins,...margins.map(m=>pathFor(m.group,m.item))])
+ const entries=[...keys].map(key=>{
+  const [,g,id]=key.split('/')
+  if(!threadExists(g,id))return ''
+  const l=collection(g),t=edition(id)
+  return '<a class="workRef" href="#'+key+'">'+artwork(t)+'<span><b>'+esc(t.title)+'</b><small>'+esc(l.name)+'</small></span></a>'
+ }).join('')
+ return entries?'<h2>Conversazioni e appunti</h2><div class="threadGrid">'+entries+'</div>':''
+}
+function clearMargins(){margins=[];pins.clear();serial=0}
+function pruneMargins(){
+ // Le note su un titolo rimosso restano nella copia personale, mai nella vista di gruppo.
+ for(const m of margins){
+  if(!threadExists(m.group,m.item))m.mode='private'
+  if(m.related&&!edition(m.related))m.related=''
+ }
+ for(const key of pins){
+  const [,g,id]=key.split('/')
+  if(!threadExists(g,id))pins.delete(key)
+ }
+}
+function detachedNotes(){
+ const detached=margins.filter(m=>!threadExists(m.group,m.item))
+ if(!detached.length)return ''
+ return '<details><summary>Appunti fuori raccolta · privati</summary>'+detached.map(m=>'<article class="marginNote">'+
+   (m.where?'<small>'+esc(m.where)+'</small>':'')+'<p>'+esc(m.text)+'</p>'+(edition(m.related)?smallWork(edition(m.related)):'')+
+   btn('eraseMargin-'+m.id,'Elimina')+'</article>').join('')+'</details>'
+}
+function personalPieces(l){
+ const chosen=works.filter(w=>l.pieces?.includes(w.id))
+ if(!chosen.length)return ''
+ return '<section class="mineOnly"><h2>I miei lavori</h2><small>Il collegamento alla raccolta è privato. Ogni lavoro ha un pubblico proprio nel profilo.</small>'+chosen.map(w=>'<article class="pieceCard"><h3>'+esc(w.title)+'</h3>'+attachment(w)+'<p>'+esc(w.text)+'</p></article>').join('')+'</section>'
+}
 
 function start(){
  $('art').innerHTML=editions.map(e=>printArt(e.id)).join('')
