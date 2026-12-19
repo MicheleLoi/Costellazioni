@@ -2,6 +2,12 @@
 
 [Profili](https://costellazioni-officina-9834.loimichele.chatgpt.site/#persone) · [Editor dell’avatar](https://costellazioni-officina-9834.loimichele.chatgpt.site/#avatar) · [Incroci di Journey](https://costellazioni-officina-9834.loimichele.chatgpt.site/#incroci/journey) · [Profilo di Ira](https://costellazioni-officina-9834.loimichele.chatgpt.site/#persona/ira) · [Il mio profilo](https://costellazioni-officina-9834.loimichele.chatgpt.site/#profile)
 
+## Leggere insieme senza contattare gli autori
+
+Nella fase 8–12 ogni opera del catalogo contiene annotazioni di fantasia sotto pseudonimi limitati alla scheda. [La città incantata](https://costellazioni-officina-9834.loimichele.chatgpt.site/#scheda/treno) raccoglie tre punti di vista. **Ne parlo a casa** permette di scegliere il brano di Risacca sull’acquario e confermarlo. In **Famiglie** si ritrovano titolo e passaggio. **Valuta questo titolo** propone il film per il confronto, previa autorizzazione. Il confronto non usa la firma e non cerca l’autore. La richiesta è revocabile. L’appunto privato resta distinto anche al cambio di fascia.
+
+Il [riferimento al KIDS Act](SCELTE-DI-DESIGN.md) distingue la proposta europea dalle ipotesi progettuali. Il passaggio tra ruoli avviene sulla stessa pagina, senza invii o autenticazione.
+
 ## Un profilo che cresce
 
 [La libreria di Mia](https://costellazioni-officina-9834.loimichele.chatgpt.site/) contiene una raccolta sul mare. Opere e interessi hanno valore anche senza condivisione. Aprendo una scheda, gli accostamenti nelle raccolte suggeriscono altri titoli. Non ci sono premi di presenza, pubblicità o tracciamento.

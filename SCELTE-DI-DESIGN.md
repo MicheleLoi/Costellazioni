@@ -4,6 +4,22 @@ I riferimenti P1–P12 rimandano alla [Carta etica](CARTA-ETICA.md). Una scelta 
 
 La demo segue un solo profilo dagli 8 anni. Fino a 13 anni la libreria è privata e le famiglie possono cercare occasioni di incontro con un confronto facoltativo di titoli e interessi espliciti. Usa personaggi inventati e conserva le prove nella memoria della pagina. La proposta europea EU KIDS Act orienta la progettazione. Nella simulazione a 13 e 14 anni sono il tutore e i suoi controlli a delimitare i contatti e il tempo. A 15 anni si prova la gestione autonoma. In entrambi i casi il profilo resta privato per impostazione iniziale. Le scelte relative a persone reali richiedono un ambiente separato, responsabilità assegnate e verifiche prima di invitare minori.
 
+## Oggetti di confine e proposta EU KIDS Act
+
+**La stessa opera, più punti di vista.** Per chi ama le mappe, il treno della Città incantata è una linea da disegnare. Per chi ama il mare, è un acquario al contrario. Il film fa da oggetto di confine perché consente di condividere un riferimento senza doverlo interpretare allo stesso modo. Il lettore può passare a un’altra opera, fermarsi o prendere un appunto privato.
+
+**A 8–12 anni.** Le annotazioni sono una selezione finita, uguale per tutti. Ogni pseudonimo vale per una sola opera, senza profilo, ricerca dell’autore, risposte, reazioni o messaggi. Nella demo i testi sono inventati. Prima di mostrare contributi reali servirebbero permessi, revisione umana, rimozione dei recapiti e delle informazioni identificative, segnalazione e ritiro. Anche uno stile di scrittura può rendere riconoscibile una persona.
+
+**Dalla lettura alla famiglia.** “Ne parlo a casa” permette di scegliere un passaggio. Solo dopo conferma il titolo e il brano compaiono nell’area Famiglie dello stesso dispositivo. L’appunto privato resta escluso. L’adulto può archiviare la richiesta o valutare il titolo. Il confronto richiede una nuova conferma, cerca affinità con l’opera e non identifica chi ha scritto. Ritirare la richiesta interrompe gli abbinamenti che includono quel titolo. La demo simula tutti i ruoli nella stessa pagina, senza autenticazione o invio di dati.
+
+**Che cosa dice la proposta.** Il testo di riferimento è la proposta della Commissione COM(2026) 681 final. L’articolo 3, paragrafo 2, rinvia all’articolo 2, punto 7, del Digital Markets Act. La definizione considera le possibilità di entrare in relazione, comunicare, condividere contenuti e scoprire persone e contenuti. La presenza di commenti leggibili, da sola, non risolve la classificazione.
+
+**Account e rischi.** Per i servizi social e di condivisione video interessati, l’articolo 6, paragrafo 1, collega la limitazione degli account sotto i 15 anni a condizioni di rischio. Fra queste figurano i contatti fuori dalle connessioni esistenti, certe raccomandazioni di contatti o contenuti, la profilazione usata per raccomandare e le tecniche che incoraggiano l’uso ininterrotto. I paragrafi 2 e 3 prevedono da 13 a 14 anni un account limitato predisposto dal tutore, verifiche, strumenti di controllo attivi, approvazione preventiva dei contatti e un massimo di un’ora al giorno. Nella demo il tempo riguarda soltanto la sessione visibile.
+
+**Questione aperta.** Un solo archivio con permessi progressivi è una scelta progettuale. Il testo non garantisce che una modalità di sola lettura escluda l’intero servizio dalla definizione. Occorre valutare anche le funzioni delle altre fasce e gli abbinamenti fra adulti basati sugli interessi dei minori. L’articolo 10 della proposta orienta la scelta di privilegiare preferenze esplicite. Un confronto trasparente può comunque costituire profilazione. Prima di un uso reale vanno verificati il testo applicabile, il perimetro del servizio, la base giuridica, la valutazione d’impatto e la protezione effettiva dei ruoli. La simulazione non certifica la conformità.
+
+[Proposta EU KIDS Act, artt. 3, 6 e 10](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:52026PC0681) · [Digital Markets Act, art. 2, punto 7](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32022R1925)
+
 ## 1. Come presentarsi senza creare un’élite
 
 **P1 · Appartenenza, P2 · Pari dignità, P3 · Libertà di essere bambini.** Se il messaggio promette appartenenza a chi dimostra una qualità, trasforma il bisogno di amicizia in una prova da superare. Anche un complimento può far temere di perdere il proprio posto quando si sbaglia. La pagina iniziale dà accesso diretto alle opere.

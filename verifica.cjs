@@ -10,6 +10,43 @@ const context=vm.createContext({document,window:{addEventListener(){},scrollTo()
 vm.runInContext(js,context);
 vm.runInContext(`
 {
+ const go=h=>{location.hash=h;route();return $('page').innerHTML}
+ const names=new Set()
+ for(const t of editions){
+  const screen=go('scheda/'+t.id)
+  assert(screen.includes('Altri sguardi')&&screen.includes('askHome'))
+  assert(!/#(persona|voce|margine|incroci|tavolo)|Rispondi/.test(screen))
+  for(const [name,text,k] of readings[t.id]){
+   assert(!names.has(name)&&edition(k)&&screen.includes(esc(text)))
+   names.add(name)
+  }
+ }
+ assert.equal(names.size,31)
+ go('scheda/treno');$('ownLine').value='Appunto <solo mio>';$('saveLine').onclick()
+ $('askHome').onclick();$('cancelWish').onclick();assert(!wishes.size)
+ $('askHome').onclick();$('passage').value='1';$('sendWish').onclick()
+ assert.equal(wishes.size,1);assert(!prefs)
+ const family=go('famiglie')
+ assert(family.includes('Risacca')&&family.includes('criteri/treno')&&!family.includes('solo mio'))
+ const choices=go('criteri/treno')
+ assert(choices.includes('value="treno" checked')&&!choices.includes('Risacca'))
+ $('allowPair').checked=true;$('signals').querySelectorAll=()=>[{value:'treno'}];$('pairForm').onsubmit(event)
+ assert(matches().length===2)
+ assert(go('scheda/treno').includes('Appunto &lt;solo mio&gt;'))
+ $('undoWish').onclick();assert(!wishes.size&&!prefs)
+ $('eraseLine').onclick();assert(!myPages.size)
+ go('scheda/alice');$('askHome').onclick();$('passage').value='0';$('sendWish').onclick()
+ assert(familyOptions().some(([id])=>id==='alice'))
+ go('famiglie');$('closeWishalice').onclick()
+ assert(!familyOptions().some(([id])=>id==='alice'))
+ assert(go('design').includes('COM(2026) 681 final'))
+ go('app')
+}
+`,context)
+console.log('OK · 31 firme locali, 15 schede, appunti privati, richiesta, confronto per opera e ritiro')
+
+vm.runInContext(`
+{
  const go=hash=>{location.hash=hash;route();return $('page').innerHTML}
  assert(young&&saved.has('treno')&&!prefs)
  assert($('profileStrip').innerHTML.includes('Mia'))
