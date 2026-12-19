@@ -44,7 +44,9 @@ Ogni voce parte da **Solo io**. **Persone scelte** permette di selezionare una o
 | Racconto con allegato | Sì | No | No | No |
 | Appunti e segnalibri | No | No | No | No |
 
-Cambiare il testo di una voce, sostituire un allegato o cambiare i titoli di una raccolta riporta quell’elemento a **Solo io**. Riordinare le righe degli interessi conserva le scelte. Il pubblico del lavoro comprende il suo eventuale allegato. Inserirlo in una raccolta resta un accostamento personale. Il pubblico della raccolta vede solo il nome e i dati dei titoli.
+Cambiare il testo di una voce, sostituire un allegato o cambiare i titoli di una raccolta riporta quell’elemento a **Solo io**. Riordinare le righe degli interessi conserva le scelte. Il file resta privato salvo scelta esplicita di includerlo per il pubblico del lavoro. Un cambio di destinatari richiede di confermare nuovamente il file. Inserirlo in una raccolta resta un accostamento personale. Il pubblico della raccolta vede solo il nome e i dati dei titoli.
+
+Nell’anteprima del profilo, il titolo di un’opera apre la vista delle raccolte che la contengono per quella persona. La stessa anteprima è accessibile da **Incroci**. Se manca il permesso per il soprannome, il collegamento è indicato semplicemente come «Profilo». Una raccolta ritirata sparisce da entrambi i percorsi.
 
 ## Confini della prova
 
