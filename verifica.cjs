@@ -415,6 +415,142 @@ vm.runInContext(`
 console.log('OK · pubblico per voce, anteprima dal profilo e dall’opera, ritiro, allegato facoltativo, JSON e reset')
 
 
+// Personaggi disegnati, modifiche in bozza e conferma del pubblico.
+vm.runInContext(`
+{
+ const go=hash=>{location.hash=hash;route();return $('page').innerHTML}
+ const art=()=>portrait(myAvatar)
+ const isPortrait=value=>value.includes('class="portrait"')
+ const setAudience=(mode,ids=[])=>{
+  go('pubblico/avatar')
+  $('audience').value=mode;$('audience').onchange()
+  $('recipients').querySelectorAll=()=>ids.map(value=>({value}))
+  $('audienceForm').onsubmit(event)
+ }
+ go('app')
+ assert($('profileStrip').innerHTML.includes('#persona/ira/home'))
+ assert.equal(new Set(people.map(p=>portrait(lookOf(p.id)))).size,6)
+ const profiles=go('persone')
+ for(const p of people){
+  assert(profiles.includes(portrait(lookOf(p.id))))
+  assert(go('persona/'+p.id).includes(portrait(lookOf(p.id))))
+ }
+ for(const path of ['incroci/treno','scheda/treno','scaffale/acqua']){
+  const page=go(path)
+  assert(page.includes('#persona/ira/'+path.replace('/','-')))
+  assert(page.includes(portrait(lookOf('ira'))))
+ }
+ assert(!isPortrait(go('voce/silenzio/1')))
+ assert(!isPortrait(authorTag({mode:'named',group:'silenzio',voice:2})))
+ const start=art()
+ assert(go('profile').includes('href="#avatar"'))
+ assert(go('avatar').includes('id="saveAvatar"'))
+ assert.equal($('avatarImage').innerHTML,portrait(myAvatar,true))
+ assert.equal(avatarTabs.length,5)
+ const allKeys=[]
+ avatarTabs.forEach(([name,parts],index)=>{
+  $('part'+index).onclick()
+  assert.equal($('part'+index)['aria-pressed'],'true')
+  for(const [key] of parts){
+   allKeys.push(key)
+   const pics=new Set()
+   avatarLabels(key).forEach((label,i)=>{
+    const image=portrait({...myAvatar,[key]:i})
+    assert(isPortrait(image)&&!/@[a-z]|undefined|NaN|<image|href=/.test(image))
+    pics.add(image)
+    assert($('palette').innerHTML.includes('id="pick-'+key+'-'+i+'"'))
+   })
+   assert.equal(pics.size,avatarLabels(key).length)
+   const candidate=(myAvatar[key]+1)%avatarLabels(key).length
+   $('pick-'+key+'-'+candidate).onclick()
+   assert.equal($('avatarImage').innerHTML,portrait({...myAvatar,[key]:candidate},true))
+   assert.equal(art(),start)
+   $('undoAvatar').onclick()
+   assert.equal($('avatarImage').innerHTML,portrait(myAvatar,true))
+  }
+ })
+ assert.equal(new Set(allKeys).size,13)
+ $('part1').onclick();$('pick-cut-6').onclick();$('pick-hair-3').onclick()
+ $('restoreAvatar').onclick();assert($('restoreAvatar').disabled)
+ $('pick-cut-4').onclick()
+ assert(go('profile').includes(start))
+ go('avatar');$('part1').onclick();$('pick-cut-6').onclick()
+ $('part2').onclick();$('pick-outfit-2').onclick()
+ $('part3').onclick();$('pick-glasses-2').onclick()
+ $('saveAvatar').onclick();route()
+ assert.equal(location.hash,'#profile')
+ assert.equal(myAvatar.cut,6);assert.equal(myAvatar.outfit,2);assert.equal(myAvatar.glasses,2)
+ assert.notEqual(art(),start);assert($('page').innerHTML.includes(art()))
+ assert.equal($('selfMark').innerHTML,art())
+ assert.equal(audienceLabel('avatar'),'Solo io')
+ assert(!isPortrait(publicProfile('ira')))
+ setAudience('chosen',['ira'])
+ assert(isPortrait(go('anteprima/ira')))
+ assert(!isPortrait($('selfMark').innerHTML))
+ assert(!isPortrait(go('anteprima/max')))
+ assert(!isPortrait(publicProfile('other')))
+ const signed={group:'acqua',voice:2,mode:'profile'}
+ assert(!isPortrait(authorTag(signed)))
+ go('avatar');$('saveAvatar').onclick()
+ assert(visibleTo('avatar','ira'))
+ go('avatar');$('part0').onclick();$('pick-face-2').onclick();$('saveAvatar').onclick()
+ assert(!visibleTo('avatar','ira'))
+ setAudience('community')
+ assert(isPortrait(authorTag(signed)))
+ assert(!isPortrait(authorTag({...signed,mode:'named'})))
+ assert(!JSON.stringify(packList(collection('acqua'))).includes('avatar'))
+ go('persona/ira');$('mutePeer').onclick()
+ assert(!go('margine/silenzio/journey').includes('Sulla neve'))
+ assert(go('persona/ira').includes('Riattiva note'));$('mutePeer').onclick()
+ assert(go('margine/silenzio/journey').includes('Sulla neve'))
+ go('segnala/ira');$('tryReport').onclick();assert($('reportStatus').textContent.includes('Nessun dato'))
+ go('persona/ira');$('blockPeer').onclick()
+ assert(blocked.has('ira'))
+ assert(go('persona/ira').includes('Profilo non disponibile'))
+ assert(!go('persone').includes('#persona/ira'))
+ assert(!go('margine/silenzio/journey').includes('Sulla neve'))
+ assert(!go('incroci/treno').includes('#persona/ira/'))
+ assert(!isPortrait(go('anteprima/ira')))
+ go('sicurezza');$('block-ira').onclick()
+ assert(!visibleTo('avatar','ira'));assert(visibleTo('avatar','max'))
+ assert(!isPortrait(authorTag(signed)))
+ setAudience('chosen',['ira'])
+ assert(visibleTo('avatar','ira'));assert(!visibleTo('avatar','max'))
+ go('persona/ira');$('blockPeer').onclick();go('sicurezza');$('block-ira').onclick()
+ assert.equal(audienceLabel('avatar'),'Solo io')
+ setAudience('community')
+ const setScenario=(value,accept)=>{
+  go('scenari')
+  $('stage').value=value;$('stage').onchange()
+  assert.equal($('minutes').innerHTML.includes('90 minuti'),value==='teen')
+  $('minutes').value='90'
+  $('admitted').querySelectorAll=()=>contacts().filter(accept).map(p=>({value:p.id}))
+  $('safeForm').onsubmit(event)
+ }
+ setScenario('junior',p=>p.id!=='max')
+ assert.equal(maxMinutes,60)
+ assert(!visibleTo('avatar','max'))
+ assert(go('persona/max').includes('Profilo non disponibile'))
+ setScenario('teen',()=>true)
+ assert.equal(maxMinutes,90);assert(!visibleTo('avatar','max'))
+ setScenario('junior',()=>false)
+ assert(!isPortrait(publicProfile('other')))
+ assert.equal(audienceLabel('avatar'),'Solo io')
+ setAudience('community');assert(!audience.has('avatar'))
+ assert(go('persone').includes('non contiene profili'))
+ spentMs=maxMinutes*60000
+ assert(go('app').includes('Tempo di pausa'))
+ assert(go('avatar').includes('Tempo di pausa'))
+ assert(go('sicurezza').includes('Sicurezza e contatti'))
+ assert(go('aiuto').includes('Hai bisogno di aiuto'))
+ resetTrial();go('profile');$('reset').onclick();route()
+ assert.equal(art(),start);assert.equal(scenario,'junior')
+ assert.equal(circlePeople().length,6)
+}
+`,context)
+console.log('OK · avatar, 13 parametri, anteprima, annullamento, pubblico, sei profili, firme, contatti e tempo di prova')
+
+
 ;(async()=>{
  await vm.runInContext(`(async()=>{
   location.hash='importa';route()

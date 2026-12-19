@@ -2,17 +2,17 @@
 
 I riferimenti P1–P12 rimandano alla [Carta etica](CARTA-ETICA.md). Una scelta può essere sostituita se troviamo un modo migliore per rispettare gli stessi principi. Per esempio, il diritto a dissentire è un principio. Il limite di tre posti è una decisione prudenziale da verificare.
 
-La demo locale usa personaggi inventati e conserva le prove nella memoria della pagina. Le scelte relative a persone reali richiedono un ambiente separato, responsabilità assegnate e verifiche prima di invitare minori.
+La demo locale è pensata per progettare un ambiente dedicato ai 13–15 anni. Usa personaggi inventati e conserva le prove nella memoria della pagina. La proposta europea EU KIDS Act orienta la progettazione. Nella simulazione a 13 e 14 anni sono il tutore e i suoi controlli a delimitare i contatti e il tempo. A 15 anni si prova la gestione autonoma. In entrambi i casi il profilo resta privato per impostazione iniziale. Le scelte relative a persone reali richiedono un ambiente separato, responsabilità assegnate e verifiche prima di invitare minori.
 
 ## 1. Come presentarsi senza creare un’élite
 
 **P1 · Appartenenza, P2 · Pari dignità, P3 · Libertà di essere bambini.** Se il messaggio promette appartenenza a chi dimostra una qualità, trasforma il bisogno di amicizia in una prova da superare. Anche un complimento può far temere di perdere il proprio posto quando si sbaglia. La pagina iniziale dà accesso diretto alle opere.
 
-**Pagina iniziale.** La libreria comune contiene opere segnalate da chi frequenta lo spazio. Si può consultare tutto senza presentarsi, pubblicare o rispondere a una domanda. Le persone decidono come accostare i titoli nelle raccolte.
+**Pagina iniziale.** La cerchia e la libreria comune sono visibili insieme. I profili di esempio raccolgono gli interessi e le opere scelte da ciascuno. Si può consultare tutto senza presentarsi, pubblicare o rispondere a una domanda. Le persone decidono come accostare i titoli nelle raccolte.
 
 **Per le famiglie.** La curiosità può nascere da un fumetto, una canzone, un gioco o un interesse condiviso. Ogni partecipante può consultare la libreria senza lasciare un contributo.
 
-**Presentazione istituzionale.** «Costellazioni nasce per rispondere ai bisogni di relazione e approfondimento che possono accompagnare la plusdotazione nell’infanzia. Le attività accolgono chi condivide un interesse, senza richiedere un punteggio o una certificazione.» Questa spiegazione resta accessibile agli adulti. Nessun bambino riceve un’etichetta nel profilo.
+**Presentazione istituzionale.** «Costellazioni nasce per rispondere ai bisogni di relazione e approfondimento che possono accompagnare la plusdotazione nell’adolescenza. Le attività accolgono chi condivide un interesse, senza richiedere un punteggio o una certificazione.» Questa spiegazione resta accessibile agli adulti. Il profilo non contiene etichette diagnostiche.
 
 **Come verificarlo.** Verificare che si possa passare da un libro a una raccolta, trovare un film e andare via senza mai compilare un modulo.
 
@@ -24,13 +24,13 @@ La demo locale usa personaggi inventati e conserva le prove nella memoria della 
 
 **Da realizzare.** Offrire testo, disegno e modalità asincrone, senza webcam obbligatoria. Consentire richieste di accessibilità senza una diagnosi. Alternare interessi scelti e proposte inattese controllabili. In caso di posti limitati, usare turni trasparenti e sostegno economico.
 
-**Prova.** Un bambino che vuole solo osservare e uno che ha bisogno di più tempo devono poter tornare alla stessa attività senza perdere il turno o giustificarsi.
+**Prova.** Un ragazzo che vuole solo osservare e uno che ha bisogno di più tempo devono poter tornare alla stessa attività senza perdere il turno o giustificarsi.
 
 ## 3. Perché iniziare da soli e fermarsi a tre
 
 **P5 · Agenzialità, P6 · Libertà relazionale, P7 · Tutela, P8 · Riservatezza.** Collaborare aumenta sia le possibilità creative sia la pressione sociale. Allargare un tavolo cambia chi può vedere un lavoro e il potere reciproco. Perciò ogni passaggio è facoltativo e richiede una nuova decisione.
 
-**Passo 1 · Da soli.** Si sceglie un oggetto comune e si può scrivere una parte privata o passare. Il lavoro individuale è già un’attività completa. Il bambino non deve produrre qualcosa per accedere all’incontro.
+**Passo 1 · Da soli.** Si sceglie un oggetto comune e si può scrivere una parte privata o passare. Il lavoro individuale è già un’attività completa. Si può entrare anche solo per leggere.
 
 **Passo 2 · In due.** Il sistema propone una collaborazione sul progetto. Serve il sì di entrambi. La coppia lavora su un foglio delimitato, senza messaggistica privata. Anche una coppia può esercitare pressione. Nel servizio reale il foglio deve essere soggetto a moderazione dichiarata.
 
@@ -44,11 +44,11 @@ La demo locale usa personaggi inventati e conserva le prove nella memoria della 
 
 ## 4. Anonimato, firme e responsabilità
 
-**P6 · Libertà di rifiutare, P7 · Tutela, P8 · Vita privata.** Un nome persistente aiuta a ritrovarsi. Un identificatore pubblico permanente collega esperienze che un bambino potrebbe voler tenere separate. Il profilo riunisce le scelte della persona. Una firma può portare al profilo, restare nella raccolta o mancare. Gli pseudonimi dei tavoli restano separati. Letture e conversazioni non compongono un registro pubblico.
+**P6 · Libertà di rifiutare, P7 · Tutela, P8 · Vita privata.** Un nome persistente aiuta a ritrovarsi. Un identificatore pubblico permanente collega esperienze che un ragazzo potrebbe voler tenere separate. Il profilo riunisce le scelte della persona. Una firma può portare al profilo, restare nella raccolta o mancare. Gli pseudonimi dei tavoli restano separati. Letture e conversazioni non compongono un registro pubblico.
 
-**Nella demo.** Ogni elemento ha un pubblico proprio. Soprannome, presentazione, ciascun interesse, raccolta e lavoro partono da “Solo io”. Si possono scegliere singole persone o tutta la comunità simulata. L’anteprima mostra il risultato per ciascun destinatario. Cambiare il contenuto riporta la voce a “Solo io”. Mostrare una raccolta non apre gli appunti o i lavori collegati. Il file di un lavoro richiede una scelta separata e resta escluso quando si cambia pubblico. La vista da un’opera mostra soltanto le raccolte del profilo autorizzate per la persona selezionata. Il tavolo assegna uno pseudonimo locale da un elenco a rotazione. La firma si può nascondere. Una frase, il tempo di risposta o l’assenza di un contributo possono comunque rivelare chi ha scritto o rifiutato. La demo non raccoglie identità di bambini o tutori.
+**Nella demo.** Ogni elemento ha un pubblico proprio. Avatar, soprannome, presentazione, ciascun interesse, raccolta e lavoro partono da “Solo io”. Si possono scegliere singole persone o la cerchia già autorizzata. I profili della simulazione sono personaggi di fantasia fra i 13 e i 15 anni. L’avatar si compone con forme e colori, senza foto. Cambiarlo ripristina la visibilità privata. Un nome locale di raccolta resta separato dal ritratto personale. L’anteprima mostra il risultato per ciascun destinatario. Cambiare il contenuto riporta la voce a “Solo io”. Mostrare una raccolta non apre gli appunti o i lavori collegati. Il file di un lavoro richiede una scelta separata e resta escluso quando si cambia pubblico. La vista da un’opera mostra soltanto le raccolte del profilo autorizzate per la persona selezionata. Il tavolo assegna uno pseudonimo locale da un elenco a rotazione. La firma si può nascondere. Una frase, il tempo di risposta o l’assenza di un contributo possono comunque rivelare chi ha scritto o rifiutato. La demo non raccoglie identità di minori o tutori.
 
-**Nel servizio reale.** I compagni vedrebbero alias e contributi autorizzati. Il moderatore vedrebbe il foglio e le segnalazioni di competenza, senza accesso ordinario agli appunti privati. Il contatto del tutore resterebbe separato. Solo personale incaricato della tutela potrebbe ricongiungerlo a un caso secondo criteri espliciti, con motivo, registrazione e revisione. Informare prima il bambino su che cosa è visibile agli adulti.
+**Nel servizio reale.** I compagni vedrebbero alias e contributi autorizzati. Il moderatore vedrebbe il foglio e le segnalazioni di competenza, senza accesso ordinario agli appunti privati. Il contatto del tutore resterebbe separato. Solo personale incaricato della tutela potrebbe ricongiungerlo a un caso secondo criteri espliciti, con motivo, registrazione e revisione. Informare prima il ragazzo su che cosa è visibile agli adulti.
 
 **Prova.** Verificare che Ira e Max vedano soltanto gli elementi autorizzati per ciascuno, anche dopo un ritiro. Un compagno non deve poter ricavare dal profilo i nomi usati nei tavoli. Un adulto incaricato deve poter gestire una segnalazione senza esporre l’identità di chi segnala al tavolo.
 
@@ -56,13 +56,13 @@ La demo locale usa personaggi inventati e conserva le prove nella memoria della 
 
 **P1 · Appartenenza, P4 · Inclusione, P6 · Dissenso, P12 · Responsabilità.** Premiare chi appare accogliente incentiva la ricerca di approvazione. Può penalizzare proprio chi parla poco, rifiuta una richiesta o pone un limite. La domanda da misurare è se l’attività ha lasciato spazio a chi vi ha preso parte.
 
-**Nella demo.** Alla chiusura del tavolo si può riflettere su tre domande. «Ho potuto partecipare a modo mio?» «Ho potuto dire di no o passare senza pressioni?» «Ho potuto influire su una scelta, se lo volevo?» Si può saltare tutto. La pagina propone spunti locali e scarta le risposte all’uscita. Nessun voto al bambino o al tavolo.
+**Nella demo.** Alla chiusura del tavolo si può riflettere su tre domande. «Ho potuto partecipare a modo mio?» «Ho potuto dire di no o passare senza pressioni?» «Ho potuto influire su una scelta, se lo volevo?» Si può saltare tutto. La pagina propone spunti locali e scarta le risposte all’uscita. Nessun voto al ragazzo o al tavolo.
 
-**Ipotesi di misurazione.** In un futuro studio volontario, per ciascuna domanda calcolare 100 × (risposte sì + 0,5 × risposte in parte) / risposte valide. Un no vale zero. Omissioni e preferisco non rispondere restano fuori dal denominatore. Riportare separatamente la partecipazione all’indagine, senza interpretare il silenzio come soddisfazione. Sono pesi da verificare con bambini ed educatori.
+**Ipotesi di misurazione.** In un futuro studio volontario, per ciascuna domanda calcolare 100 × (risposte sì + 0,5 × risposte in parte) / risposte valide. Un no vale zero. Omissioni e preferisco non rispondere restano fuori dal denominatore. Riportare separatamente la partecipazione all’indagine, senza interpretare il silenzio come soddisfazione. Sono pesi da verificare con ragazzi ed educatori.
 
 **Come leggerlo.** Conservare tre dimensioni. Se serve un indice sintetico interno, prendere il minimo dei tre valori. Con 85 per accessibilità, 55 per libertà di rifiuto e 90 per voce nelle scelte, l’indice è 55. La priorità è rendere il rifiuto più facile. Un buon dato medio non deve coprire la pressione del gruppo. Questo è un esempio inventato, non una scala validata.
 
-**Limiti.** Solo aggregati per tipo di attività e finestra temporale prestabilita, mai per singolo tavolo. Come prima ipotesi, sospendere il calcolo sotto 30 rispondenti distinti per dimensione provenienti da almeno 10 tavoli. Una soglia da sola non garantisce anonimato. Evitare incroci e confronti fra finestre che rivelino un partecipante. Se non è possibile farlo con dati minimi e senza tracciare i bambini, rinunciare all’indice. Nessun uso per suggerire amici, distribuire visibilità o sanzionare.
+**Limiti.** Solo aggregati per tipo di attività e finestra temporale prestabilita, mai per singolo tavolo. Come prima ipotesi, sospendere il calcolo sotto 30 rispondenti distinti per dimensione provenienti da almeno 10 tavoli. Una soglia da sola non garantisce anonimato. Evitare incroci e confronti fra finestre che rivelino un partecipante. Se non è possibile farlo con dati minimi e senza tracciare i ragazzi, rinunciare all’indice. Nessun uso per suggerire amici, distribuire visibilità o sanzionare.
 
 **Prova.** Un rifiuto non modifica accesso o reputazione. Un tavolo di tre non riceve mai conteggi o risultati. Una richiesta di aiuto segue sempre un canale separato e immediato, anche se il campione statistico è insufficiente.
 
@@ -72,11 +72,11 @@ La demo locale usa personaggi inventati e conserva le prove nella memoria della 
 
 **Nella demo.** Il contributo nasce privato. Si può scegliere fra sola lettura e possibilità di creare varianti nel tavolo corrente, anche con firma nascosta. Il ritiro interrompe la visibilità simulata. Una variante di una bozza o di uno strumento conserva il titolo della fonte. Queste preferenze dimostrano l’interfaccia. Non stipulano un contratto né certificano la titolarità.
 
-**Per il servizio reale.** Registrare per ogni versione origine, contributori, attribuzione scelta, destinatari, usi consentiti, durata e ritiro. Per un’opera comune la regola prudenziale della piattaforma è l’assenso di tutti i contributori per un nuovo uso comune, con le autorizzazioni richieste ai rappresentanti. Un rifiuto lascia disponibili le creazioni indipendenti. Prevedere contestazione e revisione umana. Vietare vendita e addestramento sui lavori dei bambini. La licenza del software non si estende automaticamente ai contenuti.
+**Per il servizio reale.** Registrare per ogni versione origine, contributori, attribuzione scelta, destinatari, usi consentiti, durata e ritiro. Per un’opera comune la regola prudenziale della piattaforma è l’assenso di tutti i contributori per un nuovo uso comune, con le autorizzazioni richieste ai rappresentanti. Un rifiuto lascia disponibili le creazioni indipendenti. Prevedere contestazione e revisione umana. Vietare vendita e addestramento sui lavori dei ragazzi. La licenza del software non si estende automaticamente ai contenuti.
 
-**Esempio.** Una bambina inventa una parola. Un compagno ne disegna il simbolo. Entrambi possono mostrare la pagina al tavolo. Se uno dei due non autorizza il riuso della pagina, nessuno la esporta come opera comune. Prima di ogni permesso si chiarisce quali usi futuri si possono bloccare e quali copie già autorizzate potrebbero rimanere.
+**Esempio.** Una ragazza inventa una parola. Un compagno ne disegna il simbolo. Entrambi possono mostrare la pagina al tavolo. Se uno dei due non autorizza il riuso della pagina, nessuno la esporta come opera comune. Prima di ogni permesso si chiarisce quali usi futuri si possono bloccare e quali copie già autorizzate potrebbero rimanere.
 
-**Verifica necessaria.** Distinguere il riconoscimento etico di ogni apporto dalla protezione giuridica di una specifica opera. Per la fascia 8–12 anni non trattare un clic del bambino come licenza sufficiente. Prima dell’apertura verificare titolarità, rappresentanza, autorizzazioni e regole per le opere realizzate insieme alla luce della [legge italiana sul diritto d’autore](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633), in particolare articoli 1, 6, 10, 20, 107–110.
+**Verifica necessaria.** Distinguere il riconoscimento etico di ogni apporto dalla protezione giuridica di una specifica opera. Per la fascia 13–15 anni non trattare un clic come licenza sufficiente. Prima dell’apertura verificare titolarità, rappresentanza, autorizzazioni e regole per le opere realizzate insieme alla luce della [legge italiana sul diritto d’autore](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1941-04-22;633), in particolare articoli 1, 6, 10, 20, 107–110.
 
 ## 7. Officina, intelligenza artificiale e diritto di cambiare il progetto
 
@@ -84,17 +84,17 @@ La demo locale usa personaggi inventati e conserva le prove nella memoria della 
 
 **Nella demo.** Si può costruire una raccolta di parole o un estrattore di idee, provare una configurazione, aggiungerla alla piazza, rimuoverla o proporre una funzione ulteriore. Le prove sono locali e non eseguono codice dei partecipanti. Non è attivo alcun assistente artificiale.
 
-**Passo successivo.** Per una nuova funzione proposta dai bambini prevedere prototipo privato, revisione tecnica ed etica con motivazione, possibilità di correggere o ricorrere, prova volontaria e possibilità di tornare indietro. Una proposta disegnata ha lo stesso diritto di esame di una già programmata. Se in futuro un assistente aiuta a costruire, dichiara il suo ruolo e spiega i passaggi. Escludere amicizia simulata, inferenze emotive e stime cognitive.
+**Passo successivo.** Per una nuova funzione proposta dai ragazzi prevedere prototipo privato, revisione tecnica ed etica con motivazione, possibilità di correggere o ricorrere, prova volontaria e possibilità di tornare indietro. Una proposta disegnata ha lo stesso diritto di esame di una già programmata. Se in futuro un assistente aiuta a costruire, dichiara il suo ruolo e spiega i passaggi. Escludere amicizia simulata, inferenze emotive e stime cognitive.
 
-**Prova.** Un bambino propone di aggiungere un colore a ogni parola. Un altro può scegliere un simbolo o continuare con il testo. Nessuno perde il dizionario per aver rifiutato la modifica.
+**Prova.** Un ragazzo propone di aggiungere un colore a ogni parola. Un altro può scegliere un simbolo o continuare con il testo. Nessuno perde il dizionario per aver rifiutato la modifica.
 
 ## 8. Condizioni per aprire la comunità
 
 **P7 · Tutela, P8 · Riservatezza, P9 · Attenzione, P12 · Responsabilità.** Le tutele hanno un costo. Se le risorse non coprono il presidio umano, si riducono le sessioni disponibili. Il numero di utenti non giustifica un presidio insufficiente.
 
-**Prima di coinvolgere minori.** Separare i dati dei partecipanti dai contatti dei tutori e limitare le autorizzazioni per ruolo. Valutare impatto, età e autorizzazioni, spiegare il funzionamento ai bambini e ottenere il loro assenso. Attivare moderazione formata, blocco, segnalazione riservata, tempi di risposta, gestione dei casi urgenti e revisione indipendente per reclami contro un moderatore. Verificare con simulazioni che la procedura funzioni, anche fuori orario. Gli [orientamenti europei sulla tutela dei minori online](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors) sono un riferimento, non una certificazione.
+**Prima di coinvolgere minori.** Separare i dati dei partecipanti dai contatti dei tutori e limitare le autorizzazioni per ruolo. Valutare impatto, età e autorizzazioni, spiegare il funzionamento ai ragazzi e ottenere il loro assenso. Attivare moderazione formata, blocco, segnalazione riservata, tempi di risposta, gestione dei casi urgenti e revisione indipendente per reclami contro un moderatore. Verificare con simulazioni che la procedura funzioni, anche fuori orario. Gli [orientamenti europei sulla tutela dei minori online](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors) sono un riferimento, non una certificazione.
 
-**Finanziamento e governo.** Valutare quote sostenibili, borse e convenzioni con enti educativi. Escludere pubblicità e incentivi legati al tempo trascorso. Adottare attività finite e pause senza perdita di accesso. Istituire un consiglio a rotazione anche con bambini, un organo di garanzia indipendente e un registro delle decisioni con motivazioni prive di dati identificativi.
+**Finanziamento e governo.** Valutare quote sostenibili, borse e convenzioni con enti educativi. Escludere pubblicità e incentivi legati al tempo trascorso. Adottare attività finite e pause senza perdita di accesso. Istituire un consiglio a rotazione anche con ragazzi, un organo di garanzia indipendente e un registro delle decisioni con motivazioni prive di dati identificativi.
 
-**Criterio per continuare.** Verificare se si sono create occasioni di amicizia, se il dissenso era davvero possibile e se una proposta dei bambini ha cambiato qualcosa. Raccogliere anche le ragioni di chi ha smesso, solo su base volontaria. Se la risposta è negativa, correggere l’ambiente prima di estenderlo.
+**Criterio per continuare.** Verificare se si sono create occasioni di amicizia, se il dissenso era davvero possibile e se una proposta dei ragazzi ha cambiato qualcosa. Raccogliere anche le ragioni di chi ha smesso, solo su base volontaria. Se la risposta è negativa, correggere l’ambiente prima di estenderlo.
 

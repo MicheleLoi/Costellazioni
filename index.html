@@ -570,16 +570,190 @@ footer span{flex-basis:40%}
 #page .attachmentScope{display:block;color:var(--muted);font-size:.94rem;margin:10px 0}
 #page .fieldLine .by{max-width:48%}
 #page .previewBar select{font-size:1rem}
+/* Profili in primo piano e ritratto personale */
+:root{--accent:#5034ce;--paper:#fcfcfe;--ink:#1b1924;--muted:#595663;--line:#e4e3eb}
+.navrow{min-height:80px;gap:clamp(20px,3vw,44px)}
+.brand{font-family:var(--sans);font-weight:750;letter-spacing:-.065em;font-size:1.55rem}
+.brand svg{width:32px}
+.navrow .links{gap:clamp(16px,2vw,28px)}
+.navrow .utility{gap:20px}
+.navrow .personal{padding:0;border:0;background:transparent}
+.navrow a.nav[aria-current]::after{bottom:-17px}
+.navrow a.nav[aria-current]{color:var(--ink)}
+.portrait{display:block;width:100%;height:auto;aspect-ratio:1;overflow:hidden;border-radius:50%;flex:none;isolation:isolate}
+#selfMark{width:43px;display:grid;place-items:center}
+#selfMark .portrait{width:43px;display:block}
+#selfMark .glyph{display:block}
+.navrow .personal[aria-current] #selfMark .portrait,.navrow .personal:hover #selfMark .portrait{outline:2px solid var(--accent);outline-offset:3px}
+#page .wide h1,.shelfTitle h1,#page .panel h1,#page .wide .shelfTitle h1,#page .wide .bookPage h1{
+ font-family:var(--sans);font-weight:700;letter-spacing:-.065em;line-height:1.08}
+#page .wide .shelfTitle h1,.shelfTitle h1{font-size:clamp(2rem,3.55vw,2.85rem)}
+#page .wide .branchName,#page .focusWork h2,#page .topicLine h2{font-family:var(--sans);font-weight:700;letter-spacing:-.045em}
+#page .wide .branchName{font-size:1.4rem}
+#page .btn,.btn{border-radius:10px}
+#profileStrip{padding:29px 0 25px;border-bottom:1px solid var(--line)}
+.stripTop,.socialBar,.studioEnd{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.stripTop h2{font:700 clamp(1.38rem,2.3vw,1.8rem)/1.2 var(--sans);letter-spacing:-.05em;margin:0}
+.stripTop a,.circleHead{font-size:.98rem;color:var(--accent);font-weight:650;text-decoration:none}
+.stripTop a:hover,.circleHead:hover,.contactTools a:hover{text-decoration:underline;text-underline-offset:3px}
+.portraitsRow{display:flex;gap:clamp(10px,2.3vw,34px);margin-top:20px;align-items:start}
+.stripPerson{color:inherit;min-width:0;flex:0 1 152px;text-align:center;line-height:1.25;text-decoration:none;border-radius:14px}
+.stripPerson .disc{display:block;position:relative;width:min(87%,112px);margin:0 auto 10px}
+.disc .portrait{box-shadow:0 0 0 3px white,0 0 0 4px #e4e0ed}
+.stripPerson strong{font-size:1.08rem;letter-spacing:-.02em}
+.stripPerson small,.peer small{display:block;color:var(--muted);font-size:.89rem;margin-top:3px}
+.stripPerson:hover strong,.peer:hover b,.peopleCard:hover h2,.by[href]:hover{color:var(--accent)}
+.stripPerson:hover .portrait,.peer:hover .portrait,.by[href]:hover .portrait,.ownArt:hover .portrait{outline:3px solid var(--accent);outline-offset:2px}
+#app>.shelfTitle{margin:29px 0 22px}
+.shelfTitle .newTitle{background:#24212e;color:white;border:1px solid #24212e}
+.shelfTitle .newTitle:hover{background:var(--accent);border-color:var(--accent)}
+#formats button{border-radius:9px}
+#formats #fullList{font-weight:500}
+#page .wide .shelfTitle .row:empty{display:none}
+.demoNote{color:var(--muted);font-size:.95rem;margin-bottom:20px}
+.peopleGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.peopleCard{display:block;min-width:0;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:18px;background:white;overflow:hidden;padding:0 24px 23px;position:relative;isolation:isolate}
+.peopleCard:before{content:'';position:absolute;inset:0 0 auto;height:85px;background:var(--tone);z-index:-1}
+.peopleCard:hover{border-color:var(--accent)}
+.peopleCard .portrait{width:124px;margin:22px 0 12px;box-shadow:0 0 0 5px white}
+#page .peopleCard h2{font-size:1.75rem;margin:0;letter-spacing:-.05em}
+#page .peopleCard p{margin:8px 0 16px;line-height:1.45}
+.peopleCard .topicTags{margin:0;gap:6px}
+#page .peopleCard li{font-size:.9rem;padding:5px 10px}
+.topicTags li{color:#39354a;background:#f4f3f8;border-color:#ebe9f2;font-weight:500}
+#page .identityCard{display:flex;gap:clamp(24px,4vw,60px);align-items:center;border-bottom:1px solid var(--line);margin:32px 0 0;padding-bottom:30px}
+#page .identityCard .portrait{width:clamp(155px,21vw,250px)}
+#page .identityCard h1{font-size:clamp(2.4rem,5vw,4.35rem);margin:0}
+#page .identityCard p{font-size:clamp(1.06rem,1.65vw,1.22rem);max-width:49ch;margin:12px 0 18px;line-height:1.45}
+.identityCard .topicTags{margin:0}
+#page .socialBar{margin:10px 0 26px}
+.personContents{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px}
+.personContents .listGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.personContents h2{font-size:1.6rem;letter-spacing:-.045em;margin:0 0 18px}
+#page .personWork .pieceCard{background:#f0edfc;border:0;padding:24px}
+#page .personWork .pieceCard p{font-size:1.15rem;line-height:1.55;margin-bottom:0}
+#page .atWork{display:flex;align-items:center;gap:16px 30px;margin:0 0 24px;padding-bottom:19px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+#page .bookPage{margin-bottom:20px;padding-bottom:26px}
+.circleHead{color:var(--ink);font-weight:700;font-size:1.02rem;letter-spacing:-.025em}
+.peerList{display:flex;align-items:center;gap:16px 26px;flex-wrap:wrap}
+.peer{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink);font-size:1rem;line-height:1.18}
+.peer .portrait{width:56px}
+.by .portrait,.managePeer .portrait,.pickerRow .portrait{width:40px}
+.branch .by .portrait{width:36px}
+.by .monogram{width:36px;height:36px}
+#page .ownPortrait{display:flex;align-items:center;gap:26px;margin:18px 0}
+.ownArt{width:min(35%,163px);flex:none;border-radius:50%}
+.lookTools{display:flex;flex-direction:column;align-items:start;gap:14px}
+#page .lookTools .audienceChoice{max-width:100%}
+#profileView>.portrait,.scopePortrait .portrait{width:155px;margin-bottom:20px}
+#page .profileName{font-family:var(--sans);font-size:1.7rem;letter-spacing:-.05em;font-weight:700}
+.profileLinks{gap:12px}
+.contactTools,.managePeer,.managePeer>div,.managePeer>span{display:flex;align-items:center;flex-wrap:wrap;gap:5px 14px}
+.contactTools .btn,.managePeer .btn,#page .contactTools .btn,#page .managePeer .btn,.contactTools a,.managePeer a{background:transparent;padding:5px 0;min-height:36px;border:0;font-size:.94rem;font-weight:600;line-height:1.3;color:#4b406c;text-decoration:none;display:inline-flex;align-items:center}
+.contactTools .btn:hover,.managePeer .btn:hover,.managePeer a:hover{text-decoration:underline}
+.managePeer{justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)}
+.timeBox{margin:25px 0;background:#f4f1fc;border-radius:14px;padding:20px}
+#admitted{padding:0;margin:20px 0;border:0}
+/* Atelier degli avatar */
+.studio{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:clamp(26px,4vw,60px);align-items:start}
+.canvasAvatar{background:#efedf5;border-radius:20px;display:grid;place-items:center;gap:32px;padding:clamp(20px,3vw,46px) 15px 25px;position:sticky;top:14px}
+#avatarImage{width:82%;max-width:370px}
+#avatarImage .portrait{box-shadow:0 0 0 7px white,0 14px 36px #30254f25}
+.toolsAvatar{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+#page .toolsAvatar .btn{font-size:.94rem;min-height:38px;padding:8px 13px}
+#page .toolsAvatar .btn:disabled{opacity:.55}
+.tabFaces{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:20px}
+#page .part{font-weight:550;padding:8px 0 12px;border:0;border-radius:0;background:none;color:var(--muted);min-height:40px}
+#page .part[aria-pressed=true]{color:var(--accent);box-shadow:inset 0 -3px;font-weight:700}
+#page .parts{border:0;margin:0 0 16px;min-width:0;padding:0}
+.parts legend{width:100%;font-size:1rem;padding:0;margin:0 0 8px;line-height:1.4}
+.parts legend span{color:var(--muted);float:right;font-weight:400;font-size:.925rem}
+.cuts,.swatches{display:flex;gap:9px;flex-wrap:wrap}
+.onePick{position:relative;display:grid;place-items:center;padding:3px;background:transparent;border:2px solid transparent;border-radius:16px;min-width:44px;min-height:44px}
+.onePick:hover{border-color:#b3a5e8}
+.onePick[aria-pressed=true]{border-color:var(--accent)}
+.onePick .portrait{width:clamp(57px,5vw,74px);border-radius:11px}
+.swatches .onePick{border-radius:50%}
+.paintChip{display:block;width:36px;height:36px;box-shadow:inset 0 0 0 1px #16132822;border-radius:50%}
+.studioEnd{border-top:1px solid var(--line);padding:16px 0;margin-top:20px;background:var(--paper);position:sticky;z-index:3;bottom:0}
+#page .studioEnd .row{margin:0}
+#page .studioEnd .hint{font-size:.92rem}
+@media(min-width:1021px) and (max-width:1160px){
+ .navrow{gap:19px}.navrow .links{gap:16px}.navrow .utility{gap:12px}.navrow .brand{font-size:1.34rem}
+ .navrow .utility .nav span{display:none}
+}
+@media(max-width:1020px){
+ .navrow{flex-wrap:wrap;gap:8px;padding:14px 0 0}
+ .navrow .links{order:3;flex:1 1 100%;gap:24px}
+ .navrow .links a.nav[aria-current]::after{bottom:-1px}
+ .utility .nav span{display:none}
+ .peopleGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .personContents{grid-template-columns:minmax(0,1fr);gap:28px}
+ .studio{gap:20px;grid-template-columns: minmax(0,.69fr) minmax(0,1fr)}
+ .tabFaces{gap:6px 14px}
+ .portraitsRow{gap:15px}
+}
+@media(max-width:720px){
+ .navrow .brand{font-size:1.29rem}.navrow .utility{gap:13px}
+ .navrow .personal .personalName{display:none}
+ .navrow .personal #selfMark,.navrow .personal #selfMark .portrait{width:37px}
+ .navrow .links{justify-content:space-between;gap:4px}
+ .navrow .links a.nav{font-size:clamp(.83rem,3.7vw,.98rem)}
+ #profileStrip{padding:20px 0 12px}
+ .portraitsRow{margin:15px -4vw 0;padding:5px 4vw 10px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding:4vw;scrollbar-width:thin;gap:12px}
+ .stripPerson{flex:0 0 86px;scroll-snap-align:start}
+ .stripPerson strong{font-size:1rem}
+ .stripPerson small{display:none}
+ .stripPerson .disc{width:72px;margin-bottom:9px}
+ #app>.shelfTitle{margin:20px 0 16px}
+ .studio{grid-template-columns:minmax(0,1fr);gap:14px}
+ .canvasAvatar{display:flex;justify-content:center;top:0;z-index:2;gap:18px;padding:16px 12px;border-radius:15px}
+ #avatarImage{width:min(39vw,24vh,175px)}
+ .toolsAvatar{flex-direction:column;gap:7px}
+ .tabFaces{justify-content:space-between;gap:0 5px;margin-bottom:16px}
+ #page .part{font-size:clamp(.8rem,3.65vw,1rem)}
+ .parts{scroll-margin:230px 0 110px}
+ .onePick{scroll-margin:225px 0 130px}
+ .onePick .portrait{width:clamp(44px,13.2vw,68px)}
+ .cuts,.swatches{gap:6px}
+ .paintChip{width:32px;height:32px}
+ .studioEnd{margin-top:0;gap:6px;padding:10px 0}
+ #page .studioEnd .row{width:100%;justify-content:end}
+ #page .studioEnd .hint{font-size:.88rem}
+ #page .identityCard{align-items:flex-start;flex-direction:column;margin:18px 0 0;gap:16px;padding-bottom:20px}
+ #page .identityCard .portrait{width:143px}
+ #page .peopleCard p{font-size:1rem}
+ .peer .portrait{width:42px}
+ .peerList{gap:12px}
+ .peer{gap:7px}
+ .peer small{display:none}
+ #page .atWork{display:block;padding-bottom:13px;margin:0 0 18px}
+ .circleHead{margin-bottom:10px;display:block}
+ #page .ownPortrait{gap:15px}
+}
+@media(max-width:540px){
+ .peopleGrid{grid-template-columns:minmax(0,1fr);gap:15px}
+ .peopleCard{padding:0 18px 18px}
+ .peopleCard .portrait{width:104px}
+ .peopleCard:before{height:74px}
+ #page .peopleCard h2{font-size:1.6rem}
+ .personContents .listGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+ .personContents .listCard h2{font-size:1rem}
+ .stripTop a{font-size:.92rem}
+}
+@media(max-height:520px){.studioEnd,.canvasAvatar{position:static}}
+
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav class="navrow" aria-label="Principale">
 <a href="#app" class="brand"><svg viewBox="0 0 42 42" width="38" height="38" aria-hidden="true"><path fill="#6736d9" d="M17 1Q19 17 34 19Q19 21 17 38Q14 21 0 19Q15 16 17 1"/><path fill="#e78036" d="M33 0Q34 7 41 8Q34 9 33 16Q32 9 25 8Q32 7 33 0"/><circle fill="#9d83eb" cx="32" cy="33" r="4"/></svg>Costellazioni</a>
-<div class="links"><a class="nav" href="#app">Libreria</a><a class="nav" href="#raccolte">Raccolte</a><a class="nav" href="#incroci">Incroci</a><a class="nav" href="#tavolo">Tavoli</a></div>
+<div class="links"><a class="nav" href="#app">Libreria</a><a class="nav" href="#persone">Profili</a><a class="nav" href="#raccolte">Raccolte</a><a class="nav" href="#incroci">Incroci</a><a class="nav" href="#tavolo">Tavoli</a></div>
 <div class="utility">
 <a class="nav" href="#salvati" aria-label="Salvati"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12q1 0 1 1v18l-7-4.5L5 22V4q0-1 1-1Z"/></svg><span>Salvati</span></a>
-<a class="personal" href="#profile"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2M16 6a4 4 0 1 1-8 0 4 4 0 0 1 8 0"/></svg>Il mio profilo</a>
+<a class="nav" href="#sicurezza" aria-label="Sicurezza e contatti" title="Sicurezza e contatti"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L21 6V11Q21 18 12 22Q3 18 3 11V6Z M8 12L11 15L16 9"/></svg></a>
+<a class="personal" href="#profile" aria-label="Il mio profilo"><span id="selfMark"></span><span class="personalName">Il mio profilo</span></a>
 </div></nav>
 <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
 <defs>
@@ -589,6 +763,7 @@ footer span{flex-basis:40%}
 <defs id="art"></defs>
 </svg>
 <main id="app">
+<section id="profileStrip" aria-label="Profili della mia cerchia"></section>
 <div class="shelfTitle">
 <h1>Libreria comune</h1>
 <div class="row"><div class="searchWrap">
@@ -634,7 +809,7 @@ footer span{flex-basis:40%}
 <div class="panel empty hidden" id="emptyFilter"><h2>Qui non c’è ancora un’idea così.</h2><p>Cambia universo o prova a togliere un filtro.</p><button class="btn" id="clearFilters">Azzera i filtri</button></div></section>
 </main>
 <main id="page" hidden></main>
-<footer><span>Prototipo per adulti. Le modifiche restano in questa pagina fino al ricaricamento.</span><a href="#aiuto">Aiuto</a><a href="#riservatezza">Chi vede cosa?</a><a href="#carta">Principi etici</a><a href="#info">Per gli adulti</a></footer>
+<footer><span>Demo per adulti · personaggi inventati. Le prove si cancellano al ricaricamento.</span><a href="#aiuto">Aiuto</a><a href="#riservatezza">Chi vede cosa?</a><a href="#carta">Principi etici</a><a href="#scenari">Scenari 13–15</a><a href="#info">Per gli adulti</a></footer>
 </div>
 <noscript>Per consultare la libreria è necessario JavaScript.</noscript>
 <div hidden>
@@ -770,7 +945,7 @@ function provenance(x){
 function shelf(){return tools.map(t=>link('tool/'+t.id,t.title)).join('')}
 function profile(){
  page('Il mio profilo',myIntro()+detachedNotes()+'<hr><details><summary>Appunti, bozze, strumenti e attività</summary>'+(table?link('tavolo','Riprendi il tavolo'):'')+'<hr><h2>Contributi conservati</h2>'+(scraps.length?scraps.map(p=>'<blockquote><strong>'+esc(p.origin)+' · '+esc(p.alias)+'</strong><br>'+esc(p.value)+'<br><small>La tua copia privata</small></blockquote>').join(''):'<p>Nessun testo conservato.</p>')+'<h2>I miei strumenti</h2><div class="row">'+shelf()+link('officina','Officina')+'</div><hr><h2>Le mie bozze</h2>'+link('condividi','+ Aggiungi un’idea')+'<div class="bg-grid">'+drafts.map(cardHtml).join('')+'</div><hr><h2>Appunti</h2>'+(notes.size?[...notes].map(([id,v])=>'<p>'+link('skill/'+id,byId([...catalog,...drafts],id).title)+'</p><blockquote>'+esc(v)+'</blockquote>').join(''):'<p>Nessun appunto.</p>')+'</details><details><summary>Cancella tutte le prove</summary><p>Il profilo, le scelte di visibilità, i segnalibri, le note, i lavori e le raccolte personali scompariranno. Il tavolo si chiuderà. I file già scaricati resteranno sul dispositivo.</p><button id="reset" class="btn danger">Sì, ricomincia</button></details>','Esplora');
- connectWorks();$('reset').onclick=()=>{clearPersonal();clearLibrary();notes.clear();samples.clear();scraps=[];aliasCount=0;leaveTable();drafts=[];tools=[];switchCommunity('Tutti');location.hash='app'};
+ connectWorks();$('reset').onclick=()=>{clearPersonal();clearLibrary();resetTrial();notes.clear();samples.clear();scraps=[];aliasCount=0;leaveTable();drafts=[];tools=[];switchCommunity('Tutti');location.hash='app'};
 }
 function run(t,target,source){
  const el=$(target);
@@ -810,7 +985,10 @@ function tool(t){
 function route(){
  const [p,id,from]=location.hash.slice(1).split('/')
  const origin=(collection(from)||from==='salvati')?from:'app'
+ $('selfMark').innerHTML=['anteprima','vista'].includes(p)?glyph('user'):portrait(myAvatar)
+ if(reachedLimit()&&!['scenari','sicurezza','aiuto','riservatezza','segnala'].includes(p))return timeBreak()
  const routes={
+  persone:peoplePage,avatar:avatarEditor,sicurezza:safetyPage,scenari:scenarioPage,segnala:()=>peerReport(id),
   incroci:()=>crossings(id),margine:()=>discussion(id,from),voce:()=>voicePage(id,from),
   persona:()=>personPage(id,from),pubblico:()=>audienceEditor(id),vista:()=>previewFromTitle(id,from),
   raccolte:browseLists,scaffale:()=>browseList(id),scheda:()=>titlePage(id,origin),salvati:bookmarks,
@@ -826,15 +1004,18 @@ function route(){
  },skill:()=>idea(byId([...catalog,...drafts],id)),profile,condividi:()=>contribute(byId([...catalog,...drafts],id)),officina:()=>workshop(byId(tools,id)||samples.get(id)),tool:()=>tool(byId(tools,id)),
  regole:()=>page('Il nostro patto','<h2>Puoi cambiare idea</h2><p>Puoi fare una domanda, provare qualcosa o semplicemente leggere. Puoi fermarti quando vuoi.</p><h2>Ci prendiamo cura gli uni degli altri</h2><p>Critichiamo le idee con gentilezza. Chiediamo prima di cambiare il lavoro di qualcun altro. Nessuno deve dimostrare quanto è bravo.</p><h2>Le cose private restano private</h2><p>Evita nomi veri, indirizzi, scuola, numeri e foto. Se qualcosa ti mette a disagio, fermati e parlane con un adulto di cui ti fidi.</p>'+link('carta','Leggi la carta completa')+link('aiuto','Ho bisogno di aiuto'),'Esplora'),
  aiuto:()=>page('Hai bisogno di aiuto?','<p>Puoi chiudere la pagina in qualsiasi momento. Se qualcosa ti fa stare male, parlane con un adulto di cui ti fidi. Se non ti ascolta, prova con un altro.</p><blockquote>«Ho visto una cosa che mi ha fatto sentire a disagio. Possiamo parlarne insieme?»</blockquote><p>Questa è una prova. Qui non ci sono altre persone e nessuno riceve messaggi o richieste di aiuto.</p>'+link('profile','Gestisci o cancella le prove'),'Esplora'),
- info:()=>page('Per gli adulti','<div class="row">'+link('carta','Principi etici')+link('design','Scelte di design')+link('regole','Il nostro patto')+'</div><p>Costellazioni nasce dai bisogni di relazione e approfondimento che possono accompagnare la plusdotazione tra gli 8 e i 12 anni. Le attività sono aperte per interesse, senza test di ingresso. Questa demo è destinata agli adulti. Le voci dei compagni sono esempi scritti in anticipo.</p><h2>La libreria comune</h2><p>Le opere sono reali. Le raccolte di partenza sono esempi. Un titolo può far parte di più raccolte e un elenco scaricato può unirsi a quello di un’altra persona tramite file. La demo non mette in contatto i visitatori.</p><p>Le copertine sono interpretazioni grafiche originali. Le schede rimandano alle opere o ai siti di autori, editori, musei e distributori.</p><h2>Indice di inclusività</h2><p>Le tre domande finali riguardano il modo di partecipare, il diritto di rifiutare e la possibilità di incidere. Qui le risposte non sono raccolte. In futuro studieremmo solo insiemi sufficientemente ampi di attività, senza valutare persone o singoli tavoli.</p><h2>Autori e permessi</h2><p>La firma è facoltativa. Il permesso di lettura non implica il permesso di trasformare o diffondere. Le scelte simulate non costituiscono licenze.</p><h2>Limiti della prova</h2><p>Le attività si svolgono nella memoria della pagina. Nessun testo viene inviato dalla demo. Non ci sono iscrizione, verifica dell’età, moderazione, segnalazioni o pubblicazione online dei contributi. Non usare dati di minori.</p><p>In Incroci una stessa opera porta a conversazioni distinte. Alcune firme aprono profili di esempio, altre rimangono nella raccolta. Nel profilo si può simulare la scelta del pubblico per ciascun elemento e verificare ciò che vedrebbe una singola persona. Testi personali, segnalibri e file dei lavori non fanno parte degli elenchi scaricabili.</p><p><a href="#idee">Archivio delle prime attività</a></p><p>Adattamento italiano di Skillagram di Michele Loi, versione del 19 dicembre 2026. Codice AGPL-3.0.</p><a href="LICENSE.txt">Licenza</a> · <a href="index.html" download="Costellazioni.html">Scarica il codice della demo</a> · <a href="dm-sans-OFL.txt">DM Sans</a> · <a href="nunito-OFL.txt">Nunito</a> · <a href="fraunces-OFL.txt">Fraunces</a>','Esplora')};
+ info:()=>page('Per gli adulti','<div class="row">'+link('carta','Principi etici')+link('design','Scelte di design')+link('regole','Il nostro patto')+link('scenari','Scenari 13–15')+link('sicurezza','Sicurezza e contatti')+'</div><p>Costellazioni è pensato per ragazze e ragazzi dai 13 ai 15 anni. Il progetto nasce anche dai bisogni di relazione che possono accompagnare la plusdotazione. La partecipazione è aperta per interesse, senza test di ingresso. Questa demo è destinata agli adulti. Le voci dei compagni sono esempi scritti in anticipo.</p><h2>La libreria comune</h2><p>Le opere sono reali. Le raccolte di partenza sono esempi. Un titolo può far parte di più raccolte e un elenco scaricato può unirsi a quello di un’altra persona tramite file. La demo non mette in contatto i visitatori.</p><p>Le copertine sono interpretazioni grafiche originali. Le schede rimandano alle opere o ai siti di autori, editori, musei e distributori.</p><h2>Indice di inclusività</h2><p>Le tre domande finali riguardano il modo di partecipare, il diritto di rifiutare e la possibilità di incidere. Qui le risposte non sono raccolte. In futuro studieremmo solo insiemi sufficientemente ampi di attività, senza valutare persone o singoli tavoli.</p><h2>Autori e permessi</h2><p>La firma è facoltativa. Il permesso di lettura non implica il permesso di trasformare o diffondere. Le scelte simulate non costituiscono licenze.</p><h2>Limiti della prova</h2><p>Le attività si svolgono nella memoria della pagina. Nessun testo viene inviato dalla demo. I controlli di tempo, cerchia, blocco e segnalazione sono simulazioni locali. Mancano iscrizione, verifica dell’età, moderazione e gestione reale dei casi. Il riferimento alla proposta EU KIDS Act non attesta la conformità di un servizio. Non usare dati di minori.</p><p>In Incroci una stessa opera porta a conversazioni distinte. Alcune firme aprono profili di esempio, altre rimangono nella raccolta. Nel profilo si può simulare la scelta del pubblico per ciascun elemento e verificare ciò che vedrebbe una singola persona. Testi personali, segnalibri e file dei lavori non fanno parte degli elenchi scaricabili.</p><p><a href="#idee">Archivio delle prime attività</a></p><p>Adattamento italiano di Skillagram di Michele Loi, versione del 19 dicembre 2026. Codice AGPL-3.0.</p><a href="LICENSE.txt">Licenza</a> · <a href="index.html" download="Costellazioni.html">Scarica il codice della demo</a> · <a href="dm-sans-OFL.txt">DM Sans</a> · <a href="nunito-OFL.txt">Nunito</a> · <a href="fraunces-OFL.txt">Fraunces</a>','Esplora')};
  const sub=Object.hasOwn(routes,p),archived=p==='idee'
+ if(sub||archived)$('profileStrip').innerHTML=''
  $('app').hidden=sub||archived
  $('page').hidden=!sub
  $('archive').hidden=!archived
  $('ideas').hidden=!archived
- const nav=['incroci','margine','voce','persona'].includes(p)?'incroci':
+ const nav=['persone','persona'].includes(p)?'persone':
+  ['sicurezza','scenari','segnala'].includes(p)?'sicurezza':
+  ['incroci','margine','voce'].includes(p)?'incroci':
   ['raccolte','scaffale','riempi','importa','esporta','nuova'].includes(p)?'raccolte':
-  ['profile','pubblico','presentazione','lavoro','anteprima','vista','officina','tool'].includes(p)?'profile':
+  ['profile','avatar','pubblico','presentazione','lavoro','anteprima','vista','officina','tool'].includes(p)?'profile':
   ['salvati','tavolo'].includes(p)?p:(sub&&!['scheda','titolo','modifica','organizza'].includes(p))||archived?'':'app'
  document.querySelectorAll('.navrow a:not(.brand)').forEach(a=>{
   a.removeAttribute('aria-current')
@@ -852,12 +1033,12 @@ function route(){
  window.scrollTo(0,0)
 }
 const carta="<h2>Perché esistiamo</h2><p>Un bambino può avere amici e sentirsi solo quando vuole esplorare una domanda che lo appassiona. Può anche desiderare, il giorno dopo, soltanto di giocare. Entrambe le esperienze meritano spazio.</p><p>Costellazioni nasce per favorire l’amicizia, l’appartenenza e la libertà di esplorare. Assume come punto di partenza alcuni bisogni che possono accompagnare la plusdotazione. Riconoscere un bisogno dà una ragione per offrire un’opportunità. Non attribuisce un maggior valore a chi la riceve.</p><h2>P1. Appartenenza senza condizioni di merito</h2><p><strong>Ogni bambino ha diritto a trovare qualcuno con cui condividere la propria meraviglia senza dover dimostrare quanto vale.</strong></p><p>L’appartenenza ha valore in sé. Non si guadagna con l’intelligenza, la produttività, la popolarità o la disponibilità ad aiutare. Anche chi non offre nulla al gruppo conserva lo stesso diritto di farne parte.</p><h2>P2. Pari dignità e giustizia nell’accesso</h2><p><strong>L’attenzione a un bisogno specifico è giusta quando rimuove un ostacolo alla partecipazione.</strong></p><p>Un’abilità non conferisce autorità sugli altri. Una difficoltà non diminuisce il diritto di parola. L’accesso alle occasioni di incontro non dovrebbe dipendere dalle risorse economiche e culturali della famiglia o dalla possibilità di ottenere un riconoscimento formale.</p><h2>P3. Libertà di essere bambini</h2><p><strong>Ogni bambino ha diritto alla complessità intellettuale e alle tutele della propria età, contemporaneamente.</strong></p><p>Lo sviluppo può procedere a ritmi diseguali. Saper affrontare un problema astratto non implica saper affrontare da soli un conflitto o una pressione sociale. Giocare, annoiarsi, sbagliare e lasciare qualcosa incompiuto fanno parte di una vita buona. Nessun talento crea un dovere di prestazione.</p><h2>P4. Inclusione e pluralità dei modi di partecipare</h2><p><strong>La responsabilità di rendere possibile la partecipazione ricade anche su chi costruisce l’ambiente.</strong></p><p>Parlare, scrivere, disegnare, osservare e prendersi tempo sono modi legittimi di esserci. Chi incontra barriere cognitive, sensoriali, linguistiche o relazionali ha diritto a trovare percorsi accessibili. Un bambino può avere insieme capacità avanzate e necessità di sostegno. Non deve giustificarsi per ottenere spazio.</p><h2>P5. Agenzialità individuale e collettiva</h2><p><strong>Ogni bambino ha diritto di comprendere, immaginare, modificare e contribuire a costruire l’ambiente digitale che abita.</strong></p><p>Questo diritto comprende inventare funzioni che gli adulti non avevano immaginato, discutere le regole e incidere sulle decisioni. Comprende anche rifiutare una modifica proposta da altri. Il limite è la pari libertà, dignità e sicurezza di ciascuno. Gli adulti devono spiegare e rendere contestabili i limiti che impongono.</p><h2>P6. Libertà nelle relazioni e tutela dal potere del gruppo</h2><p><strong>Ogni bambino può scegliere con chi collaborare, dissentire e uscire senza subire ritorsioni.</strong></p><p>L’amicizia non si può imporre. Il desiderio di essere accettati può rendere difficile dire di no. La maggioranza non può disporre della voce, del lavoro o della riservatezza di una persona. Chi sceglie di restare in disparte deve poter tornare a partecipare.</p><h2>P7. Sicurezza e responsabilità degli adulti</h2><p><strong>Prevenire il danno e intervenire quando accade è responsabilità degli adulti che organizzano la comunità.</strong></p><p>Un bambino ha diritto a essere ascoltato, protetto e informato su ciò che avverrà dopo una richiesta di aiuto. Non gli si può chiedere di difendersi da solo o di dimostrare la propria innocenza per ricevere sostegno. Anche chi esercita funzioni di tutela deve rispondere delle proprie decisioni.</p><h2>P8. Riservatezza e autonomia crescente</h2><p><strong>Il bambino ha una vita privata anche nei confronti di chi lo protegge.</strong></p><p>Ha diritto di sapere chi può conoscere che cosa di lui, per quale ragione e per quanto tempo. Ogni interferenza richiede una ragione concreta e deve essere proporzionata. La capacità di scegliere va sostenuta mentre cresce. Ciò che una persona ha detto o fatto da bambina non deve definirla per sempre.</p><h2>P9. Libertà dell’attenzione</h2><p><strong>Il tempo del bambino appartiene al bambino.</strong></p><p>La possibilità di fermarsi senza perdere amicizie, opportunità o riconoscimento è parte della libertà di partecipare. Sfruttare il bisogno di appartenenza, la paura di essere esclusi o la curiosità per prolungare l’uso viola questa libertà. Una relazione che prosegue fuori dalla piattaforma può essere un esito pienamente riuscito.</p><h2>P10. Primato delle relazioni umane</h2><p><strong>La tecnologia deve ampliare la capacità di capire, creare e incontrare altre persone.</strong></p><p>L’intelligenza artificiale può sostenere la curiosità e l’autonomia. Non deve coltivare dipendenza affettiva, simulare un’amicizia esclusiva o arrogarsi l’autorità di stabilire chi sia il bambino, quanto valga o che cosa provi. Le responsabilità educative e di tutela restano umane.</p><h2>P11. Paternità delle opere e libertà creativa</h2><p><strong>Chi crea ha diritto al riconoscimento del proprio contributo e a una scelta effettiva sugli usi che ne fanno gli altri.</strong></p><p>Condividere un lavoro non significa rinunciare al controllo su di esso. Il desiderio di collaborare merita lo stesso rispetto del desiderio di tenere per sé una creazione. Il contributo di ciascuno conserva valore nel lavoro comune. La partecipazione dei bambini non deve diventare lavoro gratuito a vantaggio della piattaforma.</p><h2>P12. Indipendenza economica e responsabilità della comunità</h2><p><strong>Il benessere dei bambini viene prima degli interessi economici e della crescita della piattaforma.</strong></p><p>Chi finanzia, governa e progetta la comunità deve rispondere delle conseguenze delle proprie scelte. L’esperienza dei bambini, soprattutto di chi si sente escluso o decide di andarsene, ha valore nel giudicare il progetto. I bambini devono poter chiedere ragioni, ottenere una revisione e sapere che cosa è cambiato grazie alla loro voce.</p><h2>Quando due principi entrano in tensione</h2><p>Chi intende limitare una libertà deve indicare quale danno concreto vuole prevenire, chi potrebbe subirlo e perché una misura meno restrittiva sarebbe insufficiente. La persona interessata ha diritto di essere ascoltata. La limitazione deve poter essere riesaminata e cessare quando viene meno la ragione che la giustifica.</p><p>La domanda decisiva è se un bambino possa sentirsi accolto, stringere relazioni liberamente e contribuire a cambiare il proprio ambiente senza dover rinunciare alla propria sicurezza, alla propria riservatezza o alla possibilità di dire di no.</p>";
-const scelte="<p>I riferimenti P1–P12 rimandano alla Carta etica. Una scelta può essere sostituita se troviamo un modo migliore per rispettare gli stessi principi. Per esempio, il diritto a dissentire è un principio. Il limite di tre posti è una decisione prudenziale da verificare.</p><p>La demo locale usa personaggi inventati e conserva le prove nella memoria della pagina. Le scelte relative a persone reali richiedono un ambiente separato, responsabilità assegnate e verifiche prima di invitare minori.</p><h2>1. Come presentarsi senza creare un’élite</h2><p><strong>P1 · Appartenenza, P2 · Pari dignità, P3 · Libertà di essere bambini.</strong> Se il messaggio promette appartenenza a chi dimostra una qualità, trasforma il bisogno di amicizia in una prova da superare. Anche un complimento può far temere di perdere il proprio posto quando si sbaglia. La pagina iniziale dà accesso diretto alle opere.</p><p><strong>Pagina iniziale.</strong> La libreria comune contiene opere segnalate da chi frequenta lo spazio. Si può consultare tutto senza presentarsi, pubblicare o rispondere a una domanda. Le persone decidono come accostare i titoli nelle raccolte.</p><p><strong>Per le famiglie.</strong> La curiosità può nascere da un fumetto, una canzone, un gioco o un interesse condiviso. Ogni partecipante può consultare la libreria senza lasciare un contributo.</p><p><strong>Presentazione istituzionale.</strong> «Costellazioni nasce per rispondere ai bisogni di relazione e approfondimento che possono accompagnare la plusdotazione nell’infanzia. Le attività accolgono chi condivide un interesse, senza richiedere un punteggio o una certificazione.» Questa spiegazione resta accessibile agli adulti. Nessun bambino riceve un’etichetta nel profilo.</p><p><strong>Come verificarlo.</strong> Verificare che si possa passare da un libro a una raccolta, trovare un film e andare via senza mai compilare un modulo.</p><h2>2. Chi si incontra e che cosa si può fare insieme</h2><p><strong>P2 · Accesso, P3 · Sviluppo, P4 · Inclusione.</strong> Un interesse molto avanzato può convivere con un bisogno di protezione tipico dell’età. Perciò usiamo la fascia d’età per delimitare gli incontri e l’interesse scelto per proporre un’attività. Una competenza elevata non apre una stanza con adulti o ragazzi più grandi.</p><p><strong>Nella demo.</strong> Le opere hanno una scheda con riferimenti esterni selezionati. Le raccolte possono mescolare linguaggi. In Incroci uno stesso titolo appare accanto ai brani delle conversazioni che lo riguardano. Ogni conversazione appartiene a una sola coppia di opera e raccolta. Una nota può limitarsi a indicare un altro titolo. Le risposte degli esempi sono scritte in anticipo. Un file JSON permette di unire elenchi con anteprima e riconoscimento dei doppioni. Solo nome della raccolta, titoli, tipi di opera e autori fanno parte del file. Una volta scaricato, il file è separato dalla demo. Non ci sono voti o classifiche.</p><p><strong>Da realizzare.</strong> Offrire testo, disegno e modalità asincrone, senza webcam obbligatoria. Consentire richieste di accessibilità senza una diagnosi. Alternare interessi scelti e proposte inattese controllabili. In caso di posti limitati, usare turni trasparenti e sostegno economico.</p><p><strong>Prova.</strong> Un bambino che vuole solo osservare e uno che ha bisogno di più tempo devono poter tornare alla stessa attività senza perdere il turno o giustificarsi.</p><h2>3. Perché iniziare da soli e fermarsi a tre</h2><p><strong>P5 · Agenzialità, P6 · Libertà relazionale, P7 · Tutela, P8 · Riservatezza.</strong> Collaborare aumenta sia le possibilità creative sia la pressione sociale. Allargare un tavolo cambia chi può vedere un lavoro e il potere reciproco. Perciò ogni passaggio è facoltativo e richiede una nuova decisione.</p><p><strong>Passo 1 · Da soli.</strong> Si sceglie un oggetto comune e si può scrivere una parte privata o passare. Il lavoro individuale è già un’attività completa. Il bambino non deve produrre qualcosa per accedere all’incontro.</p><p><strong>Passo 2 · In due.</strong> Il sistema propone una collaborazione sul progetto. Serve il sì di entrambi. La coppia lavora su un foglio delimitato, senza messaggistica privata. Anche una coppia può esercitare pressione. Nel servizio reale il foglio deve essere soggetto a moderazione dichiarata.</p><p><strong>Passo 3 · Eventualmente in tre.</strong> Una volta provata la coppia, il terzo posto si apre soltanto con tre assensi separati, compreso quello di chi arriva. Un rifiuto o una mancata risposta lascia il tavolo invariato. Si comunica solo l’esito. I contributi precedenti tornano privati e l’autore può ricondividerli. I tre posti includono chi avvia il gruppo.</p><p><strong>Passo 4 · Fermarsi o uscire.</strong> Si conservano i propri contributi. Nessuna espulsione a maggioranza, nessuna penalità e nessuna spiegazione obbligatoria. Se due vogliono trasformare il lavoro di un terzo che rifiuta, possono ripartire da materiale proprio. Il moderatore può intervenire per tutela e deve motivare la decisione attraverso un canale riservato.</p><p><strong>Nella demo.</strong> Un tavolo può partire da un titolo o rimanere senza un tema. La sola lettura è sufficiente. Le decisioni degli altri sono simulate. Ogni ampliamento richiede il consenso di tutti e fa scadere la visibilità dei contributi. Il limite è di tre posti.</p><p><strong>Per gruppi reali.</strong> Il server deve verificare in un’unica operazione il limite, la composizione e l’assenso individuale. Nessuno può confermare per gli altri. Verificare due richieste simultanee per il terzo posto, uscita durante un invito e tentativo di riaprire un contenuto con un vecchio collegamento. Se cambia la composizione, scadono gli assensi precedenti. Il presidio di tutela resta esterno al tavolo e dichiarato.</p><h2>4. Anonimato, firme e responsabilità</h2><p><strong>P6 · Libertà di rifiutare, P7 · Tutela, P8 · Vita privata.</strong> Un nome persistente aiuta a ritrovarsi. Un identificatore pubblico permanente collega esperienze che un bambino potrebbe voler tenere separate. Il profilo riunisce le scelte della persona. Una firma può portare al profilo, restare nella raccolta o mancare. Gli pseudonimi dei tavoli restano separati. Letture e conversazioni non compongono un registro pubblico.</p><p><strong>Nella demo.</strong> Ogni elemento ha un pubblico proprio. Soprannome, presentazione, ciascun interesse, raccolta e lavoro partono da “Solo io”. Si possono scegliere singole persone o tutta la comunità simulata. L’anteprima mostra il risultato per ciascun destinatario. Cambiare il contenuto riporta la voce a “Solo io”. Mostrare una raccolta non apre gli appunti o i lavori collegati. Il file di un lavoro richiede una scelta separata e resta escluso quando si cambia pubblico. La vista da un’opera mostra soltanto le raccolte del profilo autorizzate per la persona selezionata. Il tavolo assegna uno pseudonimo locale da un elenco a rotazione. La firma si può nascondere. Una frase, il tempo di risposta o l’assenza di un contributo possono comunque rivelare chi ha scritto o rifiutato. La demo non raccoglie identità di bambini o tutori.</p><p><strong>Nel servizio reale.</strong> I compagni vedrebbero alias e contributi autorizzati. Il moderatore vedrebbe il foglio e le segnalazioni di competenza, senza accesso ordinario agli appunti privati. Il contatto del tutore resterebbe separato. Solo personale incaricato della tutela potrebbe ricongiungerlo a un caso secondo criteri espliciti, con motivo, registrazione e revisione. Informare prima il bambino su che cosa è visibile agli adulti.</p><p><strong>Prova.</strong> Verificare che Ira e Max vedano soltanto gli elementi autorizzati per ciascuno, anche dopo un ritiro. Un compagno non deve poter ricavare dal profilo i nomi usati nei tavoli. Un adulto incaricato deve poter gestire una segnalazione senza esporre l’identità di chi segnala al tavolo.</p><h2>5. Dalla reputazione a un indice di inclusività</h2><p><strong>P1 · Appartenenza, P4 · Inclusione, P6 · Dissenso, P12 · Responsabilità.</strong> Premiare chi appare accogliente incentiva la ricerca di approvazione. Può penalizzare proprio chi parla poco, rifiuta una richiesta o pone un limite. La domanda da misurare è se l’attività ha lasciato spazio a chi vi ha preso parte.</p><p><strong>Nella demo.</strong> Alla chiusura del tavolo si può riflettere su tre domande. «Ho potuto partecipare a modo mio?» «Ho potuto dire di no o passare senza pressioni?» «Ho potuto influire su una scelta, se lo volevo?» Si può saltare tutto. La pagina propone spunti locali e scarta le risposte all’uscita. Nessun voto al bambino o al tavolo.</p><p><strong>Ipotesi di misurazione.</strong> In un futuro studio volontario, per ciascuna domanda calcolare 100 × (risposte sì + 0,5 × risposte in parte) / risposte valide. Un no vale zero. Omissioni e preferisco non rispondere restano fuori dal denominatore. Riportare separatamente la partecipazione all’indagine, senza interpretare il silenzio come soddisfazione. Sono pesi da verificare con bambini ed educatori.</p><p><strong>Come leggerlo.</strong> Conservare tre dimensioni. Se serve un indice sintetico interno, prendere il minimo dei tre valori. Con 85 per accessibilità, 55 per libertà di rifiuto e 90 per voce nelle scelte, l’indice è 55. La priorità è rendere il rifiuto più facile. Un buon dato medio non deve coprire la pressione del gruppo. Questo è un esempio inventato, non una scala validata.</p><p><strong>Limiti.</strong> Solo aggregati per tipo di attività e finestra temporale prestabilita, mai per singolo tavolo. Come prima ipotesi, sospendere il calcolo sotto 30 rispondenti distinti per dimensione provenienti da almeno 10 tavoli. Una soglia da sola non garantisce anonimato. Evitare incroci e confronti fra finestre che rivelino un partecipante. Se non è possibile farlo con dati minimi e senza tracciare i bambini, rinunciare all’indice. Nessun uso per suggerire amici, distribuire visibilità o sanzionare.</p><p><strong>Prova.</strong> Un rifiuto non modifica accesso o reputazione. Un tavolo di tre non riceve mai conteggi o risultati. Una richiesta di aiuto segue sempre un canale separato e immediato, anche se il campione statistico è insufficiente.</p><h2>6. Proprietà intellettuale e lavoro comune</h2><p><strong>P5 · Agenzialità, P8 · Riservatezza, P11 · Paternità.</strong> Se mostrare un’invenzione equivalesse a regalarne il controllo, il prezzo della collaborazione sarebbe troppo alto. Separiamo chi ha contribuito, chi vede la firma e quali usi sono autorizzati.</p><p><strong>Nella demo.</strong> Il contributo nasce privato. Si può scegliere fra sola lettura e possibilità di creare varianti nel tavolo corrente, anche con firma nascosta. Il ritiro interrompe la visibilità simulata. Una variante di una bozza o di uno strumento conserva il titolo della fonte. Queste preferenze dimostrano l’interfaccia. Non stipulano un contratto né certificano la titolarità.</p><p><strong>Per il servizio reale.</strong> Registrare per ogni versione origine, contributori, attribuzione scelta, destinatari, usi consentiti, durata e ritiro. Per un’opera comune la regola prudenziale della piattaforma è l’assenso di tutti i contributori per un nuovo uso comune, con le autorizzazioni richieste ai rappresentanti. Un rifiuto lascia disponibili le creazioni indipendenti. Prevedere contestazione e revisione umana. Vietare vendita e addestramento sui lavori dei bambini. La licenza del software non si estende automaticamente ai contenuti.</p><p><strong>Esempio.</strong> Una bambina inventa una parola. Un compagno ne disegna il simbolo. Entrambi possono mostrare la pagina al tavolo. Se uno dei due non autorizza il riuso della pagina, nessuno la esporta come opera comune. Prima di ogni permesso si chiarisce quali usi futuri si possono bloccare e quali copie già autorizzate potrebbero rimanere.</p><p><strong>Verifica necessaria.</strong> Distinguere il riconoscimento etico di ogni apporto dalla protezione giuridica di una specifica opera. Per la fascia 8–12 anni non trattare un clic del bambino come licenza sufficiente. Prima dell’apertura verificare titolarità, rappresentanza, autorizzazioni e regole per le opere realizzate insieme alla luce della legge italiana sul diritto d’autore, in particolare articoli 1, 6, 10, 20, 107–110.</p><h2>7. Officina, intelligenza artificiale e diritto di cambiare il progetto</h2><p><strong>P5 · Agenzialità, P7 · Tutela, P10 · Primato delle relazioni umane, P11 · Creatività.</strong> La libertà di costruire richiede poteri reali sul proprio spazio e limiti quando una modifica ha effetti su altre persone.</p><p><strong>Nella demo.</strong> Si può costruire una raccolta di parole o un estrattore di idee, provare una configurazione, aggiungerla alla piazza, rimuoverla o proporre una funzione ulteriore. Le prove sono locali e non eseguono codice dei partecipanti. Non è attivo alcun assistente artificiale.</p><p><strong>Passo successivo.</strong> Per una nuova funzione proposta dai bambini prevedere prototipo privato, revisione tecnica ed etica con motivazione, possibilità di correggere o ricorrere, prova volontaria e possibilità di tornare indietro. Una proposta disegnata ha lo stesso diritto di esame di una già programmata. Se in futuro un assistente aiuta a costruire, dichiara il suo ruolo e spiega i passaggi. Escludere amicizia simulata, inferenze emotive e stime cognitive.</p><p><strong>Prova.</strong> Un bambino propone di aggiungere un colore a ogni parola. Un altro può scegliere un simbolo o continuare con il testo. Nessuno perde il dizionario per aver rifiutato la modifica.</p><h2>8. Condizioni per aprire la comunità</h2><p><strong>P7 · Tutela, P8 · Riservatezza, P9 · Attenzione, P12 · Responsabilità.</strong> Le tutele hanno un costo. Se le risorse non coprono il presidio umano, si riducono le sessioni disponibili. Il numero di utenti non giustifica un presidio insufficiente.</p><p><strong>Prima di coinvolgere minori.</strong> Separare i dati dei partecipanti dai contatti dei tutori e limitare le autorizzazioni per ruolo. Valutare impatto, età e autorizzazioni, spiegare il funzionamento ai bambini e ottenere il loro assenso. Attivare moderazione formata, blocco, segnalazione riservata, tempi di risposta, gestione dei casi urgenti e revisione indipendente per reclami contro un moderatore. Verificare con simulazioni che la procedura funzioni, anche fuori orario. Gli orientamenti europei sulla tutela dei minori online sono un riferimento, non una certificazione.</p><p><strong>Finanziamento e governo.</strong> Valutare quote sostenibili, borse e convenzioni con enti educativi. Escludere pubblicità e incentivi legati al tempo trascorso. Adottare attività finite e pause senza perdita di accesso. Istituire un consiglio a rotazione anche con bambini, un organo di garanzia indipendente e un registro delle decisioni con motivazioni prive di dati identificativi.</p><p><strong>Criterio per continuare.</strong> Verificare se si sono create occasioni di amicizia, se il dissenso era davvero possibile e se una proposta dei bambini ha cambiato qualcosa. Raccogliere anche le ragioni di chi ha smesso, solo su base volontaria. Se la risposta è negativa, correggere l’ambiente prima di estenderlo.</p>";
+const scelte="<p>I riferimenti P1–P12 rimandano alla Carta etica. Una scelta può essere sostituita se troviamo un modo migliore per rispettare gli stessi principi. Per esempio, il diritto a dissentire è un principio. Il limite di tre posti è una decisione prudenziale da verificare.</p><p>La demo locale è pensata per progettare un ambiente dedicato ai 13–15 anni. Usa personaggi inventati e conserva le prove nella memoria della pagina. La proposta europea EU KIDS Act orienta la progettazione. Nella simulazione a 13 e 14 anni sono il tutore e i suoi controlli a delimitare i contatti e il tempo. A 15 anni si prova la gestione autonoma. In entrambi i casi il profilo resta privato per impostazione iniziale. Le scelte relative a persone reali richiedono un ambiente separato, responsabilità assegnate e verifiche prima di invitare minori.</p><h2>1. Come presentarsi senza creare un’élite</h2><p><strong>P1 · Appartenenza, P2 · Pari dignità, P3 · Libertà di essere bambini.</strong> Se il messaggio promette appartenenza a chi dimostra una qualità, trasforma il bisogno di amicizia in una prova da superare. Anche un complimento può far temere di perdere il proprio posto quando si sbaglia. La pagina iniziale dà accesso diretto alle opere.</p><p><strong>Pagina iniziale.</strong> La cerchia e la libreria comune sono visibili insieme. I profili di esempio raccolgono gli interessi e le opere scelte da ciascuno. Si può consultare tutto senza presentarsi, pubblicare o rispondere a una domanda. Le persone decidono come accostare i titoli nelle raccolte.</p><p><strong>Per le famiglie.</strong> La curiosità può nascere da un fumetto, una canzone, un gioco o un interesse condiviso. Ogni partecipante può consultare la libreria senza lasciare un contributo.</p><p><strong>Presentazione istituzionale.</strong> «Costellazioni nasce per rispondere ai bisogni di relazione e approfondimento che possono accompagnare la plusdotazione nell’adolescenza. Le attività accolgono chi condivide un interesse, senza richiedere un punteggio o una certificazione.» Questa spiegazione resta accessibile agli adulti. Il profilo non contiene etichette diagnostiche.</p><p><strong>Come verificarlo.</strong> Verificare che si possa passare da un libro a una raccolta, trovare un film e andare via senza mai compilare un modulo.</p><h2>2. Chi si incontra e che cosa si può fare insieme</h2><p><strong>P2 · Accesso, P3 · Sviluppo, P4 · Inclusione.</strong> Un interesse molto avanzato può convivere con un bisogno di protezione tipico dell’età. Perciò usiamo la fascia d’età per delimitare gli incontri e l’interesse scelto per proporre un’attività. Una competenza elevata non apre una stanza con adulti o ragazzi più grandi.</p><p><strong>Nella demo.</strong> Le opere hanno una scheda con riferimenti esterni selezionati. Le raccolte possono mescolare linguaggi. In Incroci uno stesso titolo appare accanto ai brani delle conversazioni che lo riguardano. Ogni conversazione appartiene a una sola coppia di opera e raccolta. Una nota può limitarsi a indicare un altro titolo. Le risposte degli esempi sono scritte in anticipo. Un file JSON permette di unire elenchi con anteprima e riconoscimento dei doppioni. Solo nome della raccolta, titoli, tipi di opera e autori fanno parte del file. Una volta scaricato, il file è separato dalla demo. Non ci sono voti o classifiche.</p><p><strong>Da realizzare.</strong> Offrire testo, disegno e modalità asincrone, senza webcam obbligatoria. Consentire richieste di accessibilità senza una diagnosi. Alternare interessi scelti e proposte inattese controllabili. In caso di posti limitati, usare turni trasparenti e sostegno economico.</p><p><strong>Prova.</strong> Un ragazzo che vuole solo osservare e uno che ha bisogno di più tempo devono poter tornare alla stessa attività senza perdere il turno o giustificarsi.</p><h2>3. Perché iniziare da soli e fermarsi a tre</h2><p><strong>P5 · Agenzialità, P6 · Libertà relazionale, P7 · Tutela, P8 · Riservatezza.</strong> Collaborare aumenta sia le possibilità creative sia la pressione sociale. Allargare un tavolo cambia chi può vedere un lavoro e il potere reciproco. Perciò ogni passaggio è facoltativo e richiede una nuova decisione.</p><p><strong>Passo 1 · Da soli.</strong> Si sceglie un oggetto comune e si può scrivere una parte privata o passare. Il lavoro individuale è già un’attività completa. Si può entrare anche solo per leggere.</p><p><strong>Passo 2 · In due.</strong> Il sistema propone una collaborazione sul progetto. Serve il sì di entrambi. La coppia lavora su un foglio delimitato, senza messaggistica privata. Anche una coppia può esercitare pressione. Nel servizio reale il foglio deve essere soggetto a moderazione dichiarata.</p><p><strong>Passo 3 · Eventualmente in tre.</strong> Una volta provata la coppia, il terzo posto si apre soltanto con tre assensi separati, compreso quello di chi arriva. Un rifiuto o una mancata risposta lascia il tavolo invariato. Si comunica solo l’esito. I contributi precedenti tornano privati e l’autore può ricondividerli. I tre posti includono chi avvia il gruppo.</p><p><strong>Passo 4 · Fermarsi o uscire.</strong> Si conservano i propri contributi. Nessuna espulsione a maggioranza, nessuna penalità e nessuna spiegazione obbligatoria. Se due vogliono trasformare il lavoro di un terzo che rifiuta, possono ripartire da materiale proprio. Il moderatore può intervenire per tutela e deve motivare la decisione attraverso un canale riservato.</p><p><strong>Nella demo.</strong> Un tavolo può partire da un titolo o rimanere senza un tema. La sola lettura è sufficiente. Le decisioni degli altri sono simulate. Ogni ampliamento richiede il consenso di tutti e fa scadere la visibilità dei contributi. Il limite è di tre posti.</p><p><strong>Per gruppi reali.</strong> Il server deve verificare in un’unica operazione il limite, la composizione e l’assenso individuale. Nessuno può confermare per gli altri. Verificare due richieste simultanee per il terzo posto, uscita durante un invito e tentativo di riaprire un contenuto con un vecchio collegamento. Se cambia la composizione, scadono gli assensi precedenti. Il presidio di tutela resta esterno al tavolo e dichiarato.</p><h2>4. Anonimato, firme e responsabilità</h2><p><strong>P6 · Libertà di rifiutare, P7 · Tutela, P8 · Vita privata.</strong> Un nome persistente aiuta a ritrovarsi. Un identificatore pubblico permanente collega esperienze che un ragazzo potrebbe voler tenere separate. Il profilo riunisce le scelte della persona. Una firma può portare al profilo, restare nella raccolta o mancare. Gli pseudonimi dei tavoli restano separati. Letture e conversazioni non compongono un registro pubblico.</p><p><strong>Nella demo.</strong> Ogni elemento ha un pubblico proprio. Avatar, soprannome, presentazione, ciascun interesse, raccolta e lavoro partono da “Solo io”. Si possono scegliere singole persone o la cerchia già autorizzata. I profili della simulazione sono personaggi di fantasia fra i 13 e i 15 anni. L’avatar si compone con forme e colori, senza foto. Cambiarlo ripristina la visibilità privata. Un nome locale di raccolta resta separato dal ritratto personale. L’anteprima mostra il risultato per ciascun destinatario. Cambiare il contenuto riporta la voce a “Solo io”. Mostrare una raccolta non apre gli appunti o i lavori collegati. Il file di un lavoro richiede una scelta separata e resta escluso quando si cambia pubblico. La vista da un’opera mostra soltanto le raccolte del profilo autorizzate per la persona selezionata. Il tavolo assegna uno pseudonimo locale da un elenco a rotazione. La firma si può nascondere. Una frase, il tempo di risposta o l’assenza di un contributo possono comunque rivelare chi ha scritto o rifiutato. La demo non raccoglie identità di minori o tutori.</p><p><strong>Nel servizio reale.</strong> I compagni vedrebbero alias e contributi autorizzati. Il moderatore vedrebbe il foglio e le segnalazioni di competenza, senza accesso ordinario agli appunti privati. Il contatto del tutore resterebbe separato. Solo personale incaricato della tutela potrebbe ricongiungerlo a un caso secondo criteri espliciti, con motivo, registrazione e revisione. Informare prima il ragazzo su che cosa è visibile agli adulti.</p><p><strong>Prova.</strong> Verificare che Ira e Max vedano soltanto gli elementi autorizzati per ciascuno, anche dopo un ritiro. Un compagno non deve poter ricavare dal profilo i nomi usati nei tavoli. Un adulto incaricato deve poter gestire una segnalazione senza esporre l’identità di chi segnala al tavolo.</p><h2>5. Dalla reputazione a un indice di inclusività</h2><p><strong>P1 · Appartenenza, P4 · Inclusione, P6 · Dissenso, P12 · Responsabilità.</strong> Premiare chi appare accogliente incentiva la ricerca di approvazione. Può penalizzare proprio chi parla poco, rifiuta una richiesta o pone un limite. La domanda da misurare è se l’attività ha lasciato spazio a chi vi ha preso parte.</p><p><strong>Nella demo.</strong> Alla chiusura del tavolo si può riflettere su tre domande. «Ho potuto partecipare a modo mio?» «Ho potuto dire di no o passare senza pressioni?» «Ho potuto influire su una scelta, se lo volevo?» Si può saltare tutto. La pagina propone spunti locali e scarta le risposte all’uscita. Nessun voto al ragazzo o al tavolo.</p><p><strong>Ipotesi di misurazione.</strong> In un futuro studio volontario, per ciascuna domanda calcolare 100 × (risposte sì + 0,5 × risposte in parte) / risposte valide. Un no vale zero. Omissioni e preferisco non rispondere restano fuori dal denominatore. Riportare separatamente la partecipazione all’indagine, senza interpretare il silenzio come soddisfazione. Sono pesi da verificare con ragazzi ed educatori.</p><p><strong>Come leggerlo.</strong> Conservare tre dimensioni. Se serve un indice sintetico interno, prendere il minimo dei tre valori. Con 85 per accessibilità, 55 per libertà di rifiuto e 90 per voce nelle scelte, l’indice è 55. La priorità è rendere il rifiuto più facile. Un buon dato medio non deve coprire la pressione del gruppo. Questo è un esempio inventato, non una scala validata.</p><p><strong>Limiti.</strong> Solo aggregati per tipo di attività e finestra temporale prestabilita, mai per singolo tavolo. Come prima ipotesi, sospendere il calcolo sotto 30 rispondenti distinti per dimensione provenienti da almeno 10 tavoli. Una soglia da sola non garantisce anonimato. Evitare incroci e confronti fra finestre che rivelino un partecipante. Se non è possibile farlo con dati minimi e senza tracciare i ragazzi, rinunciare all’indice. Nessun uso per suggerire amici, distribuire visibilità o sanzionare.</p><p><strong>Prova.</strong> Un rifiuto non modifica accesso o reputazione. Un tavolo di tre non riceve mai conteggi o risultati. Una richiesta di aiuto segue sempre un canale separato e immediato, anche se il campione statistico è insufficiente.</p><h2>6. Proprietà intellettuale e lavoro comune</h2><p><strong>P5 · Agenzialità, P8 · Riservatezza, P11 · Paternità.</strong> Se mostrare un’invenzione equivalesse a regalarne il controllo, il prezzo della collaborazione sarebbe troppo alto. Separiamo chi ha contribuito, chi vede la firma e quali usi sono autorizzati.</p><p><strong>Nella demo.</strong> Il contributo nasce privato. Si può scegliere fra sola lettura e possibilità di creare varianti nel tavolo corrente, anche con firma nascosta. Il ritiro interrompe la visibilità simulata. Una variante di una bozza o di uno strumento conserva il titolo della fonte. Queste preferenze dimostrano l’interfaccia. Non stipulano un contratto né certificano la titolarità.</p><p><strong>Per il servizio reale.</strong> Registrare per ogni versione origine, contributori, attribuzione scelta, destinatari, usi consentiti, durata e ritiro. Per un’opera comune la regola prudenziale della piattaforma è l’assenso di tutti i contributori per un nuovo uso comune, con le autorizzazioni richieste ai rappresentanti. Un rifiuto lascia disponibili le creazioni indipendenti. Prevedere contestazione e revisione umana. Vietare vendita e addestramento sui lavori dei ragazzi. La licenza del software non si estende automaticamente ai contenuti.</p><p><strong>Esempio.</strong> Una ragazza inventa una parola. Un compagno ne disegna il simbolo. Entrambi possono mostrare la pagina al tavolo. Se uno dei due non autorizza il riuso della pagina, nessuno la esporta come opera comune. Prima di ogni permesso si chiarisce quali usi futuri si possono bloccare e quali copie già autorizzate potrebbero rimanere.</p><p><strong>Verifica necessaria.</strong> Distinguere il riconoscimento etico di ogni apporto dalla protezione giuridica di una specifica opera. Per la fascia 13–15 anni non trattare un clic come licenza sufficiente. Prima dell’apertura verificare titolarità, rappresentanza, autorizzazioni e regole per le opere realizzate insieme alla luce della legge italiana sul diritto d’autore, in particolare articoli 1, 6, 10, 20, 107–110.</p><h2>7. Officina, intelligenza artificiale e diritto di cambiare il progetto</h2><p><strong>P5 · Agenzialità, P7 · Tutela, P10 · Primato delle relazioni umane, P11 · Creatività.</strong> La libertà di costruire richiede poteri reali sul proprio spazio e limiti quando una modifica ha effetti su altre persone.</p><p><strong>Nella demo.</strong> Si può costruire una raccolta di parole o un estrattore di idee, provare una configurazione, aggiungerla alla piazza, rimuoverla o proporre una funzione ulteriore. Le prove sono locali e non eseguono codice dei partecipanti. Non è attivo alcun assistente artificiale.</p><p><strong>Passo successivo.</strong> Per una nuova funzione proposta dai ragazzi prevedere prototipo privato, revisione tecnica ed etica con motivazione, possibilità di correggere o ricorrere, prova volontaria e possibilità di tornare indietro. Una proposta disegnata ha lo stesso diritto di esame di una già programmata. Se in futuro un assistente aiuta a costruire, dichiara il suo ruolo e spiega i passaggi. Escludere amicizia simulata, inferenze emotive e stime cognitive.</p><p><strong>Prova.</strong> Un ragazzo propone di aggiungere un colore a ogni parola. Un altro può scegliere un simbolo o continuare con il testo. Nessuno perde il dizionario per aver rifiutato la modifica.</p><h2>8. Condizioni per aprire la comunità</h2><p><strong>P7 · Tutela, P8 · Riservatezza, P9 · Attenzione, P12 · Responsabilità.</strong> Le tutele hanno un costo. Se le risorse non coprono il presidio umano, si riducono le sessioni disponibili. Il numero di utenti non giustifica un presidio insufficiente.</p><p><strong>Prima di coinvolgere minori.</strong> Separare i dati dei partecipanti dai contatti dei tutori e limitare le autorizzazioni per ruolo. Valutare impatto, età e autorizzazioni, spiegare il funzionamento ai ragazzi e ottenere il loro assenso. Attivare moderazione formata, blocco, segnalazione riservata, tempi di risposta, gestione dei casi urgenti e revisione indipendente per reclami contro un moderatore. Verificare con simulazioni che la procedura funzioni, anche fuori orario. Gli orientamenti europei sulla tutela dei minori online sono un riferimento, non una certificazione.</p><p><strong>Finanziamento e governo.</strong> Valutare quote sostenibili, borse e convenzioni con enti educativi. Escludere pubblicità e incentivi legati al tempo trascorso. Adottare attività finite e pause senza perdita di accesso. Istituire un consiglio a rotazione anche con ragazzi, un organo di garanzia indipendente e un registro delle decisioni con motivazioni prive di dati identificativi.</p><p><strong>Criterio per continuare.</strong> Verificare se si sono create occasioni di amicizia, se il dissenso era davvero possibile e se una proposta dei ragazzi ha cambiato qualcosa. Raccogliere anche le ragioni di chi ha smesso, solo su base volontaria. Se la risposta è negativa, correggere l’ambiente prima di estenderlo.</p>";
 // Un solo tavolo dimostrativo. Le scelte dei compagni sono scenari, mai utenti collegati.
 const labs=[
- {id:'fumetto',title:'Fumetti',people:['Ari','Leo']},
+ {id:'fumetto',title:'Fumetti',people:['Ari','Kim']},
  {id:'musica',title:'Musica',people:['Sam','Vale']},
- {id:'skate',title:'Skate',people:['Teo','Ali']},
+ {id:'skate',title:'Skate',people:['Pax','Ali']},
  {id:'1',title:'Parole',people:['Gio','Vale']},
  {id:'0',title:'Spazio',people:['Anna','Ale']},
  {id:'11',title:'Oggetti',people:['Lia','Sam']}
@@ -898,7 +1079,7 @@ function leaveTable(){table=null}
 function steps(g){
  return '<div class="seats" aria-label="Posti al tavolo">'+[0,1,2].map((i)=>'<div class="seat '+(g.members[i]?'taken':'')+'"><b>'+(g.members[i]||'Libero')+'</b><small>'+(i===0?'Tu':g.members[i]?'Esempio':'Facoltativo')+'</small></div>').join('')+'</div>';
 }
-const offline='<p class="hint">Simulazione con persone inventate. Nessun messaggio viene inviato.</p>';
+const offline='<p class="hint">Simulazione fra contatti già approvati, con pseudonimi per il tavolo. Nessun messaggio viene inviato.</p>';
 function tablePage(){
  if(!table){
   page('Tavoli',offline+'<p>Uno spazio per stare in due o tre intorno a un titolo, o senza un argomento preciso.</p><label for="topic">Argomento</label><select id="topic"><option value="">Tavolo libero</option>'+library.map(t=>'<option value="'+t.id+'">'+esc(t.title)+'</option>').join('')+'</select><div class="row">'+btn('openTable','Apri tavolo','primary')+link('riservatezza','Chi vede cosa?')+'</div><details><summary>Altri interessi</summary><div class="row">'+labs.map(l=>btn('lab'+l.id,l.title)).join('')+'</div></details>')
@@ -972,7 +1153,7 @@ function listen(){
  });
 }
 function privacy(){
- page('Chi vede cosa?','<p>La libreria di partenza è uguale per tutti. Le tue aggiunte, le ricerche e i segnalibri non vengono pubblicati. I siti esterni si aprono soltanto dai collegamenti nelle schede.</p><p>Un elenco scaricato contiene il nome della raccolta, i titoli, i tipi di opera e gli autori. Il file rimane sul dispositivo anche dopo il ricaricamento. Chi lo riceve può leggerlo e copiarlo. Il nome della raccolta e i titoli possono rivelare interessi personali.</p><p>Nel profilo ogni elemento ha un pubblico proprio. Soprannome, presentazione, singoli interessi, raccolte e lavori sono privati all’inizio. Puoi simulare la visibilità per alcune persone o per la comunità. La raccolta mostra nome e dati dei titoli. Appunti e collegamenti ai lavori restano privati. Il titolo e il testo di un lavoro hanno un pubblico comune. Il file resta privato finché non scegli di includerlo per quel pubblico. Le modifiche al contenuto riportano quella voce a “Solo io”.</p><p>In una conversazione di esempio puoi scegliere fra appunto privato, pseudonimo della raccolta, nessuna firma e collegamento al profilo. Il ritiro lascia una copia privata. Nessuna attività viene aggiunta automaticamente al profilo. I personaggi sono inventati e nessuno riceve le tue prove.</p><p> Testi e file restano in memoria fino al ricaricamento. Puoi prendere un brano da un lavoro e riscriverlo per un tavolo. La copia resta privata finché non decidi di mostrarla. Rimuovere l’originale non ritira quella copia. Ogni tavolo della prova ti assegna a turno un nome di fantasia. I compagni sono inventati. Chi guarda il tuo schermo può leggere le prove. Ricarica la pagina per cancellarle.</p><h2>Come immaginiamo i tavoli reali</h2><p>Avresti un nome di fantasia stabile durante un progetto. Un altro tavolo avrebbe un altro nome per te. Gli pseudonimi dei tavoli resterebbero separati dal profilo.</p><p>I compagni vedrebbero solo quello che scegli di mostrare. Anche senza firma, qualcuno potrebbe riconoscere una frase o intuire chi ha detto di no.</p><p>Gli adulti incaricati della sicurezza potrebbero vedere il materiale del tavolo. Solo chi gestisce un caso di tutela, quando serve, potrebbe risalire al contatto del tutore. Ogni accesso andrebbe registrato.</p><p>Non mettere indirizzi, recapiti o nomi veri nei contributi.</p>'+link('tavolo','Vai ai tavoli'),'Esplora')
+ page('Chi vede cosa?','<p>La libreria di partenza è uguale per tutti. Le tue aggiunte, le ricerche e i segnalibri non vengono pubblicati. I siti esterni si aprono soltanto dai collegamenti nelle schede.</p><p>Un elenco scaricato contiene il nome della raccolta, i titoli, i tipi di opera e gli autori. Il file rimane sul dispositivo anche dopo il ricaricamento. Chi lo riceve può leggerlo e copiarlo. Il nome della raccolta e i titoli possono rivelare interessi personali.</p><p>La cerchia comprende solo i contatti già approvati nella simulazione. La pagina Profili raccoglie i personaggi che hanno scelto di essere riconoscibili. Puoi silenziare o bloccare un contatto in Sicurezza. Nel profilo ogni elemento ha un pubblico proprio. Avatar disegnato, soprannome, presentazione, singoli interessi, raccolte e lavori sono privati all’inizio. Puoi simulare la visibilità per alcune persone o per la tua cerchia. La foto personale non serve. L’avatar non appare accanto a uno pseudonimo locale. La raccolta mostra nome e dati dei titoli. Appunti e collegamenti ai lavori restano privati. Il titolo e il testo di un lavoro hanno un pubblico comune. Il file resta privato finché non scegli di includerlo per quel pubblico. Le modifiche al contenuto riportano quella voce a “Solo io”.</p><p>In una conversazione di esempio puoi scegliere fra appunto privato, pseudonimo della raccolta, nessuna firma e collegamento al profilo. Il ritiro lascia una copia privata. Nessuna attività viene aggiunta automaticamente al profilo. I personaggi sono inventati e nessuno riceve le tue prove.</p><p> Testi e file restano in memoria fino al ricaricamento. Puoi prendere un brano da un lavoro e riscriverlo per un tavolo. La copia resta privata finché non decidi di mostrarla. Rimuovere l’originale non ritira quella copia. Ogni tavolo della prova ti assegna a turno un nome di fantasia. I compagni sono inventati. Chi guarda il tuo schermo può leggere le prove. Ricarica la pagina per cancellarle.</p><h2>Come immaginiamo i tavoli reali</h2><p>Avresti un nome di fantasia stabile durante un progetto. Un altro tavolo avrebbe un altro nome per te. Gli pseudonimi dei tavoli resterebbero separati dal profilo.</p><p>I compagni vedrebbero solo quello che scegli di mostrare. Anche senza firma, qualcuno potrebbe riconoscere una frase o intuire chi ha detto di no.</p><p>Gli adulti incaricati della sicurezza potrebbero vedere il materiale del tavolo. Solo chi gestisce un caso di tutela, quando serve, potrebbe risalire al contatto del tutore. Ogni accesso andrebbe registrato.</p><p>Non mettere indirizzi, recapiti o nomi veri nei contributi.</p>'+link('tavolo','Vai ai tavoli'),'Esplora')
 }
 
 let about={name:'',bio:'',passion:''}, works=[]
@@ -1047,21 +1228,395 @@ const people=[
  {id:'max',name:'Max',bio:'A casa abbiamo un server di Minecraft. Lo tiene acceso mia sorella.',
   interests:['Minecraft','Calcio','Cucinare'],shelves:['squadra']},
  {id:'dani',name:'Dani',bio:'Ho una playlist che dura esattamente il tempo del viaggio in treno da mia nonna.',
-  interests:['Treni','Musica in cuffia','Fumetti'],shelves:['viaggio','tardi']}
+  interests:['Treni','Musica in cuffia','Fumetti'],shelves:['viaggio','tardi']},
+ {id:'eli',name:'Eli',bio:'Vado al cinema anche da sola. Tengo i biglietti nella custodia del telefono.',
+  interests:['Cinema','Chitarra','Skate'],shelves:['viaggio']},
+ {id:'teo',name:'Teo',bio:'Il sabato se il mare è piatto mi porto un fumetto e resto al molo.',
+  interests:['Surf','Manga','Disegno'],shelves:['acqua']},
+ {id:'simo',name:'Simo',bio:'Sto imparando il basso. Per ora so suonare gli inizi di un sacco di pezzi.',
+  interests:['Basso','Concerti','Minecraft'],shelves:['verde','tardi']}
 ]
 const personFor=id=>people.find(p=>p.id===id)
-const bylines=new Map([['silenzio/0','ira'],['acqua/1','ira'],['squadra/0','max'],['viaggio/0','dani']])
+const bylines=new Map([['silenzio/0','ira'],['acqua/1','ira'],['squadra/0','max'],['viaggio/0','dani'],['viaggio/1','eli'],['acqua/0','teo'],['verde/0','simo']])
 const profileFor=m=>bylines.get(m.group+'/'+m.voice)
+// Avatar vettoriali originali. Le forme e le palette sono definite qui, senza foto o servizi esterni.
+const pigments={
+ skin:[['Porcellana','#ffe1c9','#f4ac94'],['Pesca','#f8bd91','#df805e'],['Miele','#e7a46d','#bd6349'],['Bronzo','#c47a50','#934034'],['Terra','#945437','#652b2a'],['Ebano','#62382f','#401d28']],
+ hair:[['Notte','#222137','#474863'],['Castano','#512b2e','#874d42'],['Rame','#b04430','#ed794a'],['Biondo','#f6bc63','#ffe695'],['Prugna','#642a66','#a6549f'],['Blu','#26399a','#416fee'],['Salvia','#227970','#5bb7a0'],['Argento','#babcd3','#f4f3fc']],
+ eyes:[['Caffè','#674035'],['Nero','#292540'],['Nocciola','#a56625'],['Verde','#39775f'],['Blu','#315996'],['Grigio','#646b85']],
+ cloth:[['Indaco','#5154d6','#312d85'],['Arancio','#ff6939','#c63426'],['Grafite','#373642','#191927'],['Petrolio','#16776e','#064249'],['Lampone','#d9376a','#8e204c'],['Limone','#edcf39','#ac7a25'],['Panna','#faf5e8','#cdc0b1'],['Cielo','#66b0fc','#356cc3']],
+ bg:[['Lilla','#bcb0ff','#9881f4'],['Mandarino','#ff965c','#ff7047'],['Menta','#87dfc6','#4ab795'],['Lime','#d4ef76','#b0d541'],['Rosa','#f8a6c4','#ef709b'],['Azzurro','#9bcaff','#73a3f7'],['Giallo','#ffdd75','#f9b438'],['Viola','#8270e5','#6350c7']]
+}
+const styles={face:['Ovale','Morbido','Angolare'],cut:['Onde lunghe','Ciuffo','Ricci','Caschetto','Raccolti','Corti','Trecce','Shag'],
+ mood:['Sorriso','Serio','Risata','Di lato','Occhi chiusi'],outfit:['Felpa','Maglia a righe','Bomber','T-shirt','Camicia'],
+ glasses:['Senza occhiali','Tondi','Rettangolari','A gatto'],extra:['Nessuno','Cuffie','Cerchi','Berretto','Fermagli','Piercing'],
+ detail:['Nessuno','Lentiggini','Neo','Cerotto'],design:['Raggi','Onda','Scacchi','Tinta unita']}
+const avatarTabs=[
+ ['Viso',[['face','Forma'],['skin','Carnagione'],['eyes','Occhi'],['mood','Espressione'],['detail','Dettagli']]],
+ ['Capelli',[['cut','Taglio'],['hair','Colore']]],
+ ['Vestiti',[['outfit','Stile'],['cloth','Colore']]],
+ ['Accessori',[['glasses','Occhiali'],['extra','Accessori']]],
+ ['Sfondo',[['bg','Colore'],['design','Motivo']]]
+]
+const baseAvatar=()=>({skin:1,hair:0,eyes:1,cloth:0,bg:3,face:0,cut:7,mood:0,outfit:0,glasses:0,extra:1,detail:0,design:0})
+let myAvatar=baseAvatar()
+const looks={
+ ira:{cut:0,skin:2,hair:0,cloth:3,bg:0,glasses:1,mood:3,outfit:1,extra:4,detail:1},
+ dani:{cut:1,skin:1,hair:1,eyes:3,cloth:2,bg:1,face:2,extra:1,design:1,outfit:2,mood:0},
+ max:{cut:2,skin:4,hair:0,eyes:0,cloth:0,bg:3,face:1,mood:2,extra:5,design:2},
+ eli:{cut:3,skin:0,hair:2,eyes:2,bg:5,cloth:4,extra:2,detail:1,outfit:4,design:0},
+ teo:{cut:5,skin:2,hair:7,bg:6,face:2,cloth:3,extra:3,glasses:2,design:1,outfit:3,mood:3},
+ simo:{cut:4,hair:4,bg:2,skin:3,extra:2,outfit:2,cloth:1,mood:4,design:2,detail:2}
+}
+const lookOf=id=>({...baseAvatar(),...looks[id]})
+const avatarLabels=k=>styles[k]||pigments[k].map(c=>c[0])
+const avatarAlt=a=>[styles.cut[a.cut],pigments.hair[a.hair][0],styles.mood[a.mood],styles.outfit[a.outfit],pigments.cloth[a.cloth][0],a.glasses?styles.glasses[a.glasses]:'',a.extra?styles.extra[a.extra]:''].filter(Boolean).join(', ')
+function portrait(a,description=false){
+ const [,skin,shade]=pigments.skin[a.skin],[,hair,shine]=pigments.hair[a.hair],[,cloth,dark]=pigments.cloth[a.cloth],[,bg,accent]=pigments.bg[a.bg]
+ const iris=pigments.eyes[a.eyes][1]
+ const pattern=avatarLayers.pattern[a.design]
+ const backdrop='<path d="M0 0H200V200H0Z" fill="'+bg+'"/>'+pattern+(a.design===3?'':avatarLayers.stars)
+ const body=backdrop+avatarLayers.back[a.cut]+avatarLayers.neck+avatarLayers.outfit[a.outfit]
+ const face=avatarLayers.ears+avatarLayers.jaw[a.face]+avatarLayers.blush+
+  avatarLayers.eyes[a.mood===4?2:a.mood===3?1:0]+avatarLayers.brows[a.mood===1?1:0]+avatarLayers.nose+
+  avatarLayers.detail[a.detail]+avatarLayers.mouth[a.mood]+avatarLayers.front[a.cut]+
+  (a.extra===3?'':avatarLayers.extra[a.extra])+avatarLayers.glasses[a.glasses]+(a.extra===3?avatarLayers.extra[3]:'')
+ const ink={skin,shade,hair,shine,cloth,dark,bg,accent,iris}
+ const pose='<g transform="rotate('+([-4,3,-2,3,-3,4,-3,3][a.cut])+' 100 140)">'+face+'</g>'
+ return '<svg class="portrait" viewBox="0 0 200 200" stroke-linejoin="round" stroke-linecap="round" '+(description?'role="img" aria-label="'+esc(avatarAlt(a))+'"':'aria-hidden="true"')+'>'+(body+pose).replace(/@([a-z]+)/g,(_,k)=>ink[k])+'</svg>'
+}
+
+// Livelli del disegno. I colori preceduti da @ sono risolti con la palette attiva.
+const avatarLayers={
+ pattern:[
+  '<g transform="rotate(7 100 108)"><path d="M100 108L66 -67H113Z" fill="@accent"/></g><g transform="rotate(39.72727272727273 100 108)"><path d="M100 108L66 -67H113Z" fill="@accent"/></g><g transform="rotate(72.45454545454545 100 108)"><path d="M100 108L66 -67H113Z" fill="@accent"/></g><g transform="rotate(105.18181818181819 100 108)"><path d="M100 108L66 -67H113Z" fill="@accent"/></g><g transform="rotate(137.9090909090909 100 108)"><path d="M100 108L66 -67H113Z" fill="@accent"/></g><g transform="rotate(170.63636363636363 100 108)"><path d="M100 108L66 -67H113Z" fill="@accent"/></g><g transform="rotate(203.36363636363637 100 108)"><path d="M100 108L66 -67H113Z" fill="@accent"/></g><g transform="rotate(236.0909090909091 100 108)"><path d="M100 108L66 -67H113Z" fill="@accent"/></g><g transform="rotate(268.8181818181818 100 108)"><path d="M100 108L66 -67H113Z" fill="@accent"/></g><g transform="rotate(301.54545454545456 100 108)"><path d="M100 108L66 -67H113Z" fill="@accent"/></g><g transform="rotate(334.27272727272725 100 108)"><path d="M100 108L66 -67H113Z" fill="@accent"/></g>',
+  '<path d="M-3 100Q50 145 121 63Q170 12 203 44V207H-3Z" fill="@accent"/><g opacity="0.55"><path d="M-2 86Q48 130 116 52Q168 0 204 29" fill="none" stroke="#fff9ee" stroke-width="3"/></g>',
+  '<g transform="rotate(-12 100 100)"><path fill="@accent" d="M-50 -50h25v25h-25ZM0 -50h25v25h-25ZM50 -50h25v25h-25ZM100 -50h25v25h-25ZM150 -50h25v25h-25ZM200 -50h25v25h-25ZM-25 -25h25v25h-25ZM25 -25h25v25h-25ZM75 -25h25v25h-25ZM125 -25h25v25h-25ZM175 -25h25v25h-25ZM225 -25h25v25h-25ZM-50 0h25v25h-25ZM0 0h25v25h-25ZM50 0h25v25h-25ZM100 0h25v25h-25ZM150 0h25v25h-25ZM200 0h25v25h-25ZM-25 25h25v25h-25ZM25 25h25v25h-25ZM75 25h25v25h-25ZM125 25h25v25h-25ZM175 25h25v25h-25ZM225 25h25v25h-25ZM-50 50h25v25h-25ZM0 50h25v25h-25ZM50 50h25v25h-25ZM100 50h25v25h-25ZM150 50h25v25h-25ZM200 50h25v25h-25ZM-25 75h25v25h-25ZM25 75h25v25h-25ZM75 75h25v25h-25ZM125 75h25v25h-25ZM175 75h25v25h-25ZM225 75h25v25h-25ZM-50 100h25v25h-25ZM0 100h25v25h-25ZM50 100h25v25h-25ZM100 100h25v25h-25ZM150 100h25v25h-25ZM200 100h25v25h-25ZM-25 125h25v25h-25ZM25 125h25v25h-25ZM75 125h25v25h-25ZM125 125h25v25h-25ZM175 125h25v25h-25ZM225 125h25v25h-25ZM-50 150h25v25h-25ZM0 150h25v25h-25ZM50 150h25v25h-25ZM100 150h25v25h-25ZM150 150h25v25h-25ZM200 150h25v25h-25ZM-25 175h25v25h-25ZM25 175h25v25h-25ZM75 175h25v25h-25ZM125 175h25v25h-25ZM175 175h25v25h-25ZM225 175h25v25h-25ZM-50 200h25v25h-25ZM0 200h25v25h-25ZM50 200h25v25h-25ZM100 200h25v25h-25ZM150 200h25v25h-25ZM200 200h25v25h-25ZM-25 225h25v25h-25ZM25 225h25v25h-25ZM75 225h25v25h-25ZM125 225h25v25h-25ZM175 225h25v25h-25ZM225 225h25v25h-25Z"/></g>',
+  ''
+ ],
+ stars:'<g transform="translate(22 79) scale(0.78)"><path d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12" fill="#fff9ee"/></g><g transform="translate(172 36) scale(1.05)"><path d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12" fill="#fff9ee"/></g><g transform="translate(186 47) scale(0.42)"><path d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12" fill="#fff9ee"/></g>',
+ back:[
+  '<path d="M48 53Q52 14 102 14Q159 12 159 69C159 110 183 97 168 131Q165 144 183 156Q166 190 96 184Q37 194 19 153Q44 145 31 123Q26 112 40 95Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M54 66C55 107 24 99 45 127Q53 142 36 154M55 115Q69 136 52 151" fill="none" stroke="@shine" stroke-width="3"/><g transform="translate(200 0) scale(-1 1)"><path d="M54 66C55 107 24 99 45 127Q53 142 36 154M55 115Q69 136 52 151" fill="none" stroke="@shine" stroke-width="3"/></g>',
+  '<path d="M48 52Q68 9 127 26L149 49L145 115L127 129H69L54 114Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/>',
+  '<path d="M51 100Q36 89 43 77C25 70 33 49 45 47C36 32 55 18 67 23C70 9 87 8 95 14C103 2 123 9 125 20C142 13 154 23 153 35C171 32 180 56 164 65Q175 85 149 102L134 119H66Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M44 58Q41 51 51 49M53 35Q58 27 67 32M79 23Q84 16 93 23M103 19Q112 11 118 23M132 28Q142 24 145 33M155 45Q165 44 164 53" fill="none" stroke="@shine" stroke-width="3.3"/>',
+  '<path d="M42 70Q42 11 101 12Q156 10 157 74L165 134Q152 150 100 143Q52 150 33 132Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M48 82L42 125M52 96L49 116" fill="none" stroke="@shine" stroke-width="2.4"/><g transform="translate(200 0) scale(-1 1)"><path d="M48 82L42 125M52 96L49 116" fill="none" stroke="@shine" stroke-width="2.4"/></g>',
+  '<g transform="translate(186 47) scale(0.42)"><path d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12" fill="#fff9ee"/></g><path d="M53 69Q51 23 102 21Q149 22 147 74L141 110H58Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M83 125L82 148L60 160L87 194H116L141 158L117 147L116 124Z" fill="@skin" stroke="#201c2b" stroke-width="2.6"/>',
+  '<path d="M84 23Q90 12 103 11M117 12Q128 17 127 29" fill="none" stroke="@shine" stroke-width="3"/>',
+  '<path d="M50 86Q40 16 100 15Q158 17 150 91L138 111H61Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/>',
+  '<path d="M46 58Q48 18 108 17Q162 22 151 93Q148 121 165 130L149 128L155 143Q135 151 119 141L76 143L47 141L53 125L34 130Q56 107 46 58Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/>'
+ ],
+ neck:'<path d="M83 125L82 148L60 160L87 194H116L141 158L117 147L116 124Z" fill="@skin" stroke="#201c2b" stroke-width="2.6"/><path d="M84 133L115 130L116 145Q101 155 83 152Z" fill="@shade"/>',
+ outfit:[
+  '<path d="M6 209Q12 176 50 167Q21 129 81 140L83 149L101 166L117 149L118 140Q177 134 153 166Q188 178 195 209Z" fill="@cloth" stroke="#201c2b" stroke-width="3"/><path d="M41 151Q70 148 100 174Q126 151 161 149Q151 166 100 181Z" fill="@dark"/><path d="M48 166L78 170M59 155Q81 161 100 176Q126 158 142 155M149 165L132 169M40 190L57 198" fill="none" stroke="#201c2b" stroke-width="2.4"/><ellipse cx="81" cy="176" rx="3.8" ry="3.8" fill="#201c2b"/><path d="M81 176L80 206" fill="none" stroke="#fff9ee" stroke-width="2.8"/><g transform="translate(200 0) scale(-1 1)"><ellipse cx="81" cy="176" rx="3.8" ry="3.8" fill="#201c2b"/><path d="M81 176L80 206" fill="none" stroke="#fff9ee" stroke-width="2.8"/></g>',
+  '<path d="M9 210Q15 175 43 163L77 149Q100 178 123 149L160 164Q185 174 193 210Z" fill="@cloth" stroke="#201c2b" stroke-width="3"/><path d="M37 170Q100 182 163 170v6Q100 188 37 176Z" fill="#fff9ee"/><path d="M21 184Q100 196 179 184v6Q100 202 21 190Z" fill="#fff9ee"/><path d="M17 198Q100 210 183 198v6Q100 216 17 204Z" fill="#fff9ee"/><path d="M77 149Q99 176 123 149L131 152Q103 192 68 152Z" fill="@dark" stroke="#201c2b" stroke-width="2"/><path d="M42 185L48 206" fill="none" stroke="#201c2b" stroke-width="2"/><g transform="translate(200 0) scale(-1 1)"><path d="M42 185L48 206" fill="none" stroke="#201c2b" stroke-width="2"/></g>',
+  '<path d="M9 210Q15 175 43 163L77 149Q100 178 123 149L160 164Q185 174 193 210Z" fill="@cloth" stroke="#201c2b" stroke-width="3"/><path d="M77 149Q99 176 123 149L131 152Q103 192 68 152Z" fill="@dark" stroke="#201c2b" stroke-width="2"/><path d="M79 154Q99 170 121 155L111 209H90Z" fill="#fff9ee" stroke="#201c2b" stroke-width="2.3"/><path d="M79 143Q67 148 63 158L83 179L89 210H96L92 174Z" fill="@dark" stroke="#201c2b" stroke-width="2.5"/><path d="M72 152L84 170M32 182L42 197" fill="none" stroke="#fff9ee" stroke-width="2.3"/><path d="M48 189L70 189" fill="none" stroke="#201c2b" stroke-width="3"/><g transform="translate(200 0) scale(-1 1)"><path d="M79 143Q67 148 63 158L83 179L89 210H96L92 174Z" fill="@dark" stroke="#201c2b" stroke-width="2.5"/><path d="M72 152L84 170M32 182L42 197" fill="none" stroke="#fff9ee" stroke-width="2.3"/><path d="M48 189L70 189" fill="none" stroke="#201c2b" stroke-width="3"/></g><path d="M42 185L48 206" fill="none" stroke="#201c2b" stroke-width="2"/><g transform="translate(200 0) scale(-1 1)"><path d="M42 185L48 206" fill="none" stroke="#201c2b" stroke-width="2"/></g>',
+  '<path d="M9 210Q15 175 43 163L77 149Q100 178 123 149L160 164Q185 174 193 210Z" fill="@cloth" stroke="#201c2b" stroke-width="3"/><path d="M77 149Q99 176 123 149L131 152Q103 192 68 152Z" fill="@dark" stroke="#201c2b" stroke-width="2"/><g transform="translate(102 191) rotate(-12)"><path d="M-25 4L-8 -3L-9 -10L1 -5L22 -8L9 1L11 7L-4 4L-22 9Z" fill="#fff9ee" stroke="#201c2b" stroke-width="1.7"/></g><path d="M42 185L48 206" fill="none" stroke="#201c2b" stroke-width="2"/><g transform="translate(200 0) scale(-1 1)"><path d="M42 185L48 206" fill="none" stroke="#201c2b" stroke-width="2"/></g>',
+  '<path d="M9 210Q15 175 43 163L77 149Q100 178 123 149L160 164Q185 174 193 210Z" fill="@cloth" stroke="#201c2b" stroke-width="3"/><path d="M77 149Q99 176 123 149L131 152Q103 192 68 152Z" fill="@dark" stroke="#201c2b" stroke-width="2"/><path d="M79 154Q99 170 121 155L111 209H90Z" fill="#fff9ee" stroke="#201c2b" stroke-width="2.3"/><path d="M79 141L61 152L55 179L82 167L92 180Z" fill="@cloth" stroke="#201c2b" stroke-width="2.6"/><path d="M43 166V201M49 166V201M27 180H81M25 186H83M73 174V201" fill="none" stroke="@dark" stroke-width="2"/><g transform="translate(200 0) scale(-1 1)"><path d="M79 141L61 152L55 179L82 167L92 180Z" fill="@cloth" stroke="#201c2b" stroke-width="2.6"/><path d="M43 166V201M49 166V201M27 180H81M25 186H83M73 174V201" fill="none" stroke="@dark" stroke-width="2"/></g><path d="M42 185L48 206" fill="none" stroke="#201c2b" stroke-width="2"/><g transform="translate(200 0) scale(-1 1)"><path d="M42 185L48 206" fill="none" stroke="#201c2b" stroke-width="2"/></g>'
+ ],
+ ears:'<path d="M62 88C44 74 40 95 50 105Q54 111 62 108Z" fill="@skin" stroke="#201c2b" stroke-width="2.6"/><path d="M52 91L56 97L53 100" fill="none" stroke="@shade" stroke-width="1.8"/><g transform="translate(200 0) scale(-1 1)"><path d="M62 88C44 74 40 95 50 105Q54 111 62 108Z" fill="@skin" stroke="#201c2b" stroke-width="2.6"/><path d="M52 91L56 97L53 100" fill="none" stroke="@shade" stroke-width="1.8"/></g>',
+ jaw:[
+  '<path d="M55 99L55 71Q53 30 100 29Q147 29 145 71L145 99C145 118 127 140 107 146Q100 149 93 146C73 139 55 118 55 99Z" fill="@skin" stroke="#201c2b" stroke-width="2.9"/>',
+  '<path d="M55 99L55 71Q53 30 100 29Q147 29 145 71L145 99Q146 137 108 146Q100 148 92 146Q55 137 55 99Z" fill="@skin" stroke="#201c2b" stroke-width="2.9"/>',
+  '<path d="M55 99L55 71Q53 30 100 29Q147 29 145 71L145 99L141 120L115 142Q100 151 85 142L59 120L55 99Z" fill="@skin" stroke="#201c2b" stroke-width="2.9"/>'
+ ],
+ blush:'<path d="M56 77L64 80L64 102Q68 132 98 146C78 142 57 119 56 99Z" fill="@shade"/><g opacity="0.42"><path d="M63 85L68 62L134 56L142 84L139 63L129 43L87 39L63 57Z" fill="@shade"/></g><g opacity="0.27"><ellipse cx="73" cy="107" rx="9" ry="4.5" fill="#e45651"/></g><g transform="translate(200 0) scale(-1 1)"><g opacity="0.27"><ellipse cx="73" cy="107" rx="9" ry="4.5" fill="#e45651"/></g></g>',
+ eyes:[
+  '<path d="M67 93Q77 85 88 94Q80 103 70 98Z" fill="#fff9ee"/><ellipse cx="78" cy="94" rx="5.25" ry="5.8" fill="@iris" stroke="#201c2b" stroke-width="1.4"/><ellipse cx="78" cy="94" rx="2.75" ry="4.2" fill="#201c2b"/><ellipse cx="79.4" cy="92.4" rx="1.5" ry="1.5" fill="#fff9ee"/><path d="M64 89L69 91Q78 84 89 94Q77 89 68 95Z" fill="#201c2b"/><path d="M72 99Q78 101 82 100" fill="none" stroke="#201c2b" stroke-width="1.1"/><g transform="translate(200 0) scale(-1 1)"><path d="M67 93Q77 85 88 94Q80 103 70 98Z" fill="#fff9ee"/><ellipse cx="78" cy="94" rx="5.25" ry="5.8" fill="@iris" stroke="#201c2b" stroke-width="1.4"/><ellipse cx="78" cy="94" rx="2.75" ry="4.2" fill="#201c2b"/><ellipse cx="79.4" cy="92.4" rx="1.5" ry="1.5" fill="#fff9ee"/><path d="M64 89L69 91Q78 84 89 94Q77 89 68 95Z" fill="#201c2b"/><path d="M72 99Q78 101 82 100" fill="none" stroke="#201c2b" stroke-width="1.1"/></g>',
+  '<path d="M67 93Q77 85 88 94Q80 103 70 98Z" fill="#fff9ee"/><ellipse cx="80.8" cy="94" rx="5.25" ry="5.8" fill="@iris" stroke="#201c2b" stroke-width="1.4"/><ellipse cx="80.8" cy="94" rx="2.75" ry="4.2" fill="#201c2b"/><ellipse cx="82.2" cy="92.4" rx="1.5" ry="1.5" fill="#fff9ee"/><path d="M64 89L69 91Q78 84 89 94Q77 89 68 95Z" fill="#201c2b"/><path d="M72 99Q78 101 82 100" fill="none" stroke="#201c2b" stroke-width="1.1"/><g transform="translate(200 0) scale(-1 1)"><path d="M67 93Q77 85 88 94Q80 103 70 98Z" fill="#fff9ee"/><ellipse cx="75.2" cy="94" rx="5.25" ry="5.8" fill="@iris" stroke="#201c2b" stroke-width="1.4"/><ellipse cx="75.2" cy="94" rx="2.75" ry="4.2" fill="#201c2b"/><ellipse cx="76.60000000000001" cy="92.4" rx="1.5" ry="1.5" fill="#fff9ee"/><path d="M64 89L69 91Q78 84 89 94Q77 89 68 95Z" fill="#201c2b"/><path d="M72 99Q78 101 82 100" fill="none" stroke="#201c2b" stroke-width="1.1"/></g>',
+  '<path d="M68 97Q77 90 87 97" fill="none" stroke="#201c2b" stroke-width="3"/><g transform="translate(200 0) scale(-1 1)"><path d="M68 97Q77 90 87 97" fill="none" stroke="#201c2b" stroke-width="3"/></g>'
+ ],
+ brows:[
+  '<path d="M64 80L73 75L89 77L89 80L73 79Z" fill="#201c2b"/><g transform="translate(200 0) scale(-1 1)"><path d="M64 80L73 75L89 77L89 80L73 79Z" fill="#201c2b"/></g>',
+  '<path d="M66 80L73 77L89 81L90 84L73 81Z" fill="#201c2b"/><g transform="translate(200 0) scale(-1 1)"><path d="M66 80L73 77L89 81L90 84L73 81Z" fill="#201c2b"/></g>'
+ ],
+ nose:'<path d="M99 98L94 111L103 113L98 109Z" fill="@shade"/><path d="M95 110L99 112" fill="none" stroke="#201c2b" stroke-width="1.5"/>',
+ detail:[
+  '',
+  '<ellipse cx="71" cy="106" rx="1.3" ry="1.3" fill="#894535"/><ellipse cx="80" cy="104" rx="1" ry="1" fill="#894535"/><ellipse cx="76" cy="109" rx="1" ry="1" fill="#894535"/><ellipse cx="87" cy="106" rx="1.2" ry="1.2" fill="#894535"/><g transform="translate(200 0) scale(-1 1)"><ellipse cx="71" cy="106" rx="1.3" ry="1.3" fill="#894535"/><ellipse cx="80" cy="104" rx="1" ry="1" fill="#894535"/><ellipse cx="76" cy="109" rx="1" ry="1" fill="#894535"/><ellipse cx="87" cy="106" rx="1.2" ry="1.2" fill="#894535"/></g>',
+  '<ellipse cx="126" cy="107" rx="1.55" ry="1.55" fill="#201c2b"/>',
+  '<path d="M121 113L135 105L139 112L125 120Z" fill="#f3d9b2" stroke="#201c2b" stroke-width="1.4"/><path d="M129 111L132 115" stroke="#c18662" stroke-width="2"/>'
+ ],
+ mouth:[
+  '<path d="M89 122Q99 130 111 122" fill="none" stroke="#201c2b" stroke-width="2.65"/><path d="M97 132L103 132" fill="none" stroke="@shade" stroke-width="2"/>',
+  '<path d="M92 124Q101 122 109 124" fill="none" stroke="#201c2b" stroke-width="2.65"/><path d="M97 132L103 132" fill="none" stroke="@shade" stroke-width="2"/>',
+  '<path d="M86 120Q100 124 114 120Q100 143 86 120Z" fill="#fff9ee" stroke="#201c2b" stroke-width="2.2"/><path d="M92 126L108 126Q99 136 92 126" fill="#201c2b"/><path d="M97 132L103 132" fill="none" stroke="@shade" stroke-width="2"/>',
+  '<path d="M90 123Q102 128 112 119" fill="none" stroke="#201c2b" stroke-width="2.65"/><path d="M97 132L103 132" fill="none" stroke="@shade" stroke-width="2"/>',
+  '<path d="M90 122Q100 132 110 122" fill="none" stroke="#201c2b" stroke-width="2.65"/><path d="M97 132L103 132" fill="none" stroke="@shade" stroke-width="2"/>'
+ ],
+ front:[
+  '<path d="M49 96L46 63Q46 20 93 17Q153 11 154 68L150 98L142 93Q138 62 117 45Q104 66 64 77Q60 89 65 116Q49 103 54 83Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M57 55Q65 33 89 30M94 30L101 29M66 60Q82 57 95 44M129 31Q139 36 143 50" fill="none" stroke="@shine" stroke-width="3.7"/>',
+  '<path d="M52 95L45 74L49 61L35 64L43 52L33 47Q55 39 61 24L61 17L77 20L69 8L96 16Q112 7 131 15L124 20Q148 17 163 39L153 37L162 56L148 52L149 78L141 90L134 59L124 50Q118 68 98 70L103 56Q91 74 64 71L58 92Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M56 47L72 39L64 48M84 36L104 29M115 30L132 37M99 49L86 56" fill="none" stroke="@shine" stroke-width="3.7"/>',
+  '<path d="M54 86L46 66L61 40Q91 13 130 31L149 51L145 87L137 72Q125 76 121 61Q107 78 96 63Q79 80 74 64Q61 75 60 86Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M62 53Q68 41 80 50M86 46Q96 33 106 44M120 43Q137 39 139 57M94 57Q104 51 110 57" fill="none" stroke="@shine" stroke-width="3.7"/>',
+  '<path d="M48 76Q42 20 97 14Q156 11 153 76L152 127L136 139L139 69L120 68L115 53L113 69L88 69L85 59L82 70L63 71L65 135L45 130Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M57 52L54 71M68 44L65 55M78 40L76 53M127 40L131 52M143 55L145 92" fill="none" stroke="@shine" stroke-width="3.7"/>',
+  '<path d="M99 98L94 111L103 113L98 109Z" fill="@shade"/><path d="M95 110L99 112" fill="none" stroke="#201c2b" stroke-width="1.5"/>',
+  '<g transform="translate(200 0) scale(-1 1)"><ellipse cx="51" cy="114" rx="5.5" ry="9" fill="none" stroke="#201c2b" stroke-width="4.6"/><ellipse cx="51" cy="114" rx="5.5" ry="9" fill="none" stroke="#ffc954" stroke-width="2.6"/></g>',
+  '<path d="M49 83Q42 26 86 18L101 20Q154 12 151 82L139 87L132 67Q107 61 100 40Q94 59 65 69L61 93Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M59 54Q68 31 89 27M66 60Q85 51 91 33M112 29Q136 40 140 58M109 39Q117 54 127 57" fill="none" stroke="@shine" stroke-width="3.7"/><g transform="translate(52 82)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(49.123446768374784 95)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(46.95117409115262 108)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(46.01503008037567 121)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(46.544215439045914 134)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(48.409167135376265 147)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(51.1532799516408 160)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><ellipse cx="51" cy="178" rx="4" ry="4" fill="@cloth" stroke="#201c2b" stroke-width="1.6"/><g transform="translate(200 0) scale(-1 1)"><g transform="translate(52 82)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(49.123446768374784 95)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(46.95117409115262 108)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(46.01503008037567 121)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(46.544215439045914 134)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(48.409167135376265 147)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><g transform="translate(51.1532799516408 160)"><path d="M0 -6Q-15 5 1 15Q14 2 0 -6Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M-3 2L0 6" fill="none" stroke="@shine" stroke-width="2"/></g><ellipse cx="51" cy="178" rx="4" ry="4" fill="@cloth" stroke="#201c2b" stroke-width="1.6"/></g>',
+  '<path d="M55 95L40 74L33 83L39 49L28 56L54 28L48 22L83 22L72 10L107 18L130 8L126 19Q155 27 162 47L152 44L169 75L155 69L158 98L144 82L138 96L133 62L119 72L123 55L102 78L102 58L84 69L90 49Q77 73 66 75L65 103L57 82Z" fill="@hair" stroke="#201c2b" stroke-width="2.9"/><path d="M53 55L67 41M79 33L94 30M105 34L121 26M139 44L147 60M77 51L71 60" fill="none" stroke="@shine" stroke-width="3.7"/>'
+ ],
+ extra:[
+  '',
+  '<path d="M41 94Q29 15 100 13Q173 14 159 93" fill="none" stroke="#201c2b" stroke-width="10"/><path d="M41 94Q29 15 100 13Q173 14 159 93" fill="none" stroke="@shine" stroke-width="4"/><g transform="rotate(-9 48 94)"><path d="M45 74Q30 74 32 95Q30 116 49 116Z" fill="@dark" stroke="#201c2b" stroke-width="2.7"/><path d="M51 72Q40 71 41 81V110Q42 121 54 117L57 113V78Z" fill="@cloth" stroke="#201c2b" stroke-width="3"/><path d="M48 79L48 97" fill="none" stroke="#fff9ee" stroke-width="2"/></g><g transform="translate(200 0) scale(-1 1)"><g transform="rotate(-9 48 94)"><path d="M45 74Q30 74 32 95Q30 116 49 116Z" fill="@dark" stroke="#201c2b" stroke-width="2.7"/><path d="M51 72Q40 71 41 81V110Q42 121 54 117L57 113V78Z" fill="@cloth" stroke="#201c2b" stroke-width="3"/><path d="M48 79L48 97" fill="none" stroke="#fff9ee" stroke-width="2"/></g></g>',
+  '<ellipse cx="51" cy="114" rx="5.5" ry="9" fill="none" stroke="#201c2b" stroke-width="4.6"/><ellipse cx="51" cy="114" rx="5.5" ry="9" fill="none" stroke="#ffc954" stroke-width="2.6"/><g transform="translate(200 0) scale(-1 1)"><ellipse cx="51" cy="114" rx="5.5" ry="9" fill="none" stroke="#201c2b" stroke-width="4.6"/><ellipse cx="51" cy="114" rx="5.5" ry="9" fill="none" stroke="#ffc954" stroke-width="2.6"/></g>',
+  '<path d="M44 60Q38 10 94 6Q146 1 155 48L149 57Z" fill="@cloth" stroke="#201c2b" stroke-width="3"/><path d="M72 26L64 44M98 14L94 36M122 18L129 37M142 32L145 42" fill="none" stroke="@dark" stroke-width="2.5"/><path d="M38 52Q93 30 157 42L161 63Q99 51 41 74Z" fill="@cloth" stroke="#201c2b" stroke-width="3"/><path d="M116 44L141 45L142 56L115 54Z" fill="#fff9ee" stroke="#201c2b" stroke-width="1.7"/><path d="M121 49L135 50" fill="none" stroke="#201c2b" stroke-width="2.3"/>',
+  '<path d="M60 52L75 61M55 57L70 66" fill="none" stroke="#201c2b" stroke-width="6"/><path d="M60 52L75 61M55 57L70 66" fill="none" stroke="#f9da55" stroke-width="3.3"/>',
+  '<ellipse cx="52" cy="106" rx="3.2" ry="3.2" fill="#fff9ee" stroke="#201c2b" stroke-width="1.5"/><ellipse cx="48" cy="101" rx="2" ry="2" fill="#fff9ee" stroke="#201c2b" stroke-width="1.3"/><g transform="translate(200 0) scale(-1 1)"><ellipse cx="52" cy="106" rx="3.2" ry="3.2" fill="#fff9ee" stroke="#201c2b" stroke-width="1.5"/><ellipse cx="48" cy="101" rx="2" ry="2" fill="#fff9ee" stroke="#201c2b" stroke-width="1.3"/></g>'
+ ],
+ glasses:[
+  '',
+  '<path d="M61 94C61 74 95 74 95 94C95 114 61 114 61 94Z" fill="none" stroke="#201c2b" stroke-width="3.4"/><path d="M66 92L70 87" fill="none" stroke="#fff9ee" stroke-width="1.8"/><g transform="translate(200 0) scale(-1 1)"><path d="M61 94C61 74 95 74 95 94C95 114 61 114 61 94Z" fill="none" stroke="#201c2b" stroke-width="3.4"/><path d="M66 92L70 87" fill="none" stroke="#fff9ee" stroke-width="1.8"/></g><path d="M95 91Q100 88 105 91" fill="none" stroke="#201c2b" stroke-width="3.1"/>',
+  '<path d="M60 84H95L93 101Q92 105 85 105H69Q62 105 62 99Z" fill="none" stroke="#201c2b" stroke-width="3.4"/><path d="M66 92L70 87" fill="none" stroke="#fff9ee" stroke-width="1.8"/><g transform="translate(200 0) scale(-1 1)"><path d="M60 84H95L93 101Q92 105 85 105H69Q62 105 62 99Z" fill="none" stroke="#201c2b" stroke-width="3.4"/><path d="M66 92L70 87" fill="none" stroke="#fff9ee" stroke-width="1.8"/></g><path d="M95 91Q100 88 105 91" fill="none" stroke="#201c2b" stroke-width="3.1"/>',
+  '<path d="M57 82Q79 78 95 86L92 99Q83 113 66 101Z" fill="none" stroke="#201c2b" stroke-width="3.4"/><path d="M66 92L70 87" fill="none" stroke="#fff9ee" stroke-width="1.8"/><g transform="translate(200 0) scale(-1 1)"><path d="M57 82Q79 78 95 86L92 99Q83 113 66 101Z" fill="none" stroke="#201c2b" stroke-width="3.4"/><path d="M66 92L70 87" fill="none" stroke="#fff9ee" stroke-width="1.8"/></g><path d="M95 91Q100 88 105 91" fill="none" stroke="#201c2b" stroke-width="3.1"/>'
+ ]
+}
+
+// Editor con istantanee locali. Uscire senza salvare lascia intatti aspetto e pubblico.
+function avatarEditor(){
+ let draft={...myAvatar},tab=0
+ const history=[]
+ const changed=()=>Object.keys(myAvatar).some(k=>myAvatar[k]!==draft[k])
+ const tabButtons=avatarTabs.map(([name],i)=>btn('part'+i,name,'part')).join('')
+ const body='<div class="studio"><section class="canvasAvatar"><div id="avatarImage"></div>'+
+ '<div class="toolsAvatar">'+btn('undoAvatar','Annulla modifica')+btn('restoreAvatar','Ripristina')+'</div></section>'+
+ '<div class="atelier"><div class="tabFaces" role="group" aria-label="Categoria">'+tabButtons+'</div>'+
+ '<div id="palette"></div></div></div><div class="studioEnd"><span class="hint" id="avatarStatus" role="status"></span>'+
+ '<div class="row">'+link('profile','Annulla')+btn('saveAvatar','Salva avatar','primary')+'</div></div>'
+ wide('Il mio avatar','',body,backLink('profile','Il mio profilo'))
+ function draw(focus=''){
+  $('avatarImage').innerHTML=portrait(draft,true)
+  $('undoAvatar').disabled=!history.length
+  $('restoreAvatar').disabled=!changed()
+  $('avatarStatus').textContent=changed()?'Solo io · fino al ricaricamento della pagina.':audienceLabel('avatar')+' · fino al ricaricamento della pagina.'
+  avatarTabs.forEach((v,i)=>$('part'+i).setAttribute('aria-pressed',String(tab===i)))
+  $('palette').innerHTML=avatarTabs[tab][1].map(([key,title])=>{
+   const colors=pigments[key],options=avatarLabels(key)
+   return '<fieldset class="parts"><legend>'+title+'<span>'+options[draft[key]]+'</span></legend><div class="'+(colors?'swatches':'cuts')+'">'+
+    options.map((name,i)=>{
+     const option=colors?'<span class="paintChip" style="background:'+colors[i][1]+'"></span>':portrait({...draft,[key]:i})
+     return '<button type="button" class="onePick" id="pick-'+key+'-'+i+'" aria-pressed="'+(draft[key]===i)+'" aria-label="'+name+'" title="'+name+'">'+option+'</button>'
+    }).join('')+'</div></fieldset>'
+  }).join('')
+  for(const [key] of avatarTabs[tab][1])avatarLabels(key).forEach((_,i)=>{
+   const id='pick-'+key+'-'+i
+   action(id,()=>{
+    if(draft[key]===i)return
+    history.push(draft);draft={...draft,[key]:i};draw(id)
+   })
+  })
+  if(focus)$(focus).focus({preventScroll:true})
+ }
+ avatarTabs.forEach((v,i)=>action('part'+i,()=>{tab=i;draw()}))
+ action('undoAvatar',()=>{if(history.length){draft=history.pop();draw()}})
+ action('restoreAvatar',()=>{history.push(draft);draft={...myAvatar};draw()})
+ action('saveAvatar',()=>{
+  if(changed()){
+   myAvatar={...draft}
+   audience.delete('avatar');exceptions.delete('avatar')
+  }
+  location.hash='profile'
+ })
+ draw()
+}
+function ownPortrait(){
+ return '<div class="ownPortrait"><a class="ownArt" aria-label="Personalizza avatar" href="#avatar">'+portrait(myAvatar)+'</a>'+
+  '<div class="lookTools">'+link('avatar','Personalizza avatar')+audienceControl('avatar','Avatar')+'</div></div>'
+}
+function miniIdentity(viewer){
+ return visibleTo('avatar',viewer)?portrait(myAvatar):glyph('user')
+}
+
+// I profili sono persone di fantasia della stessa cerchia, già autorizzate nella simulazione.
+// Un nome di raccolta senza profilo rimane circoscritto alla sua raccolta.
+const blocked=new Set(),muted=new Set(),suspended=new Set(),exceptions=new Map()
+const contactId=m=>profileFor(m)||('locale-'+m.group+'-'+m.voice)
+function contacts(){
+ const local=[]
+ for(const [group,names] of Object.entries(circles)){
+  for(const voice of [0,1]){
+   const m={group,voice}
+   if(!profileFor(m))local.push({id:contactId(m),name:names[voice],group,voice})
+  }
+ }
+ return [...people,...local]
+}
+const contactFor=id=>contacts().find(c=>c.id===id)
+const memberCanView=id=>!blocked.has(id)&&!suspended.has(id)
+const circlePeople=()=>people.filter(p=>memberCanView(p.id))
+const readable=m=>m.voice===2||(memberCanView(contactId(m))&&!muted.has(contactId(m)))
+const groupMembers=g=>voicesFor(g)?[0,1].filter(voice=>memberCanView(contactId({group:g,voice}))):[]
+function withdrawContact(id){
+ // Un eventuale sblocco non concede di nuovo il materiale condiviso.
+ for(const [key,scope] of audience){
+  if(scope==='community'){
+   if(!contacts().some(p=>memberCanView(p.id)&&!exceptions.get(key)?.has(p.id))){audience.delete(key);includedFiles.delete(key);exceptions.delete(key);continue}
+   if(!exceptions.has(key))exceptions.set(key,new Set())
+   exceptions.get(key).add(id)
+  }else if(scope.includes(id)){
+   const remaining=scope.filter(k=>k!==id)
+   if(remaining.length)audience.set(key,remaining)
+   else {audience.delete(key);includedFiles.delete(key)}
+  }
+ }
+ for(const m of margins)if([0,1].some(voice=>contactId({group:m.group,voice})===id))m.mode='private'
+}
+function controlLinks(id){
+ return '<div class="contactTools">'+btn('mutePeer',muted.has(id)?'Riattiva note':'Silenzia')+
+  btn('blockPeer','Blocca')+'<a href="#segnala/'+id+'">Segnala</a></div>'
+}
+function bindPeer(id){
+ action('mutePeer',()=>{
+  if(muted.has(id))muted.delete(id);else muted.add(id)
+  route();$('mutePeer').focus()
+ })
+ action('blockPeer',()=>{
+  blocked.add(id);withdrawContact(id)
+  location.hash='sicurezza'
+ })
+}
+function peerReport(id){
+ const p=contactFor(id)
+ if(!p)return safetyPage()
+ page('Segnalazione di prova',seeDemo+'<h2>'+esc(p.name)+'</h2><p>Questa simulazione non invia segnalazioni e non offre assistenza. Se ti serve aiuto, parlane con una persona adulta di fiducia.</p>'+
+ '<label for="reason">Motivo</label><select id="reason"><option>Contatto indesiderato</option><option>Insulti o pressioni</option><option>Contenuto inappropriato</option><option>Richiesta di dati personali</option><option>Altro</option></select>'+
+ '<div class="row">'+btn('tryReport','Simula segnalazione','primary')+btn('safeBlock','Blocca')+'</div><p role="status" id="reportStatus"></p>'+link('aiuto','Aiuto'),'Sicurezza','sicurezza')
+ action('tryReport',()=>{$('reportStatus').textContent='Prova terminata. Nessun dato conservato o inviato.'})
+ action('safeBlock',()=>{blocked.add(id);withdrawContact(id);location.hash='sicurezza'})
+}
+function unavailablePeer(){
+ page('Profilo non disponibile','<p>Questo contatto è fuori dalla tua cerchia o è bloccato.</p>'+link('sicurezza','Sicurezza e contatti'),'Profili','persone')
+}
+function homeProfiles(){
+ const mine='<a class="stripPerson mine" href="#profile"><span class="disc">'+portrait(myAvatar)+'</span><strong>Tu</strong><small>Il mio profilo</small></a>'
+ const row=circlePeople().map(p=>'<a class="stripPerson" href="#persona/'+p.id+'/home"><span class="disc">'+portrait(lookOf(p.id))+'</span><strong>'+esc(p.name)+'</strong><small>'+esc(p.interests[0])+'</small></a>').join('')
+ $('profileStrip').innerHTML='<div class="stripTop"><h2>La mia cerchia</h2><a href="#persone">Tutti i profili</a></div>'+
+  '<div class="portraitsRow">'+mine+row+'</div>'
+}
+function personCard(p){
+ const a=lookOf(p.id)
+ return '<a class="peopleCard" style="--tone:'+pigments.bg[a.bg][1]+'" href="#persona/'+p.id+'/persone">'+portrait(a)+'<div><h2>'+esc(p.name)+'</h2>'+
+ '<p>'+esc(p.bio)+'</p>'+interestTags(p.interests.slice(0,3))+'</div></a>'
+}
+function peoplePage(){
+ const actionLinks=miniLink('profile','Il mio profilo','user')+miniLink('sicurezza','Contatti','lock')
+ const body='<div class="demoNote">La mia cerchia · contatti già approvati nella simulazione</div>'+
+  (circlePeople().length?'<div class="peopleGrid">'+circlePeople().map(personCard).join('')+'</div>':'<p class="blank">Al momento la cerchia non contiene profili visibili.</p>')+
+  '<div class="demoLine">'+seeDemo+'</div>'
+ wide('Profili',actionLinks,body)
+}
 function personPage(id,source){
  const p=personFor(id)
- if(!p)return crossings('journey')
- const m=excerpts.find(n=>n.id===source&&profileFor(n)===p.id)
- const back=m?pathFor(m.group,m.item):'incroci/journey'
+ if(!p||!memberCanView(p.id))return unavailablePeer()
+ const m=excerpts.find(n=>n.id===source&&profileFor(n)===p.id&&readable(n))
+ const ref=source?.split('-'),t=ref&&['scheda','incroci','scaffale'].includes(ref[0])&&(ref[0]==='scaffale'?collection(ref[1]):edition(ref[1]))
+ const destination=m?pathFor(m.group,m.item):t?ref[0]+'/'+t.id:source==='home'?'app':'persone'
+ const back=m?edition(m.item).title+' · '+collection(m.group).name:t?(t.title||t.name):source==='home'?'Libreria':'Profili'
  const shelves=p.shelves.map(k=>collections.find(c=>c.id===k))
- const work=p.piece?'<h2>Lavori</h2><article class="pieceCard"><h3>'+esc(p.piece.title)+'</h3><p>'+esc(p.piece.text)+'</p></article>':''
- page(p.name,seeDemo+'<p class="aboutText">'+esc(p.bio)+'</p><h2>Interessi</h2>'+interestTags(p.interests)+
-  '<h2>Raccolte</h2>'+listCards(shelves)+work,m?edition(m.item).title+' · '+collection(m.group).name:'Incroci',back)
+ const work=p.piece?'<section class="personWork"><h2>Lavori</h2><article class="pieceCard"><h3>'+esc(p.piece.title)+'</h3><p>'+esc(p.piece.text)+'</p></article></section>':''
+ const a=lookOf(p.id)
+ const intro='<div class="identityCard">'+portrait(a)+'<div><h1>'+esc(p.name)+'</h1><p>'+esc(p.bio)+'</p>'+interestTags(p.interests)+'</div></div>'
+ $('page').innerHTML='<div class="wide personWall">'+backLink(destination,back)+intro+
+  '<div class="socialBar">'+seeDemo+controlLinks(p.id)+'</div>'+
+  (muted.has(id)?'<p class="hint">Hai silenziato le note di '+esc(p.name)+'.</p>':'')+
+  '<div class="personContents"><section><h2>Raccolte</h2>'+listCards(shelves)+'</section>'+work+'</div></div>'
+ document.title=p.name+' · Profili · Costellazioni'
+ bindPeer(id)
 }
+function withPeople(id,from,group=''){
+ const ids=new Set(excerpts.filter(m=>(!group||m.group===group)&&(!id||m.item===id)&&readable(m)).map(profileFor).filter(Boolean))
+ if(!ids.size)return ''
+ const links=[...ids].map(key=>{
+   const p=personFor(key)
+   return '<a class="peer" href="#persona/'+p.id+'/'+from+'">'+portrait(lookOf(p.id))+'<span><b>'+esc(p.name)+'</b><small>'+esc(p.interests[0])+'</small></span></a>'
+ }).join('')
+ return '<section class="atWork" aria-label="Profili collegati"><a class="circleHead" href="#persone">Nella mia cerchia</a><div class="peerList">'+links+'</div></section>'
+}
+
+// Scenari per adulti. Il tempo è quello della sola pagina visibile.
+// Nessuna età dichiarata, nessuna identità o relazione familiare verificata.
+let scenario='junior',maxMinutes=60,spentMs=0,activeStart=null,pauseTimer
+const elapsed=()=>spentMs+(activeStart===null?0:Math.max(0,Date.now()-activeStart))
+const reachedLimit=()=>elapsed()>=maxMinutes*60000
+function trackTime(){
+ if(typeof setTimeout!=='function')return
+ spentMs=elapsed()
+ activeStart=document.hidden?null:Date.now()
+ clearTimeout(pauseTimer)
+ if(activeStart===null)return
+ if(reachedLimit()){route();return}
+ pauseTimer=setTimeout(()=>{if(reachedLimit())route();else trackTime()},maxMinutes*60000-elapsed()+80)
+}
+function timeBreak(){
+ $('app').hidden=$('archive').hidden=$('ideas').hidden=true
+ $('page').hidden=false
+ page('Tempo di pausa','<p>È finito il tempo impostato per questa prova. Il contenuto rimane in memoria finché lasci aperta la pagina.</p>'+
+  link('aiuto','Aiuto')+link('scenari','Impostazioni della demo'),'Sicurezza','sicurezza')
+}
+function safetyPage(){
+ const managed=scenario==='junior'
+ const peers=contacts().filter(p=>!suspended.has(p.id)||blocked.has(p.id))
+ const rows=peers.map(p=>{
+  const off=blocked.has(p.id)
+  return '<div class="managePeer"><span>'+(!p.group?portrait(lookOf(p.id)):'')+'<b>'+esc(p.name)+'</b>'+
+   (p.group?'<small>'+esc(collection(p.group).name)+'</small>':'')+'</span><div>'+
+   (off?'':btn('mute-'+p.id,muted.has(p.id)?'Riattiva':'Silenzia'))+
+   btn('block-'+p.id,off?'Sblocca':'Blocca')+'<a href="#segnala/'+p.id+'">Segnala</a></div></div>'
+ }).join('')
+ page('Sicurezza e contatti',seeDemo+
+  '<p>La cerchia è chiusa. Non ci sono messaggi privati, ricerca pubblica o condivisione della posizione.</p>'+
+  '<div class="timeBox"><strong>'+Math.min(maxMinutes,Math.floor(elapsed()/60000))+' di '+maxMinutes+' minuti</strong>'+
+  '<p>'+(managed?'Il tempo e i contatti sono approvati da chi gestisce il mini account.':'Puoi gestire tempo e contatti nelle impostazioni della prova.')+'</p>'+
+  link('scenari',managed?'Controlli della demo':'Gestisci la prova')+'</div>'+
+  '<h2>Contatti</h2><p class="hint">Silenziare nasconde le note. Il blocco nasconde anche il profilo e ritira l’accesso alle tue voci. Lo sblocco non ricondivide quelle voci. I nomi locali valgono solo nella raccolta indicata.</p>'+
+  rows+'<p class="hint">Le segnalazioni sono prove locali. Nessuno le riceve.</p><div class="row">'+link('aiuto','Aiuto')+link('riservatezza','Chi vede cosa?')+'</div>',
+  'Profili','persone')
+ for(const p of peers){
+  const id=p.id
+  action('mute-'+id,()=>{
+   if(muted.has(id))muted.delete(id);else muted.add(id)
+   safetyPage();$('mute-'+id).focus()
+  })
+  action('block-'+id,()=>{
+   if(blocked.has(id))blocked.delete(id)
+   else {blocked.add(id);withdrawContact(id)}
+   safetyPage();$('block-'+id)?.focus()
+  })
+ }
+}
+function scenarioPage(){
+ const rows=contacts().map(c=>pickerRow(c.name+(c.group?' · '+collection(c.group).name:''),c.id,!suspended.has(c.id))).join('')
+ page('Scenari della demo',seeDemo+'<p>Due ipotesi per i 13–15 anni, ispirate alla proposta europea EU KIDS Act. La prova è per adulti. Non crea account e non verifica età o responsabilità genitoriale.</p>'+
+  '<label for="stage">Scenario simulato</label><select id="stage"><option value="junior">13–14 anni · mini account</option><option value="teen">15 anni · gestione autonoma</option></select>'+
+  '<p class="hint" id="stageNote"></p><form id="safeForm"><label for="minutes">Limite nella prova</label><select id="minutes"></select>'+
+  '<p class="hint">Qui si conta solo il tempo della pagina visibile. Ricaricando si azzera la simulazione, compresi i dati e i controlli.</p>'+
+  '<fieldset id="admitted"><legend>Contatti approvati nella simulazione</legend>'+rows+'</fieldset><p class="hint">Rimuovere un contatto ritira le condivisioni che lo riguardano. Un blocco personale resta attivo anche se il contatto è approvato.</p>'+
+  '<div class="row"><button class="btn primary">Applica alla demo</button>'+link('sicurezza','Annulla')+'</div></form>','Sicurezza','sicurezza')
+ $('stage').value=scenario
+ const stageView=()=>{
+  const mini=$('stage').value==='junior'
+  $('stageNote').textContent=mini?'Configurazione del tutore simulata. Solo coetanei approvati e un massimo di 60 minuti al giorno nel modello proposto.':'Gestione personale della cerchia e del tempo. Il profilo resta privato per impostazione iniziale.'
+  const times=mini?[15,30,45,60]:[15,30,45,60,90]
+  $('minutes').innerHTML=times.map(n=>'<option value="'+n+'">'+n+' minuti</option>').join('')
+  $('minutes').value=String(Math.min(maxMinutes,mini?60:90))
+ }
+ stageView()
+ $('stage').onchange=stageView
+ $('safeForm').onsubmit=e=>{
+  e.preventDefault()
+  scenario=$('stage').value==='teen'?'teen':'junior'
+  const requested=Number($('minutes').value)
+  maxMinutes=[15,30,45,60].includes(requested)||scenario==='teen'&&requested===90?requested:60
+  const allowed=new Set([...$('admitted').querySelectorAll('input:checked')].map(i=>i.value))
+  for(const p of contacts()){
+   if(allowed.has(p.id))suspended.delete(p.id)
+   else {suspended.add(p.id);withdrawContact(p.id)}
+  }
+  trackTime();location.hash='sicurezza'
+ }
+}
+function resetTrial(){
+ blocked.clear();muted.clear();suspended.clear();exceptions.clear()
+ scenario='junior';maxMinutes=60;spentMs=0;activeStart=null;trackTime()
+}
+
 function interestTags(texts){
  return '<ul class="topicTags">'+texts.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul>'
 }
@@ -1089,6 +1644,7 @@ const onProfile=l=>l.mine||l.onProfile
 const workKey=w=>'work-'+w.id
 function profileFields(){
  return [
+  {key:'avatar',label:'Avatar',value:'Avatar'},
   ...(about.name?[{key:'nick',label:'Soprannome',value:about.name}]:[]),
   ...(about.bio?[{key:'bio',label:'Presentazione',value:about.bio}]:[]),
   ...interests.map(i=>({key:i.key,label:'Interesse',value:i.text})),
@@ -1098,11 +1654,12 @@ function profileFields(){
 }
 function visibleTo(key,viewer){
  const a=audience.get(key)
- return !!a && (a==='community'||(!!personFor(viewer)&&a.includes(viewer)))
+ if(!a||!memberCanView(viewer)||(!personFor(viewer)&&viewer!=='other'))return false
+ return a==='community'?!exceptions.get(key)?.has(viewer):a.includes(viewer)
 }
 function audienceLabel(key){
  const a=audience.get(key)
- if(a==='community')return 'Comunità'
+ if(a==='community')return exceptions.get(key)?.size?'Cerchia limitata':'La mia cerchia'
  return a?a.map(id=>personFor(id).name).join(', '):'Solo io'
 }
 function audienceControl(key,title){
@@ -1112,14 +1669,17 @@ function audienceEditor(key){
  const field=profileFields().find(f=>f.key===key)
  if(!field)return profile()
  const current=audience.get(key),choice=current==='community'?'community':current?'chosen':'private'
- const options=people.map(p=>pickerRow(p.name,p.id,choice==='chosen'&&current.includes(p.id))).join('')
- const example=field.list?'<p class="hint">Il profilo mostrerà il nome e i titoli qui sotto. I lavori hanno un pubblico proprio. Gli appunti restano privati.</p>'+listPreview(packList(field.list)):
+ const options=circlePeople().map(p=>'<label class="pickerRow"><input type="checkbox" value="'+p.id+'" '+(choice==='chosen'&&current.includes(p.id)?'checked':'')+'>'+portrait(lookOf(p.id))+'<span>'+esc(p.name)+'</span></label>').join('')
+ const restricted=exceptions.get(key)
+ const recipientsAvailable=contacts().some(p=>memberCanView(p.id))
+ const limits=choice==='community'&&restricted?.size?'<p class="hint">Il blocco o la rimozione ha escluso alcuni contatti. Salvando di nuovo per la cerchia, includerai tutti i contatti attualmente autorizzati.</p>':''
+ const example=key==='avatar'?'<div class="scopePortrait">'+portrait(myAvatar,true)+'</div>':field.list?'<p class="hint">Il profilo mostrerà il nome e i titoli qui sotto. I lavori hanno un pubblico proprio. Gli appunti restano privati.</p>'+listPreview(packList(field.list)):
   field.work?pieceBody(field.work,false):
   '<p class="aboutText">'+esc(field.value)+'</p>'
  const file=field.work?.file
  const fileChoice=file?'<label id="fileChoice" class="pickerRow"><input type="checkbox" id="includeFile"><span>Includi anche il file «'+esc(file.name)+'» per questo pubblico</span></label>':''
  page('Chi può vedere questo elemento?',seeDemo+'<h2>'+field.label+'</h2>'+example+
-  '<form id="audienceForm"><label for="audience">Pubblico</label><select id="audience"><option value="private">Solo io</option><option value="chosen">Persone scelte</option><option value="community">Tutta la comunità simulata</option></select>'+
+  '<form id="audienceForm"><label for="audience">Pubblico</label><select id="audience"><option value="private">Solo io</option><option value="chosen">Persone scelte</option><option value="community">La mia cerchia</option></select>'+limits+
   '<fieldset id="recipients"><legend>Persone di esempio</legend>'+options+'</fieldset>'+fileChoice+'<p class="hint">La scelta vale solo per questo elemento. Se ne cambi il contenuto, torna a “Solo io”.</p>'+
   '<p id="audienceError" role="alert"></p><div class="row"><button class="btn primary">Salva</button>'+link('profile','Annulla')+(current?btn('revokeField','Torna a Solo io','danger'):'')+'</div></form>','Il mio profilo','profile')
  if(current)action('revokeField',()=>{audience.delete(key);includedFiles.delete(key);location.hash='profile'})
@@ -1142,11 +1702,16 @@ function audienceEditor(key){
   e.preventDefault()
   const scope=$('audience').value
   if(scope==='chosen'){
-   const ids=[...$('recipients').querySelectorAll('input:checked')].map(i=>i.value).filter(personFor)
+   const ids=[...$('recipients').querySelectorAll('input:checked')].map(i=>i.value).filter(id=>personFor(id)&&memberCanView(id))
    if(!ids.length){$('audienceError').textContent='Manca la scelta di almeno una persona.';return}
    audience.set(key,[...new Set(ids)])
-  }else if(scope==='community')audience.set(key,'community')
+  }else if(scope==='community'){
+   if(!recipientsAvailable){$('audienceError').textContent='La tua cerchia è vuota.';return}
+   audience.set(key,'community')
+  }
   else audience.delete(key)
+  exceptions.delete(key)
+  if(scope==='community'&&(suspended.size||blocked.size))exceptions.set(key,new Set([...blocked,...suspended]))
   if(file&&audience.has(key)&&$('includeFile').checked)includedFiles.add(key)
   else includedFiles.delete(key)
   location.hash='profile'
@@ -1159,7 +1724,7 @@ function myIntro(){
  const line=(key,title,content)=>'<div class="fieldLine"><div>'+content+'</div>'+audienceControl(key,title)+'</div>'
  const mine=lists.filter(onProfile)
  return '<div class="profileTop">'+seeDemo+link('anteprima','Vedi come…')+'</div>'+
-  '<p class="hint">Ogni voce nasce privata. Il pubblico si sceglie dalla sua etichetta. Ricaricando la pagina si cancella tutto.</p>'+
+  ownPortrait()+'<p class="hint">Ogni voce parte da “Solo io”. Puoi cambiare il pubblico dalla sua etichetta.</p>'+
   '<div class="sectionHead"><h2>Su di me</h2><a href="#presentazione">'+(hasIntro()?'Modifica':'Presentazione e interessi')+'</a></div>'+
   (about.name?line('nick','Soprannome','<strong class="profileName">'+esc(about.name)+'</strong>'):'')+
   (about.bio?line('bio','Presentazione','<p class="aboutText">'+esc(about.bio)+'</p>'):'')+
@@ -1174,7 +1739,7 @@ function myIntro(){
 }
 // Le anteprime del profilo e dell’opera usano lo stesso filtro, senza elenchi di voci nascoste.
 const visibleLists=viewer=>lists.filter(l=>onProfile(l)&&visibleTo(listKey(l),viewer))
-const viewerId=id=>personFor(id)?.id||'other'
+const viewerId=id=>!id||id==='other'?'other':personFor(id)&&memberCanView(id)?id:'unavailable'
 function previewShelf(l,viewer){
  const rows=l.ids.map(id=>{
   const e=edition(id)
@@ -1187,7 +1752,8 @@ function publicProfile(viewer){
  const tags=interests.filter(i=>allowed(i.key)).map(i=>i.text)
  const shelves=visibleLists(viewer)
  const pieces=works.filter(w=>allowed(workKey(w)))
- return (about.name&&allowed('nick')?'<h2 class="profileName">'+esc(about.name)+'</h2>':'')+
+ return (allowed('avatar')?portrait(myAvatar,true):'')+
+  (about.name&&allowed('nick')?'<h2 class="profileName">'+esc(about.name)+'</h2>':'')+
   (about.bio&&allowed('bio')?'<p class="aboutText">'+esc(about.bio)+'</p>':'')+
   (tags.length?'<h2>Interessi</h2>'+interestTags(tags):'')+
   (shelves.length?'<h2>Raccolte</h2>'+shelves.map(l=>previewShelf(l,viewer)).join(''):'')+
@@ -1196,7 +1762,7 @@ function publicProfile(viewer){
 }
 function previewPage(viewer,title,label,render,back,backTitle){
  const first=viewerId(viewer)
- const options='<option value="other">Un altro membro</option>'+people.map(p=>'<option value="'+p.id+'">'+esc(p.name)+'</option>').join('')
+ const options=(first==='unavailable'?'<option value="unavailable">Contatto non disponibile</option>':'')+'<option value="other">Un altro contatto della cerchia</option>'+circlePeople().map(p=>'<option value="'+p.id+'">'+esc(p.name)+'</option>').join('')
  page(title,seeDemo+'<div class="previewBar"><label for="viewer">'+label+'</label><select id="viewer">'+options+'</select></div>'+
   '<section aria-live="polite" id="profileView">'+render(first)+'</section>',backTitle,back)
  $('viewer').value=first
@@ -1213,7 +1779,7 @@ function visibleFromTitle(id,viewer){
  const shelves=visibleLists(viewer).filter(l=>l.ids.includes(id))
  if(!t||(!t.original&&!shelves.length))return '<p class="blank">Nessun titolo visibile per questa persona.</p>'
  const label=visibleTo('nick',viewer)&&about.name?about.name:'Profilo'
- const profileLink='<a class="by" href="#anteprima/'+viewerId(viewer)+'">'+glyph('user')+esc(label)+'</a>'
+ const profileLink='<a class="by" href="#anteprima/'+viewerId(viewer)+'">'+miniIdentity(viewer)+esc(label)+'</a>'
  const related=shelves.map(l=>'<div class="fieldLine"><div><strong>'+esc(l.name)+'</strong></div>'+profileLink+'</div>').join('')
  return '<div class="workRef previewTitle">'+artwork(t)+'<span><b>'+esc(t.title)+'</b><small>'+esc(t.author||genres[t.type][1])+'</small></span></div>'+
   (related?'<h2>Dal mio profilo</h2>'+related:'<p class="hint">Nessuna raccolta del mio profilo visibile da quest’opera.</p>')
@@ -1240,6 +1806,7 @@ function connectWorks(){
  })
 }
 function clearPersonal(){
+ myAvatar=baseAvatar();exceptions.clear()
  works.forEach(releaseWork);works=[]
  about={name:'',bio:'',passion:''}
  interests=[];interestId=0;audience.clear();includedFiles.clear()
@@ -1523,6 +2090,7 @@ function results(){
  if(!found.length)action('resetSearch',()=>{query='';genre='all';onlyOnline=false;homeLibrary();$('search').focus()})
 }
 function homeLibrary(){
+ homeProfiles()
  const available=['all',...Object.keys(genres).filter(k=>library.some(e=>e.type===k))]
  if(!available.includes(genre))genre='all'
  $('search').value=query
@@ -1574,7 +2142,7 @@ function browseList(id){
  if(!l)return browseLists()
  const items=l.ids.map(edition)
  wide(l.name,miniLink('riempi/'+id,l.mine?'Titoli e lavori':'Titoli','plus')+link('importa/'+id,'Importa')+(items.length?link('esporta/'+id,'Scarica elenco'):''),
-   (items.length?tiles(items,id):l.pieces?.length?'':'<div class="blank">La raccolta è vuota.</div>')+personalPieces(l)+
+   withPeople('','scaffale-'+id,id)+(items.length?tiles(items,id):l.pieces?.length?'':'<div class="blank">La raccolta è vuota.</div>')+personalPieces(l)+
    '<div class="row toolsRow">'+(l.mine?audienceControl(listKey(l),l.name)+btn('deleteList','Elimina raccolta','danger'):(l.onProfile?audienceControl(listKey(l),l.name):'')+btn('addToProfile',l.onProfile?'Rimuovi dal profilo':'Aggiungi al profilo')+'<small>Raccolta di esempio con modifiche locali</small>')+'</div>',
    backLink('raccolte','Raccolte'))
  bindMarks($('page'))
@@ -1607,7 +2175,7 @@ function titlePage(id,origin){
  const edit=item.original?'':'<div class="row">'+link('modifica/'+id,'Modifica titolo')+btn('forget','Rimuovi dalla libreria','danger')+'</div>'
  $('page').innerHTML='<div class="wide">'+backLink(back,parent)+'<div class="bookPage"><div>'+artwork(item)+'</div><div><span class="type">'+glyph(item.type)+genres[item.type][1]+'</span><h1>'+esc(item.title)+'</h1><p class="author">'+esc(item.author)+'</p>'+actions+
   (resource?'<div class="resource">'+resource+'<small>'+(onlineWorks.has(id)?'Opera integrale':'Scheda')+' · sito esterno in una nuova finestra</small></div>':'')+edit+'</div></div>'+
-  inContext(item,groups)+'</div>'
+  withPeople(item.id,'scheda-'+item.id)+inContext(item,groups)+'</div>'
  document.title=item.title+' · Costellazioni'
  action('keep',()=>{
   saveToggle(id)
@@ -1818,14 +2386,21 @@ const threadExists=(g,t)=>!!(collection(g)?.ids.includes(t)&&edition(t))
 const voicesFor=g=>Object.hasOwn(circles,g)?circles[g]:null
 const aliases=(g,i)=>voicesFor(g)?.[i]||''
 const threadNotes=(g,t,shared=false)=>[...excerpts,...margins].filter(m=>
- m.group===g&&m.item===t&&(!shared||m.mode!=='private'))
+ m.group===g&&m.item===t&&readable(m)&&(!shared||m.mode!=='private'))
 const mixedItems=()=>library.filter(item=>memberships(item.id).length>1)
-const seeDemo='<span class="simulation">Demo locale · persone inventate</span>'
+const seeDemo='<span class="simulation">Demo · profili di fantasia</span>'
 const noteAuthor=m=>m.mode==='profile'?'Profilo collegato':m.mode==='private'?'Solo io':m.mode==='unsigned'?'Senza firma':aliases(m.group,m.voice)
 function authorTag(m,connected=true){
  const name=noteAuthor(m),linkable=connected&&m.mode==='named'&&m.voice!==2
- if(m.mode==='profile')return '<a class="by" href="#anteprima">'+glyph('user')+'Profilo collegato</a>'
- const url=profileFor(m)?'persona/'+profileFor(m)+'/'+m.id:'voce/'+m.group+'/'+m.voice
+ if(m.mode==='profile'){
+  const group=groupMembers(m.group).map(voice=>contactId({group:m.group,voice}))
+  const show=group.length&&group.every(person=>personFor(person)?visibleTo('avatar',person):visibleTo('avatar','other')&&!exceptions.get('avatar')?.has(person))
+  const viewer=show&&personFor(group[0])?group[0]:'other'
+  return '<a class="by" href="#anteprima/'+viewer+'">'+(show?portrait(myAvatar):glyph('user'))+'Profilo collegato</a>'
+ }
+ const id=profileFor(m)
+ if(id&&linkable)return '<a class="by" href="#persona/'+id+'/'+m.id+'">'+portrait(lookOf(id))+esc(name)+'</a>'
+ const url='voce/'+m.group+'/'+m.voice
  const label='<span class="monogram shade'+m.voice+'" aria-hidden="true">'+(m.mode==='named'?esc(name[0]):m.mode==='unsigned'?'–':glyph('lock'))+'</span>'+esc(name)
  return linkable?'<a class="by" href="#'+url+'">'+label+'</a>':'<span class="by">'+label+'</span>'
 }
@@ -1849,7 +2424,7 @@ function crossings(id){
  const choices='<label class="sr" for="commonWork">Opera in più raccolte</label><select id="commonWork">'+
   all.map(e=>'<option value="'+e.id+'" '+(t===e?'selected':'')+'>'+esc(e.title)+'</option>').join('')+'</select>'
  const subject='<a class="focusWork" href="#scheda/'+t.id+'">'+artwork(t)+'<h2>'+esc(t.title)+'</h2><span>'+esc(t.author||genres[t.type][1])+'</span></a>'
- const body='<div class="junction">'+subject+'<div class="branches">'+links.map(l=>corner(l,t.id)).join('')+'</div></div>'+
+ const body=withPeople(t.id,'incroci-'+t.id)+'<div class="junction">'+subject+'<div class="branches">'+links.map(l=>corner(l,t.id)).join('')+'</div></div>'+
   '<div class="demoLine viewChoices">'+seeDemo+titlePreviewLink(t.id)+'</div>'+
   (others.length?'<h2>Altri incroci</h2><div class="otherCross">'+others.map(e=>'<a href="#incroci/'+e.id+'">'+artwork(e)+'<b>'+esc(e.title)+'</b></a>').join('')+'</div>':'')
  wide('Incroci',choices,body)
@@ -1869,20 +2444,24 @@ function inContext(t,groups){
 function voicePage(g,code){
  const l=collection(g),v=Number(code)
  if(!l||!voicesFor(g)||!['0','1'].includes(code))return browseLists()
- const posts=excerpts.filter(m=>m.group===g&&m.voice===v&&l.ids.includes(m.item))
+ const peer=contactId({group:g,voice:v})
+ if(!memberCanView(peer))return unavailablePeer()
+ if(personFor(peer))return personPage(peer,'scaffale-'+g)
+ const posts=excerpts.filter(m=>m.group===g&&m.voice===v&&l.ids.includes(m.item)&&readable(m))
  const subjects=[...new Set(posts.map(m=>m.item))]
  const entries=subjects.map(id=>'<article class="oneVoice">'+smallWork(edition(id),g)+
    posts.filter(m=>m.item===id).map(m=>'<p>'+esc(m.text)+'</p>').join('')+
    '<a class="quiet" href="#'+pathFor(g,id)+'">Conversazione</a></article>').join('')
- page(aliases(g,v),'<p class="hint">Pseudonimo di esempio nella raccolta «'+esc(l.name)+'».</p>'+entries,l.name,'scaffale/'+g)
+ page(aliases(g,v),'<p class="hint">Pseudonimo di esempio nella raccolta «'+esc(l.name)+'».</p>'+controlLinks(peer)+(entries||'<p class="hint">Note silenziate.</p>'),l.name,'scaffale/'+g)
+ bindPeer(peer)
 }
 function keepNote(g,id,entry,prior){
  if(!threadExists(g,id))return
  const text=entry.text.trim().slice(0,900),where=entry.where.trim().slice(0,90)
  const related=entry.related!==id&&edition(entry.related)?entry.related:''
  if(!text&&!related)return
- const mode=voicesFor(g)&&['named','unsigned','profile'].includes(entry.mode)?entry.mode:'private'
- const reply=excerpts.find(m=>m.group===g&&m.item===id&&m.id===entry.reply)
+ const mode=groupMembers(g).length&&['named','unsigned','profile'].includes(entry.mode)?entry.mode:'private'
+ const reply=excerpts.find(m=>readable(m)&&m.group===g&&m.item===id&&m.id===entry.reply)
  const data={group:g,item:id,voice:2,text,where,related,mode,reply:reply?.id}
  if(prior){
   if(!margins.includes(prior)||prior.group!==g||prior.item!==id)return
@@ -1894,7 +2473,7 @@ function keepNote(g,id,entry,prior){
 }
 function panelNote(m,shared){
  const mine=m.voice===2
- const parent=m.reply&&excerpts.find(n=>n.group===m.group&&n.item===m.item&&m.reply===n.id)
+ const parent=m.reply&&excerpts.find(n=>readable(n)&&n.group===m.group&&n.item===m.item&&m.reply===n.id)
  const linked=edition(m.related)
  let controls=''
  if(!shared){
@@ -1912,14 +2491,14 @@ function panelNote(m,shared){
   (controls?'<div class="noteControls">'+controls+'</div>':'')+'</article>'
 }
 function noteForm(l,t,prior,reply,withTitle=false){
- const g=l.id,canShare=!!voicesFor(g)
- const parent=reply||excerpts.find(m=>m.id===prior?.reply)
+ const g=l.id,partners=groupMembers(g),canShare=partners.length>0
+ const parent=reply||excerpts.find(m=>readable(m)&&m.id===prior?.reply)
  const picker='<label for="pairing">Titolo collegato</label><select id="pairing"><option value="">Nessuno</option>'+
   library.filter(e=>e.id!==t.id).map(e=>'<option value="'+e.id+'" '+(prior?.related===e.id?'selected':'')+'>'+esc(e.title)+'</option>').join('')+'</select>'
  const field=area('marginBody','Nota (facoltativa)',prior?.text,900)
  const visibility=canShare?'<label for="reach">Visibilità</label><select id="reach"><option value="private">Solo io</option>'+
   '<option value="named">Raccolta · con il nome '+aliases(g,2)+'</option><option value="unsigned">Raccolta · senza firma</option><option value="profile">Raccolta · con link al mio profilo</option></select>'+
-  '<p class="hint">Simulazione con '+aliases(g,0)+' e '+aliases(g,1)+' in «'+esc(l.name)+'». Il link mostra solo le voci autorizzate per chi guarda. Nessun invio reale. Il testo potrebbe farti riconoscere anche senza firma.</p>':
+  '<p class="hint">Simulazione con '+partners.map(i=>aliases(g,i)).join(' e ')+' in «'+esc(l.name)+'». Il link mostra solo le voci autorizzate per chi guarda. Nessun invio reale. Il testo potrebbe farti riconoscere anche senza firma.</p>':
   '<p class="hint">Appunto privato per questa raccolta. Non entra nel file JSON.</p>'
  $('notepad').innerHTML='<form class="noteForm" id="marginForm"><h2>'+(prior?'Modifica':parent?'Risposta a '+esc(noteAuthor(parent)):withTitle?'Segnalazione':'Nuova nota')+'</h2>'+
    (parent?'<div class="quoting">'+esc(parent.text)+'</div>':'')+
@@ -1945,8 +2524,9 @@ function noteForm(l,t,prior,reply,withTitle=false){
 function discussion(g,id,shared=false){
  const l=collection(g),t=edition(id)
  if(!threadExists(g,id))return browseLists()
- const group=voicesFor(g)
+ const group=groupMembers(g).length>0
  shared=shared&&!!group
+ $('selfMark').innerHTML=shared?glyph('user'):portrait(myAvatar)
  const key=pathFor(g,id),posts=threadNotes(g,id,shared)
  const actions=shared?'':('<div id="writeRow">'+btn('newNote','Nota','smallAction')+btn('pairTitle',group?'Segnala un titolo':'Collega un titolo','smallAction')+'</div><div id="notepad"></div>')
  const pinText=()=>glyph('bookmark',pins.has(key))+(pins.has(key)?'Nei salvati':group?'Salva conversazione':'Salva negli appunti')
@@ -2021,7 +2601,9 @@ function start(){
 
  $('cspills').onclick=e=>{if(e.target.matches('button')){switchCommunity(e.target.textContent);$('cspills').querySelector('[aria-pressed=true]').focus()}};
  $('clearFilters').onclick=()=>switchCommunity('Tutti');
- switchCommunity('Tutti');window.addEventListener('hashchange',route);route();
+ switchCommunity('Tutti');window.addEventListener('hashchange',route)
+ document.addEventListener?.('visibilitychange',trackTime)
+ trackTime();route();
 }
 
 $("filterType").addEventListener("change", applyFilters);

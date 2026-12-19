@@ -1,10 +1,18 @@
 # Costellazioni
 
-[Demo online](https://costellazioni-officina-9834.loimichele.chatgpt.site) · [Progetto degli incontri](INCONTRI.md) · [Principi etici](CARTA-ETICA.md) · [Scelte di design](SCELTE-DI-DESIGN.md)
+[Demo online](https://costellazioni-officina-9834.loimichele.chatgpt.site) · [Personalizza avatar](https://costellazioni-officina-9834.loimichele.chatgpt.site/#avatar) · [Profili](https://costellazioni-officina-9834.loimichele.chatgpt.site/#persone) · [Progetto degli incontri](INCONTRI.md) · [Principi etici](CARTA-ETICA.md) · [Scelte di design](SCELTE-DI-DESIGN.md)
 
-Costellazioni è un progetto a codice aperto dedicato all’amicizia e all’accesso alla cultura. Si entra dalla libreria comune. Un fumetto può portare a una raccolta sul mare, e da lì a un film o a una stampa di Hokusai. La semplice consultazione è già una forma di partecipazione.
+Costellazioni è un progetto a codice aperto dedicato all’amicizia e all’accesso alla cultura. La pagina iniziale affianca la cerchia dei profili alla libreria comune. Il progetto è pensato per i 13–15 anni. Un fumetto può portare a una raccolta sul mare, e da lì a un film o a una stampa di Hokusai. La semplice consultazione è già una forma di partecipazione.
 
 Questa è una **demo per adulti**. Le opere sono reali, le raccolte iniziali sono esempi e le persone e le loro conversazioni sono inventate. Non ci sono iscrizioni, scambi in rete tra visitatori, moderazione o assistenza in tempo reale. Per le prove si usano dati di fantasia.
+
+## Profili e avatar
+
+[Il mio profilo](https://costellazioni-officina-9834.loimichele.chatgpt.site/#profile) → [Personalizza avatar](https://costellazioni-officina-9834.loimichele.chatgpt.site/#avatar) apre l’editor. Il personaggio disegnato occupa il posto della foto profilo. Le cinque sezioni **Viso**, **Capelli**, **Vestiti**, **Accessori** e **Sfondo** offrono un’anteprima immediata. Si può annullare una modifica, ripristinare il ritratto originale o salvare per la sessione. Tutti gli elementi del ritratto sono disegni SVG originali incorporati nella pagina. Non si carica una foto.
+
+L’avatar ha un pubblico proprio, inizialmente **Solo io**. Aprendo [La città incantata](https://costellazioni-officina-9834.loimichele.chatgpt.site/#incroci/treno) si ritrovano i ritratti di Eli, Dani, Teo e Ira. Una firma con il solo pseudonimo di una raccolta resta separata dal profilo.
+
+[Contatti e sicurezza](https://costellazioni-officina-9834.loimichele.chatgpt.site/#sicurezza) consente di silenziare, bloccare e simulare una segnalazione. Gli [scenari](https://costellazioni-officina-9834.loimichele.chatgpt.site/#scenari) provano la gestione del tutore a 13 e 14 anni e quella autonoma a 15, sulla base della [proposta europea EU KIDS Act](https://digital-strategy.ec.europa.eu/it/faqs/kids-act-explained). La demo conta solo il tempo della pagina visibile. Non verifica età o autorizzazioni e non invia segnalazioni.
 
 ## Libreria e raccolte
 
@@ -22,7 +30,7 @@ In [Incroci](https://costellazioni-officina-9834.loimichele.chatgpt.site/#incroc
 
 Alcune firme rimandano a profili di esempio. [Ira](https://costellazioni-officina-9834.loimichele.chatgpt.site/#persona/ira) ha scelto di mostrare interessi, raccolte e un suo testo. La cronologia delle conversazioni resta fuori dal profilo.
 
-[Il mio profilo](https://costellazioni-officina-9834.loimichele.chatgpt.site/#profile) raccoglie soprannome, presentazione, interessi, raccolte e lavori facoltativi. Ciascuna voce parte da **Solo io**. La sua etichetta permette di scegliere singole persone o tutta la comunità simulata. **Vedi come…** consente di controllare l’effetto per ogni persona. Le modifiche al contenuto riportano quella voce a **Solo io**. Il pubblico di una raccolta vede l’elenco dei titoli. I lavori collegati hanno ciascuno il proprio pubblico. Si può mostrare titolo e testo tenendo il file per sé. Per includere il file occorre selezionare la casella apposita, anche dopo un cambio di destinatari. La simulazione è locale e chi usa la stessa pagina può cambiare punto di vista.
+[Il mio profilo](https://costellazioni-officina-9834.loimichele.chatgpt.site/#profile) raccoglie avatar, soprannome, presentazione, interessi, raccolte e lavori facoltativi. Ciascuna voce parte da **Solo io**. La sua etichetta permette di scegliere singole persone o la propria cerchia di contatti autorizzati. **Vedi come…** consente di controllare l’effetto per ogni persona. Le modifiche al contenuto riportano quella voce a **Solo io**. Il pubblico di una raccolta vede l’elenco dei titoli. I lavori collegati hanno ciascuno il proprio pubblico. Si può mostrare titolo e testo tenendo il file per sé. Per includere il file occorre selezionare la casella apposita, anche dopo un cambio di destinatari. La simulazione è locale e chi usa la stessa pagina può cambiare punto di vista.
 
 Da **Incroci** si può usare [Vedi come… su Journey](https://costellazioni-officina-9834.loimichele.chatgpt.site/#vista/other/journey) per controllare quali raccolte del proprio profilo sono visibili da quell’opera. Il collegamento riapre il profilo con lo stesso punto di vista. **Torna a Solo io** ritira la singola voce da entrambe le anteprime.
 
@@ -42,6 +50,6 @@ Ricaricare la pagina cancella i dati della sessione. Gli elenchi già scaricati 
 
 ## Verifica e licenza
 
-Dalla radice del repository, con Node.js 22 o successivo, il comando `node verifica.cjs` esegue i test con un DOM simulato. Copre catalogo, ricerca, segnalibri, raccolte, importazione ed esportazione, incroci, conversazioni, profili, pubblico per singola voce, allegati, tavoli, consensi, cancellazione e archivio. Restano da verificare in un browser reale la resa mobile, il focus da tastiera e la lettura assistita.
+Dalla radice del repository, con Node.js 22 o successivo, il comando `node verifica.cjs` esegue i test con un DOM simulato. Copre catalogo, ricerca, segnalibri, raccolte, importazione ed esportazione, incroci, conversazioni, profili, editor degli avatar, blocco, limiti di tempo, pubblico per singola voce, allegati, tavoli, consensi, cancellazione e archivio. Restano da verificare in un browser reale la resa mobile, il focus da tastiera e la lettura assistita.
 
 Costellazioni adatta componenti di Skillagram di Michele Loi e mantiene una propria cronologia. Il codice è rilasciato sotto [AGPL-3.0](LICENSE.txt). I caratteri incorporati sono distribuiti con le rispettive licenze OFL di [DM Sans](dm-sans-OFL.txt), [Nunito](nunito-OFL.txt) e [Fraunces](fraunces-OFL.txt).

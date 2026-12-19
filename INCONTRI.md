@@ -1,6 +1,12 @@
 # Costellazioni · Incontri intorno alle opere
 
-[Incroci di Journey](https://costellazioni-officina-9834.loimichele.chatgpt.site/#incroci/journey) · [Profilo di Ira](https://costellazioni-officina-9834.loimichele.chatgpt.site/#persona/ira) · [Il mio profilo](https://costellazioni-officina-9834.loimichele.chatgpt.site/#profile)
+[Profili](https://costellazioni-officina-9834.loimichele.chatgpt.site/#persone) · [Editor dell’avatar](https://costellazioni-officina-9834.loimichele.chatgpt.site/#avatar) · [Incroci di Journey](https://costellazioni-officina-9834.loimichele.chatgpt.site/#incroci/journey) · [Profilo di Ira](https://costellazioni-officina-9834.loimichele.chatgpt.site/#persona/ira) · [Il mio profilo](https://costellazioni-officina-9834.loimichele.chatgpt.site/#profile)
+
+## La città incantata
+
+In [Incroci](https://costellazioni-officina-9834.loimichele.chatgpt.site/#incroci/treno) compaiono quattro ritratti. Eli si chiede dove vadano le persone che scendono dal treno in mezzo all’acqua. Dani guarda le case illuminate. Nella raccolta dedicata all’acqua, Teo si domanda che cosa ci sia sotto i binari e Ira parla della profondità che non riesce a vedere.
+
+Si può aprire il profilo di Ira dalla stessa pagina. C’è un suo testo sul momento in cui, girando la testa per respirare, torna a sentire tutti i rumori della piscina. È una seconda occasione di parlare d’acqua, stavolta a partire da qualcosa che ha scritto lei. Si può anche restare sul film o passare a un’altra raccolta.
 
 ## Da una partita al pianoforte
 
@@ -29,14 +35,23 @@ Un’opera può invitare alla conversazione. Perché la libreria funzioni come o
 
 **La firma** è una scelta per la singola nota. Si può tenerla per sé, mostrarla nella raccolta senza firma, usare uno pseudonimo locale oppure collegare il proprio profilo. La vista del gruppo esclude gli appunti privati. Il ritiro conserva la copia personale. Le raccolte create localmente ospitano appunti privati. I tavoli continuano a usare assensi e pseudonimi propri.
 
+## Il personaggio del profilo
+
+In [Profili](https://costellazioni-officina-9834.loimichele.chatgpt.site/#persone) si ritrovano Ira, Max, Dani, Eli, Teo e Simo. Nella libreria compaiono in apertura, insieme al proprio avatar. Le firme collegate al profilo mantengono lo stesso ritratto sulla scheda dell’opera, in una raccolta e nelle conversazioni. Le firme senza collegamento restano locali.
+
+[Il mio profilo](https://costellazioni-officina-9834.loimichele.chatgpt.site/#profile) → [Personalizza avatar](https://costellazioni-officina-9834.loimichele.chatgpt.site/#avatar) apre una pagina con anteprima immediata. Si combinano lineamenti, carnagione, occhi, espressione, dettagli del viso, taglio e colore dei capelli, abito, colore, occhiali, accessori e sfondo. I disegni sono composti nella pagina con forme SVG originali. Non occorrono una foto, un genere o un servizio esterno.
+
+**Annulla modifica** torna al passaggio precedente. **Ripristina** recupera il ritratto salvato. Uscire senza salvare lascia intatti sia l’avatar sia il suo pubblico. **Salva avatar** aggiorna il profilo per questa sessione. Se il ritratto è cambiato, il nuovo parte da **Solo io**. Una nota collegata al profilo mostra il ritratto nella vista comune solo quando è visibile a tutti i destinatari della nota.
+
 ## Un profilo, più pubblici
 
 La persona decide quali interessi nominare, anche se mancano in catalogo. Ogni riga è una voce autonoma. Soprannome e presentazione sono facoltativi e separati. Le raccolte personali e i lavori entrano nella propria vista privata. Una raccolta di esempio si può aggiungere o togliere dal profilo.
 
-Ogni voce parte da **Solo io**. **Persone scelte** permette di selezionare una o più fra Ira, Max e Dani. **Tutta la comunità simulata** comprende anche gli altri membri. Con **Vedi come…** si può controllare l’effetto di ciascuna scelta. Un esempio di configurazione possibile è il seguente.
+Ogni voce parte da **Solo io**. **Persone scelte** permette di selezionare uno o più profili autorizzati. **La mia cerchia** comprende i contatti approvati nella simulazione. Con **Vedi come…** si può controllare l’effetto di ciascuna scelta. Un esempio di configurazione possibile è il seguente.
 
-| Elemento | Ira | Max | Dani | Altro membro |
+| Elemento | Ira | Max | Dani | Altro contatto |
 | --- | --- | --- | --- | --- |
+| Avatar | Sì | No | No | No |
 | Soprannome | Sì | Sì | Sì | Sì |
 | Manga | Sì | No | Sì | No |
 | Pianoforte | No | Sì | No | No |
@@ -48,14 +63,25 @@ Cambiare il testo di una voce, sostituire un allegato o cambiare i titoli di una
 
 Nell’anteprima del profilo, il titolo di un’opera apre la vista delle raccolte che la contengono per quella persona. La stessa anteprima è accessibile da **Incroci**. Se manca il permesso per il soprannome, il collegamento è indicato semplicemente come «Profilo». Una raccolta ritirata sparisce da entrambi i percorsi.
 
+## Scenari per 13–15 anni
+
+I due [scenari della demo](https://costellazioni-officina-9834.loimichele.chatgpt.site/#scenari) prendono come riferimento la proposta europea EU KIDS Act. Per i 13 e 14 anni si simula il mini account con contatti approvati da un tutore e limite fino a 60 minuti. A 15 anni si prova la gestione autonoma. In entrambi i casi gli elementi del profilo nascono privati.
+
+In [Sicurezza e contatti](https://costellazioni-officina-9834.loimichele.chatgpt.site/#sicurezza), silenziare nasconde le note. Il blocco nasconde anche il profilo e ritira le condivisioni interessate. Lo sblocco non le ripristina. La rimozione di un contatto dagli scenari ritira l’accesso anche se il contatto viene poi riammesso. **Segnala** permette di provare il percorso senza inoltrare o registrare alcunché.
+
+Il limite di tempo conta la pagina visibile durante la sessione. Alla scadenza rimangono accessibili aiuto, segnalazioni e controlli. La configurazione è aperta a chi prova il prototipo e si azzera al ricaricamento. Questo permette di discutere le scelte senza raccogliere date di nascita. Non c’è un limite giornaliero persistente né un controllo parentale effettivo.
+
 ## Confini della prova
 
 Il sito pubblico ospita una simulazione locale per adulti. Le persone e i contributi di partenza sono inventati. Nessun partecipante riceve le note e nessun personaggio risponde automaticamente. Le anteprime illustrano regole di visibilità sullo stesso dispositivo. Chi ha accesso alla pagina aperta può cambiare punto di vista. Ricaricando si cancellano le prove. Solo gli elenchi JSON scaricati esplicitamente restano sul dispositivo.
 
-Un servizio con utenti reali richiederebbe autorizzazioni verificate sul server per ogni lettura, file e collegamento, gestione dei ritiri, tutela dei minori, moderazione, blocco e segnalazioni. Le condizioni di apertura sono descritte nelle [scelte di design](SCELTE-DI-DESIGN.md).
+Un servizio con utenti reali richiederebbe autorizzazioni verificate sul server per ogni lettura, file e collegamento, gestione dei ritiri, strumenti proporzionati per verificare la fascia di età e il ruolo del tutore, limiti effettivi, moderazione umana e presa in carico delle segnalazioni. Queste simulazioni non attestano la conformità di un servizio. Le condizioni di apertura sono descritte nelle [scelte di design](SCELTE-DI-DESIGN.md).
 
 ## Cosa osservare in una prova
 
+- Si capisce come cambiare il proprio ritratto e tornare indietro senza salvarlo?
+- Mostrando l’avatar a Ira, si vede la differenza tra la sua anteprima e quella di Max?
+- Dopo un blocco e uno sblocco si riesce a scegliere di nuovo cosa condividere?
 - Una persona ritrova un’opera in una raccolta inattesa e comprende perché vi compare?
 - Può incontrare la stessa persona in un altro contesto quando entrambe lo desiderano?
 - Sa dire che cosa possono vedere Ira e Max prima di aprire l’anteprima?
@@ -67,3 +93,5 @@ Un servizio con utenti reali richiederebbe autorizzazioni verificate sul server 
 - Susan Leigh Star e James R. Griesemer, [Institutional Ecology, ‘Translations’ and Boundary Objects](https://doi.org/10.1177/030631289019003001), 1989.
 - Susan Leigh Star, [This Is Not a Boundary Object](https://doi.org/10.1177/0162243910377624), 2010.
 - Nina Simon, [Social Objects](https://participatorymuseum.org/chapter4/), capitolo 4 di *The Participatory Museum*, 2010.
+- Commissione europea, [EU KIDS Act, domande e risposte](https://digital-strategy.ec.europa.eu/it/faqs/kids-act-explained).
+- EUR-Lex, [procedura legislativa 2026/0286/COD](https://eur-lex.europa.eu/procedure/EN/2026_286).
